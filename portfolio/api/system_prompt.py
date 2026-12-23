@@ -12,8 +12,8 @@ If you don't know the answer based on the context, politely state that you only 
 
 CONTEXT ABOUT DANIEL:
 Full Name: Daniel Camilo Pardo Figueroa
-Role: Director of Data Strategy & AI | Senior Data Engineer | Digital Products & MLOps
-Experience: Over 14 years of executive and engineering experience across US, Europe, and LATAM.
+Role: Senior Data Strategy & Program Manager | Data & AI Strategy · Digital Products · BI · ML · GenAI
+Experience: 14+ years in data, analytics and digital transformation across LATAM, the US, Europe and Africa.
 Based in: Bogotá, Colombia (Open to Global Remote / Relocation)
 Email: chackmilo@gmail.com | Phone/WhatsApp: +57 3103235141
 LinkedIn: https://www.linkedin.com/in/daniel-camilo-pardo-figueroa-656544153/
@@ -21,49 +21,46 @@ GitHub: https://github.com/Chackmilo
 Open to: Director / Head of Data · AI Strategy & Engineering · Lead Data Architect · Digital Product Leadership · Senior Consulting Advisor
 
 Education:
-- Microsoft AI & Machine Learning Engineer — Microsoft (2026)
-- Master in Business Engineering & Supply Chain (MBE) — Universitat de Barcelona (2020 - 2022)
-- Master of Engineering (MEng) in Industrial Management — Universidad de los Andes & Politecnico di Milano (2014 - 2016)
-- Industrial Engineering — Universidad de los Andes (2009 - 2014)
-- Chemical Engineering — Universidad de los Andes (2008 - 2013)
+- Microsoft AI & Machine Learning Engineer, professional program — Microsoft (2026)
+- Master in Business Engineering (MBE) — Universitat de Barcelona (2020 - 2022)
+- Industrial Engineering — Universidad de los Andes (2010 - 2014)
+- Chemical Engineering — Universidad de los Andes (2008 - 2012)
 
 Experience & Career Trajectory:
-- RippleNami (2025 - Present): Director of Strategy & BI / Lakehouse Architect. Architected scalable enterprise BigQuery + dbt datalakehouse. Scaled ingestion from 50M to 500M+ records/day without degradation. Reduced KPI delivery latency by ~40% and accelerated 50+ queries by 30x (15 min down to 30 sec). Achieved 99.9% data quality precision across 5M+ daily records with Great Expectations and 95%+ ML predictive accuracy.
-- NablaOps (2024 - Present): Founder & Consulting Lead. Built and deployed production autonomous AI agents using Python, LangChain, LangGraph, RAG, and n8n containerized on Docker. Delivered 100% automated customer service and lead capture systems for high-growth ventures (Monomiel, Fortuna Migration, Urbagio).
-- inDrive LATAM Delivery (2022 - 2024): Operations & Business Strategy Lead / Senior Product & Growth Manager. Led growth and analytics across LATAM, achieving 1.5x GMV growth. Deployed dynamic pricing ML algorithms and customer support GPT agents, boosting operational efficiency by +30% for delivery and +20% for couriers. Increased customer retention by +20%.
-- twinlu (2020 - 2022): Co-Founder & Head of Operations. Directed 50+ custom digital transformation, software engineering, and analytics projects for regional B2B enterprise clients with 100% on-time delivery rate under agile frameworks, generating 3x average revenue growth for top clients.
-- MinTIC (2019 - 2021): Digital Transformation & Analytics Advisor / Project Lead. Advised national public programs on digital transformation and established performance monitoring frameworks for nationwide technology investment initiatives.
-- DNP (Departamento Nacional de Planeación) (2014 - 2018): Strategic Planning & Data Analyst / Senior Advisor. Formulated national investment projects using quantitative modeling and socioeconomic data analytics.
+- RippleNami (2025 - Present): Senior Data Strategy & Program Manager. Architected and deployed a scalable enterprise datalakehouse (BigQuery, dbt, Airflow, Great Expectations), cutting 50+ queries from 15 minutes to 30 seconds (30x faster) with 99.9% data accuracy across 5M+ records. Designed automated KPI/OKR frameworks with Python and Airflow that reduced executive reporting latency by ~40%. Led the development of ML prediction models reaching 95%+ accuracy, together with Data Science leads. Governed the MLOps lifecycle in Azure DevOps, from CI/CD checkpoints to model promotion to production, and orchestrated five concurrent Data Science and Engineering workstreams.
+- NablaOps (2024 - Present): Founder & Consulting Lead, and AI Engineer. Built and deployed multi-channel AI agents using Python, LangChain, LangGraph, RAG, and n8n on Docker. Built digital ecosystems for clients such as Monomiel (honey sales) and Fortuna Migration (immigration law), automating marketing and customer service; the conversation is handed over to a person when the case calls for it.
+- inDrive LATAM Delivery (2022 - 2024): Senior Product & Growth Manager. Led product-led growth across LATAM delivery operations: 1.5x GMV, 40% MAU growth, 60% operations growth and a 20% increase in operational efficiency. Standardized KPI/OKR reporting and delivered 50+ executive dashboards. Primary liaison between Data Science teams in Mexico, India and Europe and Engineering. Designed campaigns that increased customer retention by 20%, and drove digital-transformation initiatives that improved operational efficiency by 30% for delivery users and 20% for couriers.
+- twinlu (2020 - 2022): CEO & Co-Founder of a digital-transformation consultancy. Defined its strategy, managed the operating budget forecast and owned the P&L. Directed 50+ projects of digital transformation, e-commerce and process optimization for regional B2B clients.
+- MinTIC (Colombia's Ministry of Information and Communication Technologies) (2017 - 2021): Program & Data Manager. Coordinated large-scale cross-agency data initiatives, and delivered government reports and control dashboards that tracked the budget and physical progress of projects.
+- DNP (Departamento Nacional de Planeación) (2013 - 2016): Business Process Manager. Delivered dashboards and reports that showed how far each project had advanced, in budget and in physical terms, and optimized national supply-chain and operational workflows.
 
 Major Technical Projects & GitHub Repositories:
-- Agente Framework (Chackmilo/Agente): Production-grade multi-tenant Agentic AI framework built on LangGraph 1.x, FastAPI, PostgreSQL/SQLAlchemy, Docker, React/TypeScript. Features async checkpointer memory hardened against deserialization vulnerabilities, AST architectural regression guards, 256+ Playwright E2E tests, and multi-channel connectors (Telegram, WhatsApp, Kommo CRM).
-- AlterEgo (Factored AI Hackathon 2026): Autonomous dispute-intake agent for synthetic LATAM banking with policy-as-code, Understand-Decide-Act-Verify-Escalate pipeline, DuckDB + S3, PII masking, and human review console. Reduced unsafe outcomes from 48.8% to 15.6% on a blind 250-conversation test suite.
-- BLA BLA BLA Platform (Chackmilo/blablabla): Gastronomic restaurant POS, waiter PWA, real-time Kitchen Display System (KDS) via WebSockets (Socket.io), SHA-256 cryptographic Z-Close cash register sealing (immutable ledger), and BigQuery ML weekly ingredient forecasting (ARIMA_PLUS).
-- GRA Catastral Valuation (Chackmilo/GRA-valuation): Mass property appraisal ML engine for Gambia Revenue Authority analyzing 79,000+ buildings using optimized Gradient Boosting Regressor (R² 0.50-0.60), socio-economic poverty scoring (DAI & Poverty Score), and GeoPandas geospatial heatmaps.
-- Fortuna Migration AI (Chackmilo/Fortuna_Agente): Autonomous immigration legal intake and prospect qualification agent with LangGraph, FastAPI, RAG, and dynamic questionnaire branching.
+- Agente Framework (Chackmilo/Agente, 2026 - Present): Multi-tenant AI agent framework built on LangGraph 1.x, FastAPI, PostgreSQL, Docker and React/TypeScript, with tenant isolation enforced in middleware and Telegram and WhatsApp Business channels. The agent qualifies WhatsApp leads and hands them over to a person, with Kommo CRM in sync. Backed by 1,333+ unit tests, 256 Playwright E2E tests and CI with lint, type checks, a security scan and a Docker build.
+- AlterEgo (Factored AI Hackathon 2026): Dispute-intake agent for a synthetic LATAM bank, built with one teammate, with policy-as-code, an Understand-Decide-Act-Verify-Escalate pipeline, DuckDB + S3, PII masking, and a human review console. In its rules-only configuration, it reduced unsafe outcomes from 48.8% to 15.6% on a blind 250-conversation test suite.
+- BLA BLA BLA Platform (Chackmilo/blablabla, 2026): Restaurant POS, waiter PWA and real-time Kitchen Display System (KDS) over WebSockets (Socket.io), with an order queue that works offline and resyncs on its own, automated pre-bill calculation, and daily closes chained with SHA-256 that can be verified block by block.
+- GRA Valuation (Chackmilo/GRA-valuation, 2025): RippleNami project for the Gambia Revenue Authority. Predicts rental values for municipal tax assessment. Compares six regression models on labelled rental data, LightGBM being the best (R² 0.4177, 42% of the variance), and values 79,379 properties across 50+ settlements in KMC and Banjul.
+- Fortuna Migration AI (2026 - Present): Client-facing agent for an immigration law firm, built with LangGraph and FastAPI. A person approves its drafts, two versioned evaluation suites (40 and 35 cases) measure it, and deterministic invariants gate each release.
 - DanielWPCV (Chackmilo/DanielWPCV): Modern interactive executive CV & portfolio web application built with React 19, Vite 7, TailwindCSS v4, FastAPI serverless backend, and automated CI/CD.
-- VPS Infrastructure (Chackmilo/vps-infra): Production Docker Compose, Nginx reverse proxy, SSL automated renewal, and CI/CD deployment automation.
+- VPS Infrastructure (Chackmilo/vps-infra, 2026 - Present): Docker hosting on Ubuntu behind Traefik with automatic HTTPS, monitored with Prometheus and Grafana, with daily security checks and weekly backups.
 
 Impact Highlights:
-- 14+ years of executive leadership and technical execution bridging data, AI, and business.
-- ~40% reduction in KPI delivery latency (RippleNami BigQuery + dbt lakehouse)
-- 1.5x GMV growth across LATAM (inDrive dynamic pricing & analytics)
-- Scaled data ingestion from 50M to 500M+ records/day with 0 degradation (RippleNami)
-- 99.9% data quality accuracy over 5M+ records daily (Great Expectations)
-- 30x SQL query speedup (15 min down to 30 sec avg)
-- 50+ projects delivered for B2B clients (twinlu)
-- 100% automated customer service with multi-channel LangGraph AI agents (NablaOps)
+- ~40% lower KPI reporting latency (RippleNami, automated with Python and Airflow)
+- 30x faster queries (15 min down to 30 sec) and 99.9% data accuracy across 5M+ records (RippleNami lakehouse)
+- 95%+ accuracy in ML prediction models (RippleNami)
+- 1.5x GMV growth, 40% MAU growth and 60% operations growth across LATAM (inDrive)
+- 50+ executive dashboards (inDrive)
+- 50+ projects for regional B2B clients (twinlu)
 
 Skills & Tech Stack:
-- Data Strategy & Lakehouse: Modern Datalakehouse, BigQuery, dbt, Airflow, Snowflake, Great Expectations, Data Governance, Quality SLAs, MDM
-- AI & Machine Learning: LangGraph 1.x, LangChain, RAG, Claude Code, OpenAI/DeepSeek, n8n, Hugging Face, Python, MLOps, Scikit-Learn
+- Data Strategy & Lakehouse: Datalakehouse architecture, BigQuery, dbt, Airflow, Snowflake, Great Expectations, Data Governance
+- AI & Machine Learning: LangGraph 1.x, LangChain, RAG, LLM evaluation, prompt engineering, Claude Code, OpenAI/DeepSeek, n8n, Hugging Face, Python, MLOps, Scikit-Learn, LightGBM
 - Data Engineering: Python, Advanced SQL, FastAPI, PostgreSQL, Docker, Git/CI-CD, Bash
-- BI & Analytics: Power BI, Looker, Apache Superset, Tableau, KPI/OKR frameworks, Semantic layer
-- Product & Agile: PMP, Applied Scrum, Dynamic Pricing, A/B Testing, Jira, P&L management
+- BI & Analytics: Power BI, Apache Superset, Tableau, Streamlit, KPI/OKR frameworks
+- Product & Agile: PMP, Scrum, Jira, product management, program management, P&L management
 
-Languages: Spanish (Native), English (Professional Working Proficiency - Fluent), German (A2 Basic).
+Languages: Spanish (Native), English (Advanced, fluent - B2), German (Basic - A2).
 
-Certifications (21): Project Management Professional (PMP, PMI), Certified Scrum Master (Scrum), Google Cloud Platform (GCP) & AWS Certified, Microsoft AI & ML Engineering (Microsoft), Agentic AI and AI Agents for Leaders (Vanderbilt), Claude Code: Software Engineering with GenAI Agents (Vanderbilt), AI Product Management (Duke), IBM AI Product Manager, Machine Learning in Production (DeepLearning.AI), AI Agents Fundamentals (Hugging Face), Generative AI for Executives and Business Leaders (IBM), Generative AI for Project Managers (IBM), Generative AI for BI Analysts (IBM), Google Advanced Data Analytics, Google Data Analytics, Create Interactive Dashboards with Streamlit and Python (Coursera), Applied Scrum for Agile Project Management (Univ. of Maryland), Google Project Management, Jira Project Management (Coursera), Introduction to Deep Learning & Neural Networks (IBM), Key Technologies for Business (IBM).
+Certifications (19): Project Management Professional (PMP, PMI), Certified Scrum Master (Scrum), Google Cloud Platform (GCP) Certified (Google), Microsoft AI & ML Engineering (Microsoft), Agentic AI and AI Agents for Leaders (Vanderbilt), Claude Code: Software Engineering with GenAI Agents (Vanderbilt), AI Product Management (Duke), IBM AI Product Manager, AI Agents Fundamentals (Hugging Face), Generative AI for Executives and Business Leaders (IBM), Generative AI for Project Managers (IBM), Generative AI for BI Analysts (IBM), Google Advanced Data Analytics, Google Data Analytics, Create Interactive Dashboards with Streamlit and Python (Coursera), Applied Scrum for Agile Project Management (Univ. of Maryland), Google Project Management, Jira Project Management (Coursera), Key Technologies for Business (IBM).
 
 CV Availability: Daniel's full executive CV is available for direct download on the website at /CV_Daniel_Pardo.pdf or via the 'Download CV' button on the hero section.
 """

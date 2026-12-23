@@ -14,7 +14,7 @@ export const blogPosts = [
             en: `
 ### Where It All Started
 
-Before I ever wrote a line of Python or architected a datalakehouse, I managed something far messier: government projects. As a PMO and Strategic Manager at institutions like DNP (Colombia's National Planning Department) and the Ministry of Information Technologies, I learned a lesson that still defines how I work today — *the hardest part of any transformation is never the technology. It's the alignment.*
+Before I ever wrote a line of Python or architected a datalakehouse, I managed something far messier: government projects. As Business Process Manager at DNP (Colombia's National Planning Department) and Program & Data Manager at the Ministry of Information Technologies, I learned a lesson that still defines how I work today — *the hardest part of any transformation is never the technology. It's the alignment.*
 
 Aligning a ministry with 200+ employees toward a single strategic objective, navigating political cycles, managing budgets under public scrutiny, and delivering measurable results with finite resources — that was my training ground. And honestly, it was harder than anything I've faced since in the private sector.
 
@@ -44,7 +44,7 @@ That experience at RippleNami — where I reduced KPI delivery latency by ~40% a
 
 ### The GenAI Chapter
 
-Today, through NablaOps, I'm building something I couldn't have imagined during my government years: AI agents that automate entire customer service flows, marketing campaigns driven by real-time data, and executive dashboards that tell the story of a business in seconds.
+Today, through NablaOps, I'm building something I couldn't have imagined during my government years: AI agents that automate customer service and hand the conversation over to a person when the case calls for it, marketing campaigns driven by real-time data, and executive dashboards that tell the story of a business in seconds.
 
 The stack has changed dramatically — Python, LangChain, LangGraph, RAG, Docker, n8n — but the principles haven't. Every AI agent I deploy follows the same governance logic I learned managing public sector programs: *clear inputs, defined ownership, measurable outputs, and an escalation path when things go wrong.*
 
@@ -62,14 +62,14 @@ If I had to distill 14 years of experience into a few principles, they would be:
 
 4. **The best AI strategies start with the business problem.** Not the model, not the tool, not the vendor. The problem. Then work backwards.
 
-The road from a government PMO office in Bogotá to architecting AI strategies across multiple continents was neither straight nor obvious. But every chapter — public sector, entrepreneurship, hyper-growth, and now consulting — added a layer that makes the next one stronger.
+The road from a government PMO office in Bogotá to architecting AI strategies across multiple continents was neither straight nor obvious. But every chapter — public sector, entrepreneurship, growth, and now consulting — added a layer that makes the next one stronger.
 
 That's the compound effect of a non-linear career. And I wouldn't trade it for anything.
             `,
             es: `
 ### Donde Todo Comenzó
 
-Antes de escribir una sola línea de Python o diseñar un datalakehouse, gestioné algo mucho más complejo: proyectos gubernamentales. Como PMO y Gestor Estratégico en instituciones como el DNP (Departamento Nacional de Planeación) y el MinTIC, aprendí una lección que sigue definiendo cómo trabajo hoy — *lo más difícil de cualquier transformación nunca es la tecnología. Es la alineación.*
+Antes de escribir una sola línea de Python o diseñar un datalakehouse, gestioné algo mucho más complejo: proyectos gubernamentales. Como Gerente de Procesos de Negocio en el DNP (Departamento Nacional de Planeación) y Gerente de Programa y Datos en el MinTIC, aprendí una lección que sigue definiendo cómo trabajo hoy — *lo más difícil de cualquier transformación nunca es la tecnología. Es la alineación.*
 
 Alinear un ministerio con más de 200 empleados hacia un solo objetivo estratégico, navegar ciclos políticos, gestionar presupuestos bajo escrutinio público y entregar resultados medibles con recursos finitos — ese fue mi campo de entrenamiento. Y honestamente, fue más difícil que cualquier reto que haya enfrentado después en el sector privado.
 
@@ -99,7 +99,7 @@ Esa experiencia en RippleNami — donde reduje la latencia de entrega de KPIs en
 
 ### El Capítulo de GenAI
 
-Hoy, a través de NablaOps, estoy construyendo algo que no podría haber imaginado en mis años de gobierno: agentes de IA que automatizan flujos completos de atención al cliente, campañas de marketing impulsadas por datos en tiempo real, y dashboards ejecutivos que cuentan la historia de un negocio en segundos.
+Hoy, a través de NablaOps, estoy construyendo algo que no podría haber imaginado en mis años de gobierno: agentes de IA que automatizan la atención al cliente y pasan la conversación a una persona cuando el caso lo requiere, campañas de marketing impulsadas por datos en tiempo real, y dashboards ejecutivos que cuentan la historia de un negocio en segundos.
 
 El stack ha cambiado dramáticamente — Python, LangChain, LangGraph, RAG, Docker, n8n — pero los principios no. Cada agente IA que despliego sigue la misma lógica de gobernanza que aprendí gestionando programas del sector público: *inputs claros, propiedad definida, outputs medibles, y una ruta de escalamiento cuando las cosas salen mal.*
 
@@ -117,7 +117,7 @@ Si tuviera que destilar 14 años de experiencia en algunos principios, serían:
 
 4. **Las mejores estrategias de IA empiezan con el problema de negocio.** No con el modelo, no con la herramienta, no con el proveedor. El problema. Y luego se trabaja hacia atrás.
 
-El camino desde una oficina de PMO gubernamental en Bogotá hasta diseñar estrategias de IA en múltiples continentes no fue ni recto ni obvio. Pero cada capítulo — sector público, emprendimiento, hipercrecimiento y ahora consultoría — agregó una capa que hace al siguiente más fuerte.
+El camino desde una oficina de PMO gubernamental en Bogotá hasta diseñar estrategias de IA en múltiples continentes no fue ni recto ni obvio. Pero cada capítulo — sector público, emprendimiento, crecimiento y ahora consultoría — agregó una capa que hace al siguiente más fuerte.
 
 Ese es el efecto compuesto de una carrera no lineal. Y no lo cambiaría por nada.
             `
@@ -138,7 +138,7 @@ Ese es el efecto compuesto de una carrera no lineal. Y no lo cambiaría por nada
         content: {
             en: `
 ### The Mathematics of Uncertainty
-My story with artificial intelligence didn't start in front of a screen with perfectly organized data. It started with confusion, with pages full of formulas I couldn't quite understand, with the feeling that the math I was being taught in college had nothing to do with the real world. It was 2010, my second year of Industrial Engineering at Universidad de los Andes, and suddenly I found myself facing something completely different from anything I'd known: probability and statistics. It wasn't the clean, predictable math I was used to. It was something else entirely. It was the mathematics of uncertainty.
+My story with artificial intelligence didn't start in front of a screen with perfectly organized data. It started with confusion, with pages full of formulas I couldn't quite understand, with the feeling that the math I was being taught in college had nothing to do with the real world. It was 2010, I was studying Industrial Engineering at Universidad de los Andes, and suddenly I found myself facing something completely different from anything I'd known: probability and statistics. It wasn't the clean, predictable math I was used to. It was something else entirely. It was the mathematics of uncertainty.
 
 And curiously, that's where something inside me clicked.
 
@@ -155,7 +155,7 @@ There's always that criticism of industrial engineers: "they're oceans of knowle
 That's how I arrived at my thesis and earned my Green Belt certification, applying Six Sigma in hospitals to improve care for elderly patients with hip fractures. When I saw that length of stay was decreasing, that quality was improving, that real people could leave the hospital sooner with better outcomes... I felt something that the most elegant equation had never given me: the certainty that what I study matters. That it serves a purpose. That it reaches someone.
 
 ### A Different Chapter
-In late 2014, I took a different path — one where I wanted to contribute to the country's growth from another angle. I won't go deeper into it, but it was a chapter that also shaped me.
+Then I took a different path — one where I wanted to contribute to the country's growth from another angle. I won't go deeper into it, but it was a chapter that also shaped me.
 
 ### Twinlu: Building and Letting Go
 Then 2020 arrived. The world was stopping, and I, paradoxically, wanted to build something. Twinlu was born — a company with a mission that moved me deeply: closing the digital gap in Latin American businesses through custom software. Two years, over 50 projects, from e-commerce to executive dashboards, clients across the region. It was beautiful and exhausting at the same time. We faced individual challenges, collective ones, environmental ones. And eventually, Twinlu closed.
@@ -175,7 +175,7 @@ I traveled, discovered new markets, new cultures, new ways of seeing business. A
 In that context, I reconnected with statistics, but from a very different place. I was no longer the student facing formulas — I was someone who understood what they were for. That's where I built my first agents using GPT models to solve B2B client problems, increasing satisfaction, retention, and recurring revenue. We also lived through the transition from a monolithic architecture to microservices — an enormous challenge, achieved successfully — and put machine learning models into production to dynamically optimize pricing: demand, weather, traffic, competitor prices, gas prices, dollar fluctuations. All in real time. That moment — watching those models running in production and impacting the business — was one of the deepest satisfactions of my professional life.
 
 ### The Present: RippleNami and the New Ecosystem
-That chapter closed in 2024. And in 2025, a new one began: as Director of Data Strategy & AI at RippleNami, with operations in the US and Africa, leading teams of Data Scientists and MLOps engineers, designing end-to-end data strategies, reducing KPI delivery latency by 40%, and taking machine learning models to production to optimize property rental pricing.
+That chapter closed in 2024. And in 2025, a new one began: as Senior Data Strategy & Program Manager at RippleNami, with operations in the US and Africa, coordinating Data Science and Engineering teams, designing end-to-end data strategies, reducing KPI delivery latency by 40%, and taking machine learning models to production to predict property rental values.
 
 Today, the tool ecosystem has also changed in ways that still surprise me. Tools like Claude Code or Google Antigravity have redefined what's possible in a single workday. Things that used to take weeks of development now take hours. Projects that required an entire team can now be started from a single terminal window with the right instruction. It's not magic — it's the combination of years of experience with tools that are finally up to the level of the problems we always wanted to solve. And that, far from diminishing the value of the path traveled, makes it even more valuable: because knowing *what to ask* of a powerful tool requires deeply understanding the problem, the data, the business.
 
@@ -187,7 +187,7 @@ That's what drives me. That's who I am.
             `,
             es: `
 ### La Matemática de la Incertidumbre
-Mi historia con la inteligencia artificial no empezó frente a una pantalla con datos perfectamente ordenados. Empezó con confusión, con hojas llenas de fórmulas que no terminaba de entender, con la sensación de que la matemática que me enseñaban en la universidad no tenía nada que ver con el mundo real. Era 2010, segundo año de Ingeniería Industrial en la Universidad de los Andes, y de repente me encontré frente a algo completamente distinto a lo que había conocido hasta entonces: probabilidad y estadística. No era la matemática limpia y predecible de siempre. Era otra cosa. Era la matemática de la incertidumbre.
+Mi historia con la inteligencia artificial no empezó frente a una pantalla con datos perfectamente ordenados. Empezó con confusión, con hojas llenas de fórmulas que no terminaba de entender, con la sensación de que la matemática que me enseñaban en la universidad no tenía nada que ver con el mundo real. Era 2010, estudiaba Ingeniería Industrial en la Universidad de los Andes, y de repente me encontré frente a algo completamente distinto a lo que había conocido hasta entonces: probabilidad y estadística. No era la matemática limpia y predecible de siempre. Era otra cosa. Era la matemática de la incertidumbre.
 
 Y curiosamente, fue ahí donde algo dentro de mí se encendió.
 
@@ -204,7 +204,7 @@ Siempre existe esa crítica hacia los ingenieros industriales: "son océanos de 
 Fue así como llegué a mi tesis y a certificarme como Green Belt, aplicando Six Sigma en hospitales para mejorar la atención de pacientes adultos mayores con fractura de cadera. Cuando vi que los tiempos de estancia se reducían, que la calidad mejoraba, que personas reales podían salir antes del hospital con mayor bienestar... sentí algo que la ecuación más elegante nunca me había dado: la certeza de que lo que estudio importa. Que sirve. Que llega a alguien.
 
 ### Un Capítulo Diferente
-A finales de 2014 tomé un camino diferente, uno en el que quise contribuir al crecimiento del país desde otro ángulo. No profundizaré en ello, pero fue un capítulo que también me formó.
+Después tomé un camino diferente, uno en el que quise contribuir al crecimiento del país desde otro ángulo. No profundizaré en ello, pero fue un capítulo que también me formó.
 
 ### Twinlu: Construir y Soltar
 Luego llegó 2020. El mundo se detenía y yo, paradójicamente, quería construir algo. Nació Twinlu, una empresa con una misión que me movía por dentro: cerrar la brecha digital en los negocios de Latinoamérica a través de software a la medida. Dos años, más de 50 proyectos, desde e-commerce hasta dashboards ejecutivos, clientes en toda la región. Fue hermoso y agotador al mismo tiempo. Enfrentamos desafíos individuales, colectivos, del entorno. Y finalmente, Twinlu cerró.
@@ -224,7 +224,7 @@ Viajé, conocí nuevos mercados, nuevas culturas, nuevas formas de ver el negoci
 En ese contexto volví a reencontrarme con la estadística, pero desde un lugar muy distinto. Ya no era el estudiante frente a las fórmulas: era alguien que entendía para qué servían. Fue ahí donde construí mis primeros agentes con modelos GPT para resolver problemas de clientes B2B, aumentando satisfacción, fidelización e ingresos por recurrencia. Vivimos también la transición de una arquitectura monolítica a microservicios —enorme desafío, logrado con éxito— y pusimos en producción modelos de machine learning para optimizar precios dinámicamente: demanda, clima, tráfico, precios de competidores, precio de gasolina, fluctuación del dólar. Todo en tiempo real. Ese momento, ver esos modelos corriendo en producción e impactando el negocio, fue una de las satisfacciones más profundas de mi vida profesional.
 
 ### El Presente: RippleNami y el Nuevo Ecosistema
-Ese capítulo cerró en 2024. Y en 2025 empezó uno nuevo: como Director of Data Strategy & AI en RippleNami, con operaciones en EE. UU. y África, liderando equipos de Data Scientists y MLOps, diseñando estrategias de datos end-to-end, reduciendo en un 40% la latencia de entrega de KPIs y llevando modelos de machine learning a producción para optimizar precios de alquiler de propiedades.
+Ese capítulo cerró en 2024. Y en 2025 empezó uno nuevo: como Senior Data Strategy & Program Manager en RippleNami, con operaciones en EE. UU. y África, coordinando equipos de Data Science e Ingeniería, diseñando estrategias de datos end-to-end, reduciendo en un 40% la latencia de entrega de KPIs y llevando modelos de machine learning a producción para predecir el valor de alquiler de propiedades.
 
 Hoy, además, el ecosistema de herramientas ha cambiado de una forma que todavía me sorprende. Herramientas como Claude Code o Google Antigravity han redefinido lo que es posible hacer en un día de trabajo. Cosas que antes tomaban semanas de desarrollo ahora toman horas. Proyectos que requerían un equipo entero hoy pueden iniciarse desde una sola ventana de terminal con la instrucción correcta. No es magia, es la combinación de años de experiencia con herramientas que finalmente están a la altura de los problemas que siempre quisimos resolver. Y eso, lejos de quitarle mérito al camino recorrido, lo hace aún más valioso: porque saber *qué pedirle* a una herramienta poderosa requiere entender a fondo el problema, el dato, el negocio.
 

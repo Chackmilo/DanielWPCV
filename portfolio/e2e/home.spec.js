@@ -42,7 +42,7 @@ test.describe('Home page', () => {
 
     test('renders fluent English in footer', async ({ page }) => {
         await page.goto('/')
-        await expect(page.getByText(/Professional Working Proficiency \(Fluent\)|Profesional y Fluido/i)).toBeVisible()
+        await expect(page.getByText(/Advanced, Fluent \(B2\)|Avanzado, Fluido \(B2\)/i)).toBeVisible()
     })
 
     test('renders Certifications before Blog in the DOM for scroll-spy accuracy', async ({ page }) => {
