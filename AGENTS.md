@@ -10,8 +10,8 @@ Este archivo proporciona contexto persistente sobre el usuario, su identidad té
 - **GitHub**: [`@Chackmilo`](https://github.com/Chackmilo) *(Autenticado en el sistema mediante GitHub CLI `gh` con permisos `repo`, `gist`, `read:org`, `admin:public_key`)*
 - **Correo**: `chackmilo@gmail.com`
 - **LinkedIn**: [Daniel Camilo Pardo Figueroa](https://www.linkedin.com/in/daniel-camilo-pardo-figueroa-656544153/)
-- **Rol Ejecutivo**: Director de Estrategia de Datos e IA | Lead Data Architect | Founder NablaOps | Ex-inDrive, RippleNami, MinTIC, DNP.
-- **Experiencia**: Más de 14 años de trayectoria ejecutiva, técnica y de liderazgo en EE. UU., Europa y LATAM.
+- **Cargo**: Senior Data Strategy & Program Manager en RippleNami | Founder & Consulting Lead y AI Engineer en NablaOps | Antes: Senior Product & Growth Manager en inDrive, CEO & Co-Founder de twinlu, Program & Data Manager en MinTIC, Business Process Manager en DNP.
+- **Experiencia**: Más de 14 años en datos, analítica y transformación digital en LATAM, EE. UU., Europa y África.
 - **Especialidades**: Arquitectura de Datalakehouse (BigQuery + dbt + Airflow), Sistemas Multi-Agente en Producción (LangGraph 1.x, RAG, FastAPI), MLOps, Automatización Operativa y Plataformas Digitales.
 
 ---
@@ -62,7 +62,7 @@ El asistente dispone de acceso total a GitHub mediante la herramienta de comando
      - **PWA Meseros**: Captura rápida de comandas en tiempo real con selector de 11 mesas y combos.
      - **KDS Cocina**: Sistema de pantalla de cocina con WebSockets (`Socket.io`) y estados en vivo.
      - **Caja & Facturación**: Precálculo de cuenta, división de cuentas, propina voluntaria y sellado criptográfico **SHA-256 de Cierre Z (Ledger inmutable)**.
-     - **IA & Forecast**: Pronóstico semanal de insumos mediante descomposición de recetas y modelo ARIMA en BigQuery ML.
+     - **Forecast**: Pronóstico semanal de insumos mediante descomposición de recetas y factores fijos por día de la semana (no es un modelo de machine learning).
      - **Design System**: *Light Bistro* (paleta Luz de Levante, targets táctiles $\ge 48\text{px}$).
    - **Stack**: Node.js, Express, Socket.io, React, Vite, TailwindCSS, Docker Compose, Nginx.
 
@@ -78,17 +78,17 @@ El asistente dispone de acceso total a GitHub mediante la herramienta de comando
 
 ### 📊 4. Data Science, Machine Learning & Valuación Predictiva
 7. **`Chackmilo/GRA-valuation`** *(Privado)*
-   - **Descripción**: Sistema avanzado de valuación catastral y predicción de valores de renta para la **Gambia Revenue Authority (GRA)**.
-   - **Características**: Pipeline de ML con **Gradient Boosting Regressor optimizado** (R², RMSE, MAE, MAPE, SMAPE), análisis de más de 79.000 edificaciones, scoring de pobreza socioeconómica (Poverty Score & DAI), análisis geoespacial y mapas de calor.
-   - **Stack**: Python, Scikit-Learn, Pandas, GeoPandas, Joblib, Docker.
+   - **Descripción**: Proyecto de RippleNami para la **Gambia Revenue Authority (GRA)**: predicción de valores de renta para la tasación municipal.
+   - **Características**: Pipeline de ML que compara seis modelos de regresión, con **LightGBM** como el mejor (R² 0.4177), valoración de 79.379 propiedades, scoring de pobreza socioeconómica (Poverty Score & DAI), análisis geoespacial y mapas de calor.
+   - **Stack**: Python, LightGBM, XGBoost, Scikit-Learn, Pandas, Joblib, Docker.
 
 8. **`Chackmilo/Planta_de_Energia`** *(Público)*
    - **Descripción**: Modelado predictivo de producción y rendimiento en plantas de generación energética con algoritmos de regresión y análisis exploratorio.
    - **Stack**: Python, Scikit-Learn, Pandas, Jupyter Notebooks.
 
 9. **`Chackmilo/Transformer`** *(Público)*
-   - **Descripción**: Implementaciones y notebooks de experimentación profunda con arquitecturas Transformer y modelos de atención.
-   - **Stack**: Python, PyTorch / TensorFlow, Jupyter Notebooks.
+   - **Descripción**: Cuaderno de un curso de Platzi: clasificador de imágenes por transfer learning sobre ResNet50.
+   - **Stack**: Python, PyTorch, Jupyter Notebooks.
 
 10. **`Chackmilo/dashboard-nomina-oil-gas`** *(Público)*
     - **Descripción**: Dashboard analítico interactivo para gestión y visualización de nómina e indicadores de RRHH en el sector Oil & Gas.
@@ -98,8 +98,8 @@ El asistente dispone de acceso total a GitHub mediante la herramienta de comando
 
 ### ☁️ 5. Infraestructura, DevOps & Business Intelligence
 11. **`Chackmilo/vps-infra`** *(Privado)*
-    - **Descripción**: Repositorio de automatización, orquestación y aprovisionamiento para el VPS de producción (Docker Compose, Nginx Reverse Proxy, gestión de certificados SSL, backups automatizados y scripts de deploy).
-    - **Stack**: Bash, Python, Docker, Nginx.
+    - **Descripción**: Repositorio de automatización, orquestación y aprovisionamiento para el VPS de producción (Docker Compose, Traefik como reverse proxy, certificados SSL automáticos, backups automatizados y scripts de deploy).
+    - **Stack**: Bash, Python, Docker, Traefik.
 
 12. **`Chackmilo/ConexGas`** *(Privado)*
     - **Descripción**: Portal y dashboard operativo en tiempo real para métricas de gas y telemetría de distribución.
