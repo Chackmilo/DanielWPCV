@@ -158,7 +158,7 @@ That's how I arrived at my thesis and earned my Green Belt certification, applyi
 Then I took a different path — one where I wanted to contribute to the country's growth from another angle. I won't go deeper into it, but it was a chapter that also shaped me.
 
 ### Twinlu: Building and Letting Go
-Then 2020 arrived. The world was stopping, and I, paradoxically, wanted to build something. Twinlu was born — a company with a mission that moved me deeply: closing the digital gap in Latin American businesses through custom software. Two years, over 50 projects, from e-commerce to executive dashboards, clients across the region. It was beautiful and exhausting at the same time. We faced individual challenges, collective ones, environmental ones. And eventually, Twinlu closed.
+Then 2020 arrived. The world was stopping, and I, paradoxically, wanted to build something. Twinlu was born — a company with a mission that moved me deeply: closing the digital gap in Latin American businesses through custom software. Two years, over 50 clients across the region, from e-commerce to executive dashboards. It was beautiful and exhausting at the same time. We faced individual challenges, collective ones, environmental ones. And eventually, Twinlu closed.
 
 Closing a company you founded yourself hurts in a way that's hard to describe. But the lessons it left — in me and in the team — were greater than the pain of closing.
 
@@ -207,7 +207,7 @@ Fue así como llegué a mi tesis y a certificarme como Green Belt, aplicando Six
 Después tomé un camino diferente, uno en el que quise contribuir al crecimiento del país desde otro ángulo. No profundizaré en ello, pero fue un capítulo que también me formó.
 
 ### Twinlu: Construir y Soltar
-Luego llegó 2020. El mundo se detenía y yo, paradójicamente, quería construir algo. Nació Twinlu, una empresa con una misión que me movía por dentro: cerrar la brecha digital en los negocios de Latinoamérica a través de software a la medida. Dos años, más de 50 proyectos, desde e-commerce hasta dashboards ejecutivos, clientes en toda la región. Fue hermoso y agotador al mismo tiempo. Enfrentamos desafíos individuales, colectivos, del entorno. Y finalmente, Twinlu cerró.
+Luego llegó 2020. El mundo se detenía y yo, paradójicamente, quería construir algo. Nació Twinlu, una empresa con una misión que me movía por dentro: cerrar la brecha digital en los negocios de Latinoamérica a través de software a la medida. Dos años, más de 50 clientes en toda la región, desde e-commerce hasta dashboards ejecutivos. Fue hermoso y agotador al mismo tiempo. Enfrentamos desafíos individuales, colectivos, del entorno. Y finalmente, Twinlu cerró.
 
 Cerrar una empresa que uno mismo fundó duele de una manera difícil de describir. Pero las enseñanzas que dejó —en mí y en el equipo— fueron más grandes que el dolor del cierre.
 

@@ -24,8 +24,8 @@ export const content = {
         whoIAm: {
             title: { en: "Executive Profile & Value Proposition", es: "Perfil Ejecutivo y Propuesta de Valor" },
             text: {
-                en: "Industrial and Chemical Engineer (Master in Business Engineering) with 14+ years in data, analytics and digital transformation across LATAM, the US, Europe and Africa. At RippleNami I architected an enterprise datalakehouse (99.9% data accuracy across 5M+ records) and led ML prediction models reaching 95%+ accuracy. At inDrive I led product-led growth (1.5x GMV, 40% MAU) and delivered 50+ executive dashboards. As co-founder and CEO of twinlu, I owned the P&L. Today I build production AI agents for clients through NablaOps.",
-                es: "Ingeniero Industrial y Químico (Máster en Ingeniería de Negocios) con más de 14 años en datos, analítica y transformación digital en LATAM, EE. UU., Europa y África. En RippleNami diseñé un datalakehouse corporativo (99.9% de precisión de datos en 5M+ registros) y lideré modelos de predicción ML con 95%+ de precisión. En inDrive lideré el crecimiento de producto (1.5x en GMV, 40% en MAU) y entregué 50+ dashboards ejecutivos. Como cofundador y CEO de twinlu respondí por el P&L. Hoy construyo agentes de IA en producción para clientes a través de NablaOps.",
+                en: "Industrial and Chemical Engineer (Master in Business Engineering & Supply Chain) with 14+ years in data, analytics and digital transformation across LATAM, the US, Europe and Africa. At RippleNami I architected an enterprise datalakehouse (99.9% data accuracy across 5M+ records), scaled ingestion from 50M to 500M+ records per day and led ML prediction models reaching 95%+ accuracy. At inDrive I led product-led growth (1.5x GMV, 40% MAU) and delivered 50+ executive dashboards. As co-founder and CEO of twinlu, I owned the P&L. Today I build production AI agents for clients through NablaOps.",
+                es: "Ingeniero Industrial y Químico (Máster en Ingeniería de Negocios y Cadena de Suministro) con más de 14 años en datos, analítica y transformación digital en LATAM, EE. UU., Europa y África. En RippleNami diseñé un datalakehouse corporativo (99.9% de precisión de datos en 5M+ registros), escalé la ingesta de 50M a 500M+ registros por día y lideré modelos de predicción ML con 95%+ de precisión. En inDrive lideré el crecimiento de producto (1.5x en GMV, 40% en MAU) y entregué 50+ dashboards ejecutivos. Como cofundador y CEO de twinlu respondí por el P&L. Hoy construyo agentes de IA en producción para clientes a través de NablaOps.",
             },
         },
         executiveCards: [
@@ -33,8 +33,8 @@ export const content = {
                 icon: "database",
                 title: { en: "Enterprise Data Strategy & Lakehouse", es: "Estrategia de Datos y Lakehouse" },
                 text: {
-                    en: "Architecting modern data stacks (BigQuery, dbt, Airflow, Great Expectations): 50+ queries cut from 15 minutes to 30 seconds, 99.9% data accuracy across 5M+ records and ~40% lower KPI reporting latency.",
-                    es: "Arquitectura de stacks modernos de datos (BigQuery, dbt, Airflow, Great Expectations): 50+ consultas reducidas de 15 minutos a 30 segundos, 99.9% de precisión de datos en 5M+ registros y ~40% menos latencia en el reporte de KPIs.",
+                    en: "Architecting modern data stacks (BigQuery, dbt, Airflow, Great Expectations): 50+ queries cut from 15 minutes to 30 seconds, ingestion scaled from 50M to 500M+ records per day, 99.9% data accuracy across 5M+ records and ~40% lower KPI reporting latency.",
+                    es: "Arquitectura de stacks modernos de datos (BigQuery, dbt, Airflow, Great Expectations): 50+ consultas reducidas de 15 minutos a 30 segundos, ingesta escalada de 50M a 500M+ registros por día, 99.9% de precisión de datos en 5M+ registros y ~40% menos latencia en el reporte de KPIs.",
                 },
                 accent: "emerald",
             },
@@ -71,9 +71,9 @@ export const content = {
                 glow: "cyan",
             },
             {
-                value: "50+",
-                label: { en: "Executive Dashboards", es: "Dashboards Ejecutivos" },
-                detail: { en: "KPI/OKR reporting across LATAM (inDrive)", es: "Reporte KPI/OKR en LATAM (inDrive)" },
+                value: "500M+",
+                label: { en: "Records Ingested per Day", es: "Registros Ingeridos por Día" },
+                detail: { en: "Scaled from 50M/day (RippleNami)", es: "Escalado desde 50M/día (RippleNami)" },
                 glow: "indigo",
             },
             {
@@ -134,8 +134,16 @@ export const content = {
                     en: "Led the development of ML prediction models reaching 95%+ accuracy, prioritizing the model roadmap and governing readiness gates with Data Science leads.",
                     es: "Lideró el desarrollo de modelos de predicción ML con 95%+ de precisión, priorizando el roadmap de modelos y gobernando los gates de readiness con los líderes de Data Science.",
                 },
+                {
+                    en: "Designed and automated ETL pipelines in Python and Airflow that unify 10+ data sources, scaling ingestion from 50M to 500M+ records per day.",
+                    es: "Diseñó y automatizó pipelines ETL en Python y Airflow que unifican 10+ fuentes de datos, escalando la ingesta de 50M a 500M+ registros por día.",
+                },
+                {
+                    en: "Orchestrated five concurrent Data Science and Engineering workstreams, and mentored a team of five Data Engineers and ML specialists.",
+                    es: "Orquestó cinco workstreams simultáneos de Data Science e Ingeniería, y dio mentoría a un equipo de cinco ingenieros de datos y especialistas en ML.",
+                },
             ],
-            tech: ["BigQuery", "dbt", "Airflow", "Python", "SQL", "Power BI", "Great Expectations", "Azure DevOps"],
+            tech: ["BigQuery", "dbt", "Airflow", "Python", "SQL", "Power BI", "Great Expectations", "Azure DevOps", "Snowflake", "AWS"],
         },
         {
             id: "nablaops",
@@ -158,7 +166,7 @@ export const content = {
                     es: "Iteró campañas de marketing orientadas a ROI, medidas con dashboards ejecutivos.",
                 },
             ],
-            tech: ["Python", "LangChain", "LangGraph", "RAG", "n8n", "Docker", "FastAPI", "PostgreSQL"],
+            tech: ["Python", "LangChain", "LangGraph", "RAG", "n8n", "Docker", "FastAPI", "PostgreSQL", "Snowflake", "AWS"],
         },
         {
             id: "indrive",
@@ -180,8 +188,16 @@ export const content = {
                     en: "Designed 'do X, get Y' campaigns that increased customer retention by 20%, and drove digital-transformation initiatives that improved operational efficiency by 30% for delivery users and 20% for couriers.",
                     es: "Diseñó campañas tipo 'haz X y recibe Y' que aumentaron la retención de clientes 20%, e impulsó iniciativas de transformación digital que mejoraron la eficiencia operativa 30% para usuarios de delivery y 20% para couriers.",
                 },
+                {
+                    en: "Deployed dynamic-pricing ML algorithms and GPT agents for customer support, and ran A/B tests.",
+                    es: "Desplegó algoritmos de ML para precios dinámicos y agentes GPT para soporte al cliente, e hizo pruebas A/B.",
+                },
+                {
+                    en: "Collaborated with engineering teams on the data warehouse design for B2B and P2P users, and developed Python ETL scripts for operational and financial data.",
+                    es: "Trabajó con los equipos de ingeniería en el diseño del data warehouse para usuarios B2B y P2P, y desarrolló scripts ETL en Python para datos operativos y financieros.",
+                },
             ],
-            tech: ["SQL", "Python", "dbt", "Power BI", "Apache Superset", "Salesforce", "Azure DevOps"],
+            tech: ["SQL", "Python", "dbt", "Power BI", "Apache Superset", "Salesforce", "Azure DevOps", "Snowflake", "A/B Testing"],
         },
         {
             id: "twinlu",
@@ -196,11 +212,15 @@ export const content = {
                     es: "Cofundó y lideró una consultoría de transformación digital, definiendo la estrategia corporativa, gestionando la previsión del presupuesto operativo y respondiendo por el P&L.",
                 },
                 {
-                    en: "Directed 50+ projects of digital transformation, e-commerce and process optimization for regional B2B clients across multiple industries.",
-                    es: "Dirigió más de 50 proyectos de transformación digital, e-commerce y optimización de procesos para clientes B2B regionales de múltiples industrias.",
+                    en: "Modernized digital and e-commerce strategies for 50+ regional B2B clients across multiple industries, with targeted automation, end-to-end process optimization and 3x average revenue growth for top clients.",
+                    es: "Modernizó las estrategias digitales y de e-commerce de 50+ clientes B2B regionales de múltiples industrias, con automatización dirigida, optimización integral de procesos y un crecimiento promedio de 3x en los ingresos de los clientes principales.",
+                },
+                {
+                    en: "Designed marketplace data architecture using OrientDB (NoSQL) and built Tableau reports on sales funnels.",
+                    es: "Diseñó la arquitectura de datos de un marketplace con OrientDB (NoSQL) e implementó reportes en Tableau sobre los embudos de ventas.",
                 },
             ],
-            tech: ["Business Strategy", "Digital Transformation", "E-commerce", "P&L Management", "Budget Management"],
+            tech: ["Business Strategy", "Digital Transformation", "E-commerce", "P&L Management", "Budget Management", "OrientDB", "Tableau", "Snowflake"],
         },
         {
             id: "mintic",
@@ -215,11 +235,11 @@ export const content = {
                     es: "Coordinó iniciativas de datos entre agencias a gran escala, gestionando cronogramas, entregables y comunicaciones con múltiples stakeholders dentro de las restricciones estrictas del sector público.",
                 },
                 {
-                    en: "Delivered strategic government reports and control dashboards tracking the budget and physical progress of projects, directly supporting revenue-recovery efforts and budget optimization.",
-                    es: "Entregó reportes estratégicos de gobierno y dashboards de control del avance presupuestal y físico de los proyectos, que apoyaron directamente la recuperación de ingresos y la optimización presupuestal.",
+                    en: "Delivered strategic government reports and Tableau control dashboards tracking the budget and physical progress of projects, directly supporting revenue-recovery efforts and budget optimization.",
+                    es: "Entregó reportes estratégicos de gobierno y dashboards de control en Tableau del avance presupuestal y físico de los proyectos, que apoyaron directamente la recuperación de ingresos y la optimización presupuestal.",
                 },
             ],
-            tech: ["Program Management", "Stakeholder Management", "SQL", "Power BI"],
+            tech: ["Program Management", "Stakeholder Management", "SQL", "Power BI", "Tableau"],
         },
         {
             id: "dnp",
@@ -251,7 +271,7 @@ export const content = {
                 en: "Enterprise lakehouse architecture, query optimization, data quality frameworks and data governance.",
                 es: "Arquitectura lakehouse corporativa, optimización de consultas, frameworks de calidad y gobierno de datos.",
             },
-            tools: ["BigQuery", "dbt", "Airflow", "Snowflake", "Great Expectations", "Data Governance"],
+            tools: ["BigQuery", "dbt", "Airflow", "Snowflake", "AWS", "Great Expectations", "Data Governance"],
         },
         {
             icon: "cpu",
@@ -268,10 +288,10 @@ export const content = {
             categoryKey: "engineering",
             title: { en: "Data Engineering & Python Ecosystem", es: "Ingeniería de Datos y Ecosistema Python" },
             description: {
-                en: "Data pipelines, API development, automated testing, CI/CD and containerized deployment.",
-                es: "Pipelines de datos, desarrollo de APIs, pruebas automatizadas, CI/CD y despliegue en contenedores.",
+                en: "ETL pipelines, API development, automated testing, CI/CD and containerized deployment.",
+                es: "Pipelines ETL, desarrollo de APIs, pruebas automatizadas, CI/CD y despliegue en contenedores.",
             },
-            tools: ["Python", "Advanced SQL", "FastAPI", "PostgreSQL", "Docker", "Git / CI-CD", "Bash"],
+            tools: ["Python", "Advanced SQL", "FastAPI", "PostgreSQL", "OrientDB", "Docker", "Git / CI-CD", "Bash"],
         },
         {
             icon: "pie-chart",
@@ -288,20 +308,20 @@ export const content = {
             categoryKey: "product",
             title: { en: "Digital Product Strategy & Growth", es: "Estrategia de Producto Digital y Growth" },
             description: {
-                en: "Product-led growth, retention campaigns, KPI/OKR tracking and agile delivery.",
-                es: "Crecimiento liderado por producto, campañas de retención, seguimiento de KPI/OKR y entrega ágil.",
+                en: "Product-led growth, retention campaigns, A/B tests, dynamic pricing, KPI/OKR tracking and agile delivery.",
+                es: "Crecimiento liderado por producto, campañas de retención, pruebas A/B, precios dinámicos, seguimiento de KPI/OKR y entrega ágil.",
             },
-            tools: ["Product Management", "PMP", "Scrum", "Jira", "Salesforce"],
+            tools: ["Product Management", "A/B Testing", "Dynamic Pricing", "PMP", "Scrum", "Jira", "Salesforce"],
         },
         {
             icon: "users",
             categoryKey: "leadership",
             title: { en: "Program & Executive Leadership", es: "Liderazgo de Programas y Ejecutivo" },
             description: {
-                en: "Coordinating Data Science, MLOps and engineering workstreams across countries, clear executive updates, and P&L ownership as a CEO.",
-                es: "Coordinación de frentes de Data Science, MLOps e ingeniería en varios países, informes ejecutivos claros y responsabilidad de P&L como CEO.",
+                en: "Coordinating Data Science, MLOps and engineering workstreams across countries, mentoring, clear executive updates, and P&L ownership as a CEO.",
+                es: "Coordinación de frentes de Data Science, MLOps e ingeniería en varios países, mentoría, informes ejecutivos claros y responsabilidad de P&L como CEO.",
             },
-            tools: ["Program Management", "Stakeholder Mgmt", "P&L Management", "Cross-functional Delivery"],
+            tools: ["Program Management", "Stakeholder Mgmt", "P&L Management", "Mentoring", "Cross-functional Delivery"],
         },
     ],
 
@@ -321,16 +341,17 @@ export const content = {
             },
             company: "RippleNami (2025 - Present)",
             description: {
-                en: "Situation: Analytics and AI capabilities needed modernizing at a global level. Task: Architect an enterprise datalakehouse and lead the development of ML prediction models with a cross-functional team. Action: Deployed a scalable datalakehouse on BigQuery, dbt and Airflow, optimized 50+ queries (from 15 min to 30 sec), put quality frameworks in place with Great Expectations (99.9% data accuracy across 5M+ records), and governed CI/CD checkpoints and model promotion to production in Azure DevOps. Result: Reduced KPI delivery latency by ~40%, gave C-level executives real-time analytics, and reached 95%+ ML prediction accuracy.",
-                es: "Situación: Las capacidades de analítica e IA necesitaban modernizarse a nivel global. Tarea: Diseñar un datalakehouse corporativo y liderar el desarrollo de modelos de predicción ML con un equipo multifuncional. Acción: Despliegue de un datalakehouse escalable en BigQuery, dbt y Airflow, optimización de 50+ consultas (de 15 min a 30 seg), frameworks de calidad con Great Expectations (99.9% de precisión de datos en 5M+ registros) y gobierno de los checkpoints de CI/CD y la promoción de modelos a producción en Azure DevOps. Resultado: Reducción de ~40% en la latencia de entrega de KPIs, analítica en tiempo real para el C-level y 95%+ de precisión en predicción ML.",
+                en: "Situation: Analytics and AI capabilities needed modernizing at a global level. Task: Architect an enterprise datalakehouse and lead the development of ML prediction models with a cross-functional team. Action: Deployed a scalable datalakehouse on BigQuery, dbt and Airflow, automated ETL pipelines over 10+ data sources, optimized 50+ queries (from 15 min to 30 sec), put quality frameworks in place with Great Expectations (99.9% data accuracy across 5M+ records), and governed CI/CD checkpoints and model promotion to production in Azure DevOps. Result: Scaled ingestion from 50M to 500M+ records per day, reduced KPI delivery latency by ~40%, gave C-level executives real-time analytics, and reached 95%+ ML prediction accuracy.",
+                es: "Situación: Las capacidades de analítica e IA necesitaban modernizarse a nivel global. Tarea: Diseñar un datalakehouse corporativo y liderar el desarrollo de modelos de predicción ML con un equipo multifuncional. Acción: Despliegue de un datalakehouse escalable en BigQuery, dbt y Airflow, automatización de pipelines ETL sobre 10+ fuentes de datos, optimización de 50+ consultas (de 15 min a 30 seg), frameworks de calidad con Great Expectations (99.9% de precisión de datos en 5M+ registros) y gobierno de los checkpoints de CI/CD y la promoción de modelos a producción en Azure DevOps. Resultado: Ingesta escalada de 50M a 500M+ registros por día, reducción de ~40% en la latencia de entrega de KPIs, analítica en tiempo real para el C-level y 95%+ de precisión en predicción ML.",
             },
             metrics: [
+                { value: "500M+", label: { en: "records per day", es: "registros por día" } },
                 { value: "40%", label: { en: "faster KPI delivery", es: "entrega de KPIs más rápida" } },
                 { value: "95%+", label: { en: "ML prediction accuracy", es: "precisión de predicción ML" } },
                 { value: "99.9%", label: { en: "data accuracy", es: "precisión de datos" } },
                 { value: "30x", label: { en: "SQL query speedup", es: "aceleración de consultas SQL" } },
             ],
-            tech: ["BigQuery", "dbt", "Airflow", "Python", "SQL", "Power BI", "Great Expectations", "Azure DevOps"],
+            tech: ["BigQuery", "dbt", "Airflow", "Python", "SQL", "Power BI", "Great Expectations", "Azure DevOps", "Snowflake", "AWS"],
         },
         {
             category: "ai-agents",
@@ -460,8 +481,8 @@ export const content = {
             },
             company: "inDrive LATAM Delivery (2022 - 2024)",
             description: {
-                en: "Situation: Delivery operations across LATAM had to grow and become more efficient. Task: Implement product-led growth initiatives and refine performance tracking. Action: Led growth strategies and cross-functional projects with product, marketing and engineering, built KPI/OKR frameworks with advanced SQL, delivered 50+ executive dashboards, and was the primary liaison between Data Science teams in Mexico, India and Europe and Engineering. Result: 1.5x GMV growth, 40% MAU growth, 60% operations growth and a 20% increase in operational efficiency.",
-                es: "Situación: Las operaciones de delivery en LATAM tenían que crecer y ganar eficiencia. Tarea: Implementar iniciativas de crecimiento liderado por producto y afinar el seguimiento del desempeño. Acción: Liderazgo de estrategias de crecimiento y proyectos multifuncionales con producto, marketing e ingeniería, frameworks KPI/OKR con SQL avanzado, 50+ dashboards ejecutivos y enlace principal entre los equipos de Data Science en México, India y Europa e Ingeniería. Resultado: Crecimiento de 1.5x en GMV, 40% en MAU y 60% en operaciones, y 20% más de eficiencia operativa.",
+                en: "Situation: Delivery operations across LATAM had to grow and become more efficient. Task: Implement product-led growth initiatives and refine performance tracking. Action: Led growth strategies and cross-functional projects with product, marketing and engineering, built KPI/OKR frameworks with advanced SQL, ran A/B tests, deployed dynamic-pricing ML algorithms and GPT support agents, delivered 50+ executive dashboards, and was the primary liaison between Data Science teams in Mexico, India and Europe and Engineering. Result: 1.5x GMV growth, 40% MAU growth, 60% operations growth and a 20% increase in operational efficiency.",
+                es: "Situación: Las operaciones de delivery en LATAM tenían que crecer y ganar eficiencia. Tarea: Implementar iniciativas de crecimiento liderado por producto y afinar el seguimiento del desempeño. Acción: Liderazgo de estrategias de crecimiento y proyectos multifuncionales con producto, marketing e ingeniería, frameworks KPI/OKR con SQL avanzado, pruebas A/B, algoritmos de ML para precios dinámicos, agentes GPT de soporte, 50+ dashboards ejecutivos y enlace principal entre los equipos de Data Science en México, India y Europa e Ingeniería. Resultado: Crecimiento de 1.5x en GMV, 40% en MAU y 60% en operaciones, y 20% más de eficiencia operativa.",
             },
             metrics: [
                 { value: "1.5x", label: { en: "GMV growth across LATAM", es: "crecimiento de GMV en LATAM" } },
@@ -469,7 +490,7 @@ export const content = {
                 { value: "60%", label: { en: "operations growth", es: "crecimiento operativo" } },
                 { value: "50+", label: { en: "executive dashboards", es: "dashboards ejecutivos" } },
             ],
-            tech: ["SQL", "Python", "dbt", "Apache Superset", "PostgreSQL", "Salesforce", "Azure DevOps"],
+            tech: ["SQL", "Python", "dbt", "Apache Superset", "PostgreSQL", "Salesforce", "Azure DevOps", "A/B Testing", "Dynamic Pricing"],
         },
         {
             category: "product-growth",
@@ -479,15 +500,16 @@ export const content = {
             },
             company: "twinlu (2020 - 2022)",
             description: {
-                en: "Situation: Regional B2B clients needed to modernize their digital and e-commerce strategies. Task: Found and run a digital-transformation consultancy. Action: Defined the corporate strategy, managed the operating budget forecast, owned the P&L, and directed targeted automation and end-to-end process optimization for clients. Result: 50+ projects delivered to regional B2B clients across multiple industries, with a fully remote operation.",
-                es: "Situación: Clientes B2B regionales necesitaban modernizar sus estrategias digitales y de e-commerce. Tarea: Fundar y dirigir una consultoría de transformación digital. Acción: Definición de la estrategia corporativa, previsión del presupuesto operativo, responsabilidad del P&L y dirección de automatizaciones y optimización integral de procesos para los clientes. Resultado: 50+ proyectos entregados a clientes B2B regionales de múltiples industrias, con una operación completamente remota.",
+                en: "Situation: Regional B2B clients needed to modernize their digital and e-commerce strategies. Task: Found and run a digital-transformation consultancy. Action: Defined the corporate strategy, managed the operating budget forecast, owned the P&L, and directed targeted automation and end-to-end process optimization for clients. Result: 50+ regional B2B clients served across multiple industries and 3x average revenue growth for top clients, with a fully remote operation.",
+                es: "Situación: Clientes B2B regionales necesitaban modernizar sus estrategias digitales y de e-commerce. Tarea: Fundar y dirigir una consultoría de transformación digital. Acción: Definición de la estrategia corporativa, previsión del presupuesto operativo, responsabilidad del P&L y dirección de automatizaciones y optimización integral de procesos para los clientes. Resultado: 50+ clientes B2B regionales atendidos en múltiples industrias y un crecimiento promedio de 3x en los ingresos de los clientes principales, con una operación completamente remota.",
             },
             metrics: [
-                { value: "50+", label: { en: "projects delivered", es: "proyectos entregados" } },
+                { value: "50+", label: { en: "B2B clients", es: "clientes B2B" } },
+                { value: "3x", label: { en: "average revenue growth for top clients", es: "crecimiento promedio en ingresos de clientes principales" } },
                 { value: "P&L", label: { en: "owned as CEO", es: "a cargo como CEO" } },
                 { value: "2+", label: { en: "years of executive leadership", es: "años de liderazgo ejecutivo" } },
             ],
-            tech: ["Business Strategy", "Digital Transformation", "E-commerce", "P&L Management"],
+            tech: ["Business Strategy", "Digital Transformation", "E-commerce", "P&L Management", "OrientDB", "Tableau"],
         },
     ],
 
@@ -502,7 +524,7 @@ export const content = {
             badge: "AI/ML",
         },
         {
-            title: { en: "Master in Business Engineering (MBE)", es: "Máster en Ingeniería de Negocios (MBE)" },
+            title: { en: "Master in Business Engineering & Supply Chain (MBE)", es: "Máster en Ingeniería de Negocios y Cadena de Suministro (MBE)" },
             institution: "Universitat de Barcelona (2020 - 2022)",
             description: {
                 en: "Bridging business strategy with technological innovation, with an international focus that combines technical engineering and strategic corporate management.",
@@ -565,8 +587,10 @@ export const content = {
                 "Microsoft AI & ML Engineering · Microsoft",
                 "Agentic AI and AI Agents for Leaders · Vanderbilt University",
                 "Claude Code: Software Engineering with GenAI Agents · Vanderbilt University",
+                "Machine Learning in Production · DeepLearning.AI",
                 "AI Agents Fundamentals · Hugging Face",
                 "Generative AI for Executives and Business Leaders · IBM",
+                "Introduction to Deep Learning & Neural Networks · IBM",
             ],
         },
         {
@@ -585,6 +609,7 @@ export const content = {
             items: [
                 "Project Management Professional (PMP) · PMI",
                 "Certified Scrum Master · Scrum",
+                "Six Sigma Green Belt",
                 "AI Product Management · Duke University",
                 "IBM AI Product Manager · IBM & SkillUp EdTech",
                 "Generative AI for Project Managers · IBM & SkillUp EdTech",

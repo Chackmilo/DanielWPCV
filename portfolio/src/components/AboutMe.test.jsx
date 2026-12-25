@@ -15,7 +15,7 @@ describe('AboutMe Hero Bento component', () => {
         expect(screen.getByText(/Senior Data Strategy & Program Manager/i)).toBeInTheDocument()
         expect(screen.getByText('~40%')).toBeInTheDocument()
         expect(screen.getByText('1.5x')).toBeInTheDocument()
-        expect(screen.getByText('50+')).toBeInTheDocument()
+        expect(screen.getByText('500M+')).toBeInTheDocument()
         expect(screen.getByText('99.9%')).toBeInTheDocument()
     })
 
