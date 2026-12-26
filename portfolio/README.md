@@ -9,7 +9,7 @@ The core codebase for Daniel Pardo's professional executive portfolio, featuring
 ## 🌟 Tech Stack
 
 - **Frontend:** React 19, Vite 7, Tailwind CSS v4, Framer Motion
-- **AI Backend:** Python 3.12 / FastAPI (Serverless Functions on Vercel) with DeepSeek LLM (`deepseek-chat`)
+- **AI Backend:** Python 3.12 / FastAPI (Serverless Functions on Vercel) with Groq (`openai/gpt-oss-120b`), and DeepSeek (`deepseek-flash`) as fallback
 - **State & Routing:** React Context (Theme & Bilingual Language), `react-router-dom` v7, `react-helmet-async`
 - **Testing:** Vitest (Unit testing with Testing Library), Playwright (E2E browser automation)
 - **CI/CD & Hosting:** GitHub Actions CI, Vercel Serverless Hosting

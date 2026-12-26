@@ -12,7 +12,7 @@ import json
 import logging
 import asyncio
 from dotenv import load_dotenv
-from typing import List, Optional, Dict
+from typing import Any, List, Optional, Dict
 
 # ── Logging ──────────────────────────────────────────────────────────────────
 logger = logging.getLogger("nabla_chat")
@@ -52,7 +52,7 @@ for p in candidates:
         load_dotenv(p)
 
 # ── LLM Provider Configuration ──────────────────────────────────────────────
-def get_llm_providers() -> List[Dict[str, str]]:
+def get_llm_providers() -> List[Dict[str, Any]]:
     """Resolve active LLM providers in priority order. Groq first, DeepSeek as fallback."""
     providers = []
     groq_api_key = os.environ.get("GROQ_API_KEY")
@@ -71,12 +71,14 @@ def get_llm_providers() -> List[Dict[str, str]]:
             "provider": "DeepSeek",
             "api_url": "https://api.deepseek.com/chat/completions",
             "api_key": deepseek_api_key,
-            "model": "deepseek-chat",
+            "model": "deepseek-flash",
+            # It thinks by default, and that could use up max_tokens before the answer.
+            "options": {"thinking": {"type": "disabled"}},
         })
 
     return providers
 
-def get_llm_config() -> Optional[Dict[str, str]]:
+def get_llm_config() -> Optional[Dict[str, Any]]:
     """Backwards-compatible helper returning the primary LLM provider."""
     providers = get_llm_providers()
     return providers[0] if providers else None
@@ -181,7 +183,8 @@ async def chat(request: Request, body: ChatRequest):
                                 "messages": formatted_messages,
                                 "max_tokens": 300,
                                 "temperature": 0.3,
-                                "stream": True
+                                "stream": True,
+                                **provider.get("options", {})
                             },
                             timeout=30.0
                         ) as response:
@@ -245,7 +248,8 @@ async def chat(request: Request, body: ChatRequest):
                         "model": provider["model"],
                         "messages": formatted_messages,
                         "max_tokens": 300,
-                        "temperature": 0.3
+                        "temperature": 0.3,
+                        **provider.get("options", {})
                     }
                 )
 

@@ -38,7 +38,9 @@ def get_llm_providers():
             "provider": "DeepSeek",
             "api_url": "https://api.deepseek.com/chat/completions",
             "api_key": deepseek_api_key,
-            "model": "deepseek-chat",
+            "model": "deepseek-flash",
+            # It thinks by default, and that could use up max_tokens before the answer.
+            "options": {"thinking": {"type": "disabled"}},
         })
     return providers
 
@@ -79,7 +81,8 @@ def test_chat(message: str, test_name: str):
                         "model": config["model"],
                         "messages": messages,
                         "max_tokens": 300,
-                        "temperature": 0.3
+                        "temperature": 0.3,
+                        **config.get("options", {})
                     },
                     timeout=30
                 )
