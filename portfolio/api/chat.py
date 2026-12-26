@@ -52,6 +52,9 @@ for p in candidates:
         load_dotenv(p)
 
 # ── LLM Provider Configuration ──────────────────────────────────────────────
+# The limit covers the model's reasoning too: at 300, a question about several jobs got no answer at all.
+MAX_TOKENS = 1000
+
 def get_llm_providers() -> List[Dict[str, Any]]:
     """Resolve active LLM providers in priority order. Groq first, DeepSeek as fallback."""
     providers = []
@@ -63,6 +66,8 @@ def get_llm_providers() -> List[Dict[str, Any]]:
             "api_url": "https://api.groq.com/openai/v1/chat/completions",
             "api_key": groq_api_key,
             "model": model,
+            # gpt-oss always reasons; these questions only need it to look a fact up.
+            "options": {"reasoning_effort": "low"} if model.startswith("openai/gpt-oss") else {},
         })
 
     deepseek_api_key = os.environ.get("DEEPSEEK_API_KEY")
@@ -181,7 +186,7 @@ async def chat(request: Request, body: ChatRequest):
                             json={
                                 "model": provider["model"],
                                 "messages": formatted_messages,
-                                "max_tokens": 300,
+                                "max_tokens": MAX_TOKENS,
                                 "temperature": 0.3,
                                 "stream": True,
                                 **provider.get("options", {})
@@ -198,21 +203,29 @@ async def chat(request: Request, body: ChatRequest):
                                 yield f"data: {json.dumps({'error': 'AI service error'})}\n\n"
                                 return
 
+                            answered = False
                             async for line in response.aiter_lines():
                                 if not line:
                                     continue
                                 if line.startswith("data: "):
                                     data_str = line[6:].strip()
                                     if data_str == "[DONE]":
-                                        yield "data: [DONE]\n\n"
-                                        return
+                                        break
                                     try:
                                         chunk = json.loads(data_str)
                                         delta = chunk.get("choices", [{}])[0].get("delta", {}).get("content", "")
                                         if delta:
+                                            answered = True
                                             yield f"data: {json.dumps({'content': delta})}\n\n"
                                     except json.JSONDecodeError:
                                         continue
+                            if answered:
+                                yield "data: [DONE]\n\n"
+                                return
+                            logger.warning(f"Upstream {provider['provider']} streamed no content.")
+                            if p_idx + 1 < len(providers):
+                                continue  # Failover to next provider
+                            yield f"data: {json.dumps({'error': 'AI service error'})}\n\n"
                             return
                     except Exception as e:
                         logger.warning(f"Exception during stream with {provider['provider']}: {e}")
@@ -247,7 +260,7 @@ async def chat(request: Request, body: ChatRequest):
                     json={
                         "model": provider["model"],
                         "messages": formatted_messages,
-                        "max_tokens": 300,
+                        "max_tokens": MAX_TOKENS,
                         "temperature": 0.3,
                         **provider.get("options", {})
                     }
