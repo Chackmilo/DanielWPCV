@@ -53,7 +53,8 @@ for p in candidates:
 
 # ── LLM Provider Configuration ──────────────────────────────────────────────
 # The limit covers the model's reasoning too: at 300, a question about several jobs got no answer at all.
-MAX_TOKENS = 1000
+# Do not lower the reasoning effort to save tokens: at "low" it gave certifications the wrong year.
+MAX_TOKENS = 2000
 
 def get_llm_providers() -> List[Dict[str, Any]]:
     """Resolve active LLM providers in priority order. Groq first, DeepSeek as fallback."""
@@ -66,8 +67,6 @@ def get_llm_providers() -> List[Dict[str, Any]]:
             "api_url": "https://api.groq.com/openai/v1/chat/completions",
             "api_key": groq_api_key,
             "model": model,
-            # gpt-oss always reasons; these questions only need it to look a fact up.
-            "options": {"reasoning_effort": "low"} if model.startswith("openai/gpt-oss") else {},
         })
 
     deepseek_api_key = os.environ.get("DEEPSEEK_API_KEY")

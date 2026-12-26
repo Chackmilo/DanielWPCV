@@ -26,14 +26,11 @@ def get_llm_providers():
     providers = []
     groq_api_key = os.getenv("GROQ_API_KEY")
     if groq_api_key:
-        model = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
         providers.append({
             "provider": "Groq",
             "api_url": "https://api.groq.com/openai/v1/chat/completions",
             "api_key": groq_api_key,
-            "model": model,
-            # gpt-oss always reasons; these questions only need it to look a fact up.
-            "options": {"reasoning_effort": "low"} if model.startswith("openai/gpt-oss") else {},
+            "model": os.getenv("GROQ_MODEL", "openai/gpt-oss-120b"),
         })
     deepseek_api_key = os.getenv("DEEPSEEK_API_KEY")
     if deepseek_api_key:
@@ -83,7 +80,7 @@ def test_chat(message: str, test_name: str):
                     json={
                         "model": config["model"],
                         "messages": messages,
-                        "max_tokens": 1000,
+                        "max_tokens": 2000,
                         "temperature": 0.3,
                         **config.get("options", {})
                     },
