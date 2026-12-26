@@ -10,8 +10,8 @@ const CHIPS = [
     {
         id: 'datalakehouse',
         icon: '📊',
-        en: 'Tell me about the Datalakehouse at RippleNami.',
-        es: 'Cuéntame sobre el Datalakehouse en RippleNami.'
+        en: 'Tell me about the data lakehouse at RippleNami.',
+        es: 'Cuéntame sobre el data lakehouse en RippleNami.'
     },
     {
         id: 'growth',

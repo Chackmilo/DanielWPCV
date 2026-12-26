@@ -55,7 +55,7 @@ const TimelineCard = memo(function TimelineCard({ item, index }) {
                     <div>
                         <div className="flex items-center gap-2 flex-wrap mb-1">
                             <span className="font-heading text-xl sm:text-2xl font-bold text-primary dark:text-white">
-                                {item.company}
+                                {t(item.company.en, item.company.es)}
                             </span>
                             {item.isCurrent && (
                                 <span className="text-[10px] uppercase font-bold tracking-widest px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 border border-emerald-500/30">

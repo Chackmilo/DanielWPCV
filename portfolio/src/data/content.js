@@ -14,8 +14,8 @@ export const content = {
         title: { en: "About Me", es: "Sobre Mí" },
         headline: "Daniel Camilo Pardo Figueroa",
         subtitle: {
-            en: "Senior Data Strategy & Program Manager | Data & AI Strategy · Digital Products · BI · ML · GenAI",
-            es: "Senior Data Strategy & Program Manager | Estrategia de Datos e IA · Productos Digitales · BI · ML · GenAI",
+            en: "Senior AI, Data & Business Intelligence Analyst | Data & AI Strategy · Digital Products · BI · ML · GenAI",
+            es: "Senior AI, Data & Business Intelligence Analyst | Estrategia de Datos e IA · Productos Digitales · BI · ML · GenAI",
         },
         statusBadge: {
             en: "Available for Strategic Roles",
@@ -24,8 +24,8 @@ export const content = {
         whoIAm: {
             title: { en: "Executive Profile & Value Proposition", es: "Perfil Ejecutivo y Propuesta de Valor" },
             text: {
-                en: "Industrial and Chemical Engineer (Master in Business Engineering & Supply Chain) with 14+ years in data, analytics and digital transformation across LATAM, the US, Europe and Africa. At RippleNami I architected an enterprise datalakehouse (99.9% data accuracy across 5M+ records), scaled ingestion from 50M to 500M+ records per day and led ML prediction models reaching 95%+ accuracy. At inDrive I led product-led growth (1.5x GMV, 40% MAU) and delivered 50+ executive dashboards. As co-founder and CEO of twinlu, I owned the P&L. Today I build production AI agents for clients through NablaOps.",
-                es: "Ingeniero Industrial y Químico (Máster en Ingeniería de Negocios y Cadena de Suministro) con más de 14 años en datos, analítica y transformación digital en LATAM, EE. UU., Europa y África. En RippleNami diseñé un datalakehouse corporativo (99.9% de precisión de datos en 5M+ registros), escalé la ingesta de 50M a 500M+ registros por día y lideré modelos de predicción ML con 95%+ de precisión. En inDrive lideré el crecimiento de producto (1.5x en GMV, 40% en MAU) y entregué 50+ dashboards ejecutivos. Como cofundador y CEO de twinlu respondí por el P&L. Hoy construyo agentes de IA en producción para clientes a través de NablaOps.",
+                en: "Industrial and Chemical Engineer (Master in Business Engineering & Supply Chain) with 11+ years in data, analytics and digital transformation across LATAM, the US, Europe and Africa. At RippleNami I architected an enterprise data lakehouse (99.9% data accuracy across 5M+ records), scaled ingestion from 50M to 500M+ records per day and led ML prediction models reaching 95%+ accuracy. At inDrive I led product-led growth (1.5x GMV, 40% MAU) and delivered 50+ executive dashboards. As co-founder and CEO of twinlu, I owned the P&L. Today I build production AI agents for clients through NablaOps.",
+                es: "Ingeniero Industrial y Químico (Máster en Ingeniería de Negocios y Cadena de Suministro) con más de 11 años en datos, analítica y transformación digital en LATAM, EE. UU., Europa y África. En RippleNami diseñé un data lakehouse corporativo (99.9% de precisión de datos en 5M+ registros), escalé la ingesta de 50M a 500M+ registros por día y lideré modelos de predicción ML con 95%+ de precisión. En inDrive lideré el crecimiento de producto (1.5x en GMV, 40% en MAU) y entregué 50+ dashboards ejecutivos. Como cofundador y CEO de twinlu respondí por el P&L. Hoy construyo agentes de IA en producción para clientes a través de NablaOps.",
             },
         },
         executiveCards: [
@@ -117,39 +117,43 @@ export const content = {
         {
             id: "ripplenami",
             period: "2025 - Present",
-            role: { en: "Senior Data Strategy & Program Manager", es: "Senior Data Strategy & Program Manager" },
-            company: "RippleNami",
+            role: { en: "Senior AI, Data & Business Intelligence Analyst", es: "Senior AI, Data & Business Intelligence Analyst" },
+            company: { en: "RippleNami", es: "RippleNami" },
             location: "USA / Global Remote",
             isCurrent: true,
             achievements: [
                 {
-                    en: "Architected and deployed a scalable enterprise datalakehouse (BigQuery, dbt, Airflow, Great Expectations): 50+ queries cut from 15 minutes to 30 seconds (30x faster) and 99.9% data accuracy across 5M+ records.",
-                    es: "Diseñó y desplegó un datalakehouse corporativo escalable (BigQuery, dbt, Airflow, Great Expectations): 50+ consultas reducidas de 15 minutos a 30 segundos (30x más rápido) y 99.9% de precisión de datos en 5M+ registros.",
+                    en: "Architected and deployed a scalable enterprise data lakehouse (BigQuery, dbt, Airflow, Great Expectations): 50+ queries cut from 15 minutes to 30 seconds (30x faster) and 99.9% data accuracy across 5M+ records.",
+                    es: "Diseñó y desplegó un data lakehouse corporativo escalable (BigQuery, dbt, Airflow, Great Expectations): 50+ consultas reducidas de 15 minutos a 30 segundos (30x más rápido) y 99.9% de precisión de datos en 5M+ registros.",
                 },
                 {
                     en: "Designed automated KPI/OKR frameworks with Python and Airflow, reducing executive reporting latency by ~40% and enabling real-time analytics for C-level executives.",
                     es: "Diseñó frameworks automatizados de KPI/OKR con Python y Airflow, reduciendo ~40% la latencia de los reportes ejecutivos y habilitando analítica en tiempo real para el C-level.",
                 },
                 {
+                    en: "Oversaw the development of Superset and Power BI dashboards on advanced SQL models, standardizing KPI reporting and delivering executive-ready insights for weekly C-level reviews.",
+                    es: "Supervisó el desarrollo de dashboards en Superset y Power BI sobre modelos SQL avanzados, estandarizando el reporte de KPI y entregando hallazgos listos para las revisiones semanales de la alta dirección.",
+                },
+                {
                     en: "Led the development of ML prediction models reaching 95%+ accuracy, prioritizing the model roadmap and governing readiness gates with Data Science leads.",
                     es: "Lideró el desarrollo de modelos de predicción ML con 95%+ de precisión, priorizando el roadmap de modelos y gobernando los gates de readiness con los líderes de Data Science.",
                 },
                 {
-                    en: "Designed and automated ETL pipelines in Python and Airflow that unify 10+ data sources, scaling ingestion from 50M to 500M+ records per day.",
-                    es: "Diseñó y automatizó pipelines ETL en Python y Airflow que unifican 10+ fuentes de datos, escalando la ingesta de 50M a 500M+ registros por día.",
+                    en: "Designed and automated SQL and NoSQL data pipelines (ETL) in Python and Airflow that unify 10+ data sources in the lakehouse, scaling ingestion from 50M to 500M+ records per day.",
+                    es: "Diseñó y automatizó pipelines de datos SQL y NoSQL (ETL) en Python y Airflow que unifican 10+ fuentes en el lakehouse, escalando la ingesta de 50M a 500M+ registros por día.",
                 },
                 {
                     en: "Orchestrated five concurrent Data Science and Engineering workstreams, and mentored a team of five Data Engineers and ML specialists.",
                     es: "Orquestó cinco workstreams simultáneos de Data Science e Ingeniería, y dio mentoría a un equipo de cinco ingenieros de datos y especialistas en ML.",
                 },
             ],
-            tech: ["BigQuery", "dbt", "Airflow", "Python", "SQL", "Power BI", "Great Expectations", "Azure DevOps", "Snowflake", "AWS"],
+            tech: ["BigQuery", "dbt", "Airflow", "Python", "SQL", "Power BI", "Apache Superset", "Great Expectations", "Azure DevOps", "Snowflake", "AWS"],
         },
         {
             id: "nablaops",
             period: "2024 - Present",
-            role: { en: "Founder & Consulting Lead", es: "Fundador & Líder de Consultoría" },
-            company: "NablaOps",
+            role: { en: "Founder & Consulting Lead", es: "Fundador y Líder de Consultoría" },
+            company: { en: "NablaOps", es: "NablaOps" },
             location: "Bogotá / Remote",
             isCurrent: true,
             achievements: [
@@ -172,8 +176,8 @@ export const content = {
             id: "indrive",
             period: "2022 - 2024",
             role: { en: "Senior Product & Growth Manager", es: "Senior Product & Growth Manager" },
-            company: "inDrive LATAM Delivery",
-            location: "LATAM / Regional",
+            company: { en: "inDrive LATAM Delivery", es: "inDrive LATAM Delivery" },
+            location: "Bogotá, Colombia",
             isCurrent: false,
             achievements: [
                 {
@@ -193,8 +197,8 @@ export const content = {
                     es: "Desplegó algoritmos de ML para precios dinámicos y agentes GPT para soporte al cliente, e hizo pruebas A/B.",
                 },
                 {
-                    en: "Collaborated with engineering teams on the data warehouse design for B2B and P2P users, and developed Python ETL scripts for operational and financial data.",
-                    es: "Trabajó con los equipos de ingeniería en el diseño del data warehouse para usuarios B2B y P2P, y desarrolló scripts ETL en Python para datos operativos y financieros.",
+                    en: "Collaborated with engineering teams on the data warehouse design for B2B and P2P users, developed Python ETL scripts for operational and financial data, and turned that data into insights that shaped strategic decisions.",
+                    es: "Trabajó con los equipos de ingeniería en el diseño del data warehouse para usuarios B2B y P2P, desarrolló scripts ETL en Python para datos operativos y financieros, y convirtió esos datos en hallazgos que influyeron en decisiones estratégicas.",
                 },
             ],
             tech: ["SQL", "Python", "dbt", "Power BI", "Apache Superset", "Salesforce", "Azure DevOps", "Snowflake", "A/B Testing"],
@@ -203,13 +207,13 @@ export const content = {
             id: "twinlu",
             period: "2020 - 2022",
             role: { en: "CEO & Co-Founder", es: "CEO y Cofundador" },
-            company: "twinlu",
-            location: "Colombia / Spain",
+            company: { en: "twinlu", es: "twinlu" },
+            location: "Bogotá / Remote",
             isCurrent: false,
             achievements: [
                 {
-                    en: "Co-founded and led a digital-transformation consultancy, defining its corporate strategy, managing the operating budget forecast and owning the P&L.",
-                    es: "Cofundó y lideró una consultoría de transformación digital, definiendo la estrategia corporativa, gestionando la previsión del presupuesto operativo y respondiendo por el P&L.",
+                    en: "Co-founded and led a digital-transformation consultancy, defining its corporate strategy, managing the operating budget forecast and risk, and owning the P&L.",
+                    es: "Cofundó y lideró una consultoría de transformación digital, definiendo la estrategia corporativa, gestionando la previsión del presupuesto operativo y los riesgos, y respondiendo por el P&L.",
                 },
                 {
                     en: "Modernized digital and e-commerce strategies for 50+ regional B2B clients across multiple industries, with targeted automation, end-to-end process optimization and 3x average revenue growth for top clients.",
@@ -223,13 +227,67 @@ export const content = {
             tech: ["Business Strategy", "Digital Transformation", "E-commerce", "P&L Management", "Budget Management", "OrientDB", "Tableau", "Snowflake"],
         },
         {
-            id: "mintic",
-            period: "2017 - 2021",
-            role: { en: "Program & Data Manager", es: "Gerente de Programa y Datos" },
-            company: "MinTIC (Ministerio de Tecnologías de la Información y las Comunicaciones)",
+            id: "urt",
+            period: "2021 - 2022",
+            role: { en: "BI & Project Manager", es: "Gerente de BI y Proyectos" },
+            company: { en: "Land Restitution Unit (URT), Colombia", es: "Unidad de Restitución de Tierras (URT)" },
             location: "Bogotá, Colombia",
             isCurrent: false,
             achievements: [
+                {
+                    en: "Led Agile (Scrum) software development teams through the SDLC, driving digital transformation.",
+                    es: "Lideró equipos ágiles (Scrum) de desarrollo de software a lo largo del SDLC, impulsando la transformación digital.",
+                },
+                {
+                    en: "Spearheaded strategy with business intelligence, fostering a data-driven culture to support informed decisions aligned with the digital product goals.",
+                    es: "Lideró la estrategia con inteligencia de negocios, fomentando una cultura basada en datos para apoyar decisiones informadas y alineadas con las metas de los productos digitales.",
+                },
+                {
+                    en: "Conducted strategic planning and operational budget forecasting to ensure project viability and growth.",
+                    es: "Realizó la planeación estratégica y la proyección del presupuesto operativo para asegurar la viabilidad y el crecimiento de los proyectos.",
+                },
+            ],
+            tech: ["Scrum", "SDLC", "Business Intelligence", "Strategic Planning", "Budget Forecasting"],
+        },
+        {
+            id: "procuraduria",
+            period: "2020 - 2021",
+            role: { en: "Product and Project Manager", es: "Gerente de Producto y Proyectos" },
+            company: { en: "Office of the Inspector General of Colombia (Procuraduría)", es: "Procuraduría General de la Nación" },
+            location: "Bogotá, Colombia",
+            isCurrent: false,
+            achievements: [
+                {
+                    en: "Directed a project portfolio, building strong client relationships to align expectations and deliver results.",
+                    es: "Dirigió un portafolio de proyectos, construyendo relaciones sólidas con los clientes para alinear expectativas y dar resultados.",
+                },
+                {
+                    en: "Conducted economic and financial analysis to define budgets, keeping projects financially viable and aligned with strategic goals.",
+                    es: "Realizó análisis económico y financiero para definir los presupuestos, manteniendo los proyectos viables y alineados con las metas estratégicas.",
+                },
+                {
+                    en: "Oversaw risk management, team leadership and personnel coordination, ensuring effective resource allocation and team performance.",
+                    es: "Supervisó la gestión de riesgos, el liderazgo de equipos y la coordinación del personal, asegurando la asignación efectiva de recursos y el desempeño del equipo.",
+                },
+            ],
+            tech: ["Project Management", "Financial Analysis", "Budget Management", "Risk Management", "Team Leadership"],
+        },
+        {
+            id: "mintic",
+            period: "2019 - 2020",
+            role: { en: "PMO, Finance and Strategic Manager", es: "Gerente de PMO, Finanzas y Estrategia" },
+            company: { en: "Ministry of Information and Communication Technologies (MinTIC), Colombia", es: "Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC)" },
+            location: "Bogotá, Colombia",
+            isCurrent: false,
+            achievements: [
+                {
+                    en: "Planned and monitored a portfolio of digital-transformation projects with Lean, Kanban and Waterfall, to advance the IT industry and digital commerce.",
+                    es: "Planeó e hizo seguimiento a un portafolio de proyectos de transformación digital con Lean, Kanban y Waterfall, para impulsar la industria de TI y el comercio digital.",
+                },
+                {
+                    en: "Achieved a portfolio recovery of over 40% through effective project management.",
+                    es: "Logró una recuperación de cartera de más del 40% mediante una gestión de proyectos efectiva.",
+                },
                 {
                     en: "Coordinated large-scale cross-agency data initiatives, managing timelines, milestone deliverables and multi-stakeholder communications within strict public-sector constraints.",
                     es: "Coordinó iniciativas de datos entre agencias a gran escala, gestionando cronogramas, entregables y comunicaciones con múltiples stakeholders dentro de las restricciones estrictas del sector público.",
@@ -239,13 +297,13 @@ export const content = {
                     es: "Entregó reportes estratégicos de gobierno y dashboards de control en Tableau del avance presupuestal y físico de los proyectos, que apoyaron directamente la recuperación de ingresos y la optimización presupuestal.",
                 },
             ],
-            tech: ["Program Management", "Stakeholder Management", "SQL", "Power BI", "Tableau"],
+            tech: ["PMO", "Program Management", "Stakeholder Management", "SQL", "Power BI", "Tableau"],
         },
         {
             id: "dnp",
-            period: "2013 - 2016",
+            period: "2017 - 2019",
             role: { en: "Business Process Manager", es: "Gerente de Procesos de Negocio" },
-            company: "DNP (Departamento Nacional de Planeación)",
+            company: { en: "National Planning Department (DNP), Colombia", es: "Departamento Nacional de Planeación (DNP)" },
             location: "Bogotá, Colombia",
             isCurrent: false,
             achievements: [
@@ -257,8 +315,46 @@ export const content = {
                     en: "Optimized national supply-chain and operational workflows using forecasting, process improvement and data-driven decision frameworks.",
                     es: "Optimizó la cadena de suministro nacional y los flujos operativos con forecasting, mejora de procesos y marcos de decisión basados en datos.",
                 },
+                {
+                    en: "Conducted budget forecasting to secure the financial viability and resource allocation of projects.",
+                    es: "Realizó proyecciones de presupuesto para asegurar la viabilidad financiera y la asignación de recursos de los proyectos.",
+                },
             ],
             tech: ["Forecasting", "Process Improvement", "Supply Chain", "Data Integration", "Digital Transformation"],
+        },
+        {
+            id: "alcaldia",
+            period: "2016 - 2017",
+            role: { en: "Operational Specialist", es: "Especialista de Operaciones" },
+            company: { en: "General Secretariat, Mayor's Office of Bogotá", es: "Secretaría General de la Alcaldía Mayor de Bogotá" },
+            location: "Bogotá, Colombia",
+            isCurrent: false,
+            achievements: [
+                {
+                    en: "Supported the Planning Advisory Office to improve the effectiveness and strategic alignment of its projects.",
+                    es: "Apoyó a la Oficina Asesora de Planeación para mejorar la efectividad y la alineación estratégica de sus proyectos.",
+                },
+                {
+                    en: "Implemented an Integrated Management System (HSEQ) for health, safety, environmental and quality standards.",
+                    es: "Implementó un Sistema Integrado de Gestión (HSEQ) para los estándares de salud, seguridad, medio ambiente y calidad.",
+                },
+            ],
+            tech: ["Strategic Planning", "HSEQ"],
+        },
+        {
+            id: "ungrd",
+            period: "2015",
+            role: { en: "Assistant Manager Supply Chain", es: "Subgerente de Cadena de Suministro" },
+            company: { en: "National Unit for Disaster Risk Management (UNGRD), Colombia", es: "Unidad Nacional para la Gestión del Riesgo de Desastres (UNGRD)" },
+            location: "Bogotá, Colombia",
+            isCurrent: false,
+            achievements: [
+                {
+                    en: "Supervised the execution and monitoring of the supply chain to mitigate technological risks, ensuring operational continuity and efficiency.",
+                    es: "Supervisó la ejecución y el seguimiento de la cadena de suministro para mitigar riesgos tecnológicos, asegurando la continuidad y la eficiencia de la operación.",
+                },
+            ],
+            tech: ["Supply Chain", "Risk Management"],
         },
     ],
 
@@ -336,13 +432,13 @@ export const content = {
         {
             category: "data-strategy",
             title: {
-                en: "Senior Data Strategy & Program Manager",
-                es: "Senior Data Strategy & Program Manager",
+                en: "Senior AI, Data & Business Intelligence Analyst",
+                es: "Senior AI, Data & Business Intelligence Analyst",
             },
             company: "RippleNami (2025 - Present)",
             description: {
-                en: "Situation: Analytics and AI capabilities needed modernizing at a global level. Task: Architect an enterprise datalakehouse and lead the development of ML prediction models with a cross-functional team. Action: Deployed a scalable datalakehouse on BigQuery, dbt and Airflow, automated ETL pipelines over 10+ data sources, optimized 50+ queries (from 15 min to 30 sec), put quality frameworks in place with Great Expectations (99.9% data accuracy across 5M+ records), and governed CI/CD checkpoints and model promotion to production in Azure DevOps. Result: Scaled ingestion from 50M to 500M+ records per day, reduced KPI delivery latency by ~40%, gave C-level executives real-time analytics, and reached 95%+ ML prediction accuracy.",
-                es: "Situación: Las capacidades de analítica e IA necesitaban modernizarse a nivel global. Tarea: Diseñar un datalakehouse corporativo y liderar el desarrollo de modelos de predicción ML con un equipo multifuncional. Acción: Despliegue de un datalakehouse escalable en BigQuery, dbt y Airflow, automatización de pipelines ETL sobre 10+ fuentes de datos, optimización de 50+ consultas (de 15 min a 30 seg), frameworks de calidad con Great Expectations (99.9% de precisión de datos en 5M+ registros) y gobierno de los checkpoints de CI/CD y la promoción de modelos a producción en Azure DevOps. Resultado: Ingesta escalada de 50M a 500M+ registros por día, reducción de ~40% en la latencia de entrega de KPIs, analítica en tiempo real para el C-level y 95%+ de precisión en predicción ML.",
+                en: "Situation: Analytics and AI capabilities needed modernizing at a global level. Task: Architect an enterprise data lakehouse and lead the development of ML prediction models with a cross-functional team. Action: Deployed a scalable data lakehouse on BigQuery, dbt and Airflow, automated ETL pipelines over 10+ data sources, optimized 50+ queries (from 15 min to 30 sec), put quality frameworks in place with Great Expectations (99.9% data accuracy across 5M+ records), and governed CI/CD checkpoints and model promotion to production in Azure DevOps. Result: Scaled ingestion from 50M to 500M+ records per day, reduced KPI delivery latency by ~40%, gave C-level executives real-time analytics, and reached 95%+ ML prediction accuracy.",
+                es: "Situación: Las capacidades de analítica e IA necesitaban modernizarse a nivel global. Tarea: Diseñar un data lakehouse corporativo y liderar el desarrollo de modelos de predicción ML con un equipo multifuncional. Acción: Despliegue de un data lakehouse escalable en BigQuery, dbt y Airflow, automatización de pipelines ETL sobre 10+ fuentes de datos, optimización de 50+ consultas (de 15 min a 30 seg), frameworks de calidad con Great Expectations (99.9% de precisión de datos en 5M+ registros) y gobierno de los checkpoints de CI/CD y la promoción de modelos a producción en Azure DevOps. Resultado: Ingesta escalada de 50M a 500M+ registros por día, reducción de ~40% en la latencia de entrega de KPIs, analítica en tiempo real para el C-level y 95%+ de precisión en predicción ML.",
             },
             metrics: [
                 { value: "500M+", label: { en: "records per day", es: "registros por día" } },
@@ -525,7 +621,7 @@ export const content = {
         },
         {
             title: { en: "Master in Business Engineering & Supply Chain (MBE)", es: "Máster en Ingeniería de Negocios y Cadena de Suministro (MBE)" },
-            institution: "Universitat de Barcelona (2020 - 2022)",
+            institution: "Universitat de Barcelona (2020 - 2021)",
             description: {
                 en: "Bridging business strategy with technological innovation, with an international focus that combines technical engineering and strategic corporate management.",
                 es: "Unión de estrategia de negocio con innovación tecnológica, con un enfoque internacional que combina ingeniería técnica y gestión corporativa estratégica.",
@@ -584,38 +680,44 @@ export const content = {
         {
             category: { en: "AI, Machine Learning & Agentic Systems", es: "IA, Machine Learning y Sistemas Agénticos" },
             items: [
-                "Microsoft AI & ML Engineering · Microsoft",
-                "Agentic AI and AI Agents for Leaders · Vanderbilt University",
-                "Claude Code: Software Engineering with GenAI Agents · Vanderbilt University",
-                "Machine Learning in Production · DeepLearning.AI",
-                "AI Agents Fundamentals · Hugging Face",
-                "Generative AI for Executives and Business Leaders · IBM",
-                "Introduction to Deep Learning & Neural Networks · IBM",
+                "Microsoft AI & ML Engineering · Microsoft (2026)",
+                "Machine Learning in Production · DeepLearning.AI (2026)",
+                "Google AI Professional Certificate · Google (2026)",
+                "Agentic AI and AI Agents for Leaders · Vanderbilt University (2025)",
+                "Claude Code: Software Engineering with Generative AI Agents · Vanderbilt University (2025)",
+                "Introduction to Deep Learning & Neural Networks with Keras · IBM (2025)",
+                "AI Agents Fundamentals · Hugging Face (2025)",
+                "Generative AI for Executives and Business Leaders · IBM (2025)",
+                "AI For Everyone · DeepLearning.AI (2024)",
             ],
         },
         {
             category: { en: "Data Analytics, Cloud & Engineering", es: "Analítica de Datos, Cloud e Ingeniería" },
             items: [
-                "Google Cloud Platform (GCP) Certified · Google",
-                "Google Advanced Data Analytics · Google",
-                "Google Data Analytics · Google",
-                "Generative AI for BI Analysts · IBM",
-                "Create Interactive Dashboards with Streamlit and Python · Coursera",
-                "Key Technologies for Business · IBM",
+                "Google Cloud Platform (GCP) Certified · Google (2025)",
+                "Google Advanced Data Analytics · Google (2026)",
+                "Google Data Analytics · Google (2025)",
+                "Data Analysis with R Programming · Google (2025)",
+                "Create Interactive Dashboards with Streamlit and Python · Coursera Project Network (2025)",
+                "Generative AI for Business Intelligence (BI) Analysts · IBM & SkillUp EdTech (2024)",
+                "Business Analytics · Campus BBVA (2024)",
+                "Introduction to Software Engineering · IBM (2025)",
+                "Key Technologies for Business · IBM (2025)",
             ],
         },
         {
             category: { en: "Project Management, Agile & Product Leadership", es: "Gestión de Proyectos, Ágil y Liderazgo de Producto" },
             items: [
-                "Project Management Professional (PMP) · PMI",
-                "Certified Scrum Master · Scrum",
+                "Project Management Professional (PMP) · PMI (2024)",
+                "Certified Scrum Master · Scrum (2024)",
                 "Six Sigma Green Belt",
-                "AI Product Management · Duke University",
-                "IBM AI Product Manager · IBM & SkillUp EdTech",
-                "Generative AI for Project Managers · IBM & SkillUp EdTech",
-                "Applied Scrum for Agile Project Management · University of Maryland",
-                "Google Project Management · Google",
-                "Jira Project Management · Coursera",
+                "IBM Product Manager · IBM (2026)",
+                "IBM AI Product Manager · IBM & SkillUp EdTech (2025)",
+                "AI Product Management · Duke University (2025)",
+                "Generative AI for Project Managers · IBM & SkillUp EdTech (2025)",
+                "Project Management and User Stories with Jira · Coursera Project Network (2025)",
+                "Applied Scrum for Agile Project Management · University of Maryland (2024)",
+                "Google Project Management · Google (2024)",
             ],
         },
     ],
@@ -656,14 +758,14 @@ export const content = {
 
     footer: {
         title: "DANIEL CAMILO PARDO FIGUEROA",
-        role: "Senior Data Strategy & Program Manager | Data & AI Strategy · Digital Products · BI · ML · GenAI",
+        role: "Senior AI, Data & Business Intelligence Analyst | Data & AI Strategy · Digital Products · BI · ML · GenAI",
         linkedinLabel: { en: "LinkedIn Profile", es: "Perfil de LinkedIn" },
         languages: {
             title: { en: "Languages", es: "Idiomas" },
             items: [
                 { en: "Spanish - Native", es: "Español - Nativo" },
-                { en: "English - Advanced, Fluent (B2)", es: "Inglés - Avanzado, Fluido (B2)" },
-                { en: "German - Basic (A2)", es: "Alemán - Básico (A2)" },
+                { en: "English - Advanced (C1, EF SET)", es: "Inglés - Avanzado (C1, EF SET)" },
+                { en: "German - Basic", es: "Alemán - Básico" },
             ],
         },
         copyright: {
@@ -674,12 +776,12 @@ export const content = {
 
     meta: {
         title: {
-            en: "Daniel Camilo Pardo | Senior Data Strategy & Program Manager",
-            es: "Daniel Camilo Pardo | Senior Data Strategy & Program Manager",
+            en: "Daniel Camilo Pardo | Senior AI, Data & Business Intelligence Analyst",
+            es: "Daniel Camilo Pardo | Senior AI, Data & Business Intelligence Analyst",
         },
         description: {
-            en: "Executive portfolio of Daniel Camilo Pardo Figueroa, Senior Data Strategy & Program Manager: BigQuery and dbt lakehouses, product-led growth across LATAM, and production AI agents.",
-            es: "Portafolio ejecutivo de Daniel Camilo Pardo Figueroa, Senior Data Strategy & Program Manager: lakehouses en BigQuery y dbt, crecimiento de producto en LATAM y agentes de IA en producción.",
+            en: "Executive portfolio of Daniel Camilo Pardo Figueroa, Senior AI, Data & Business Intelligence Analyst: BigQuery and dbt lakehouses, product-led growth across LATAM, and production AI agents.",
+            es: "Portafolio ejecutivo de Daniel Camilo Pardo Figueroa, Senior AI, Data & Business Intelligence Analyst: lakehouses en BigQuery y dbt, crecimiento de producto en LATAM y agentes de IA en producción.",
         },
     },
 };

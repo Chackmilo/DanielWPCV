@@ -12,7 +12,7 @@ describe('AboutMe Hero Bento component', () => {
         )
 
         expect(screen.getByText('Daniel Camilo Pardo Figueroa')).toBeInTheDocument()
-        expect(screen.getByText(/Senior Data Strategy & Program Manager/i)).toBeInTheDocument()
+        expect(screen.getByText(/Senior AI, Data & Business Intelligence Analyst/i)).toBeInTheDocument()
         expect(screen.getByText('~40%')).toBeInTheDocument()
         expect(screen.getByText('1.5x')).toBeInTheDocument()
         expect(screen.getByText('500M+')).toBeInTheDocument()

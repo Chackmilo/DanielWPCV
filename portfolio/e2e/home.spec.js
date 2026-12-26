@@ -40,9 +40,9 @@ test.describe('Home page', () => {
         await expect(page.getByText('Microsoft AI & Machine Learning Engineer').first()).toBeVisible()
     })
 
-    test('renders fluent English in footer', async ({ page }) => {
+    test('renders the certified English level in the footer', async ({ page }) => {
         await page.goto('/')
-        await expect(page.getByText(/Advanced, Fluent \(B2\)|Avanzado, Fluido \(B2\)/i)).toBeVisible()
+        await expect(page.getByText(/Advanced \(C1, EF SET\)|Avanzado \(C1, EF SET\)/i)).toBeVisible()
     })
 
     test('renders Certifications before Blog in the DOM for scroll-spy accuracy', async ({ page }) => {

@@ -12,7 +12,7 @@ describe('QuickChips component', () => {
         )
 
         expect(screen.getByText(/What is Daniel's experience in GenAI/i)).toBeInTheDocument()
-        expect(screen.getByText(/Tell me about the Datalakehouse/i)).toBeInTheDocument()
+        expect(screen.getByText(/Tell me about the data lakehouse/i)).toBeInTheDocument()
     })
 
     it('triggers onSelect callback when a chip is clicked', () => {

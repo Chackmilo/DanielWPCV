@@ -14,7 +14,7 @@ export const blogPosts = [
             en: `
 ### Where It All Started
 
-Before I ever wrote a line of Python or architected a datalakehouse, I managed something far messier: government projects. As Business Process Manager at DNP (Colombia's National Planning Department) and Program & Data Manager at the Ministry of Information Technologies, I learned a lesson that still defines how I work today — *the hardest part of any transformation is never the technology. It's the alignment.*
+Before I ever wrote a line of Python or architected a data lakehouse, I managed something far messier: government projects. As Business Process Manager at DNP (Colombia's National Planning Department) and PMO, Finance and Strategic Manager at MinTIC (the Ministry of Information and Communication Technologies), I learned a lesson that still defines how I work today — *the hardest part of any transformation is never the technology. It's the alignment.*
 
 Aligning a ministry with 200+ employees toward a single strategic objective, navigating political cycles, managing budgets under public scrutiny, and delivering measurable results with finite resources — that was my training ground. And honestly, it was harder than anything I've faced since in the private sector.
 
@@ -52,7 +52,7 @@ The difference is speed. What used to take a 6-month government procurement cycl
 
 ### What I've Learned
 
-If I had to distill 14 years of experience into a few principles, they would be:
+If I had to distill more than a decade of experience into a few principles, they would be:
 
 1. **Technology is the easy part.** Alignment, governance, and stakeholder management are what determine whether a data initiative succeeds or becomes shelfware.
 
@@ -69,7 +69,7 @@ That's the compound effect of a non-linear career. And I wouldn't trade it for a
             es: `
 ### Donde Todo Comenzó
 
-Antes de escribir una sola línea de Python o diseñar un datalakehouse, gestioné algo mucho más complejo: proyectos gubernamentales. Como Gerente de Procesos de Negocio en el DNP (Departamento Nacional de Planeación) y Gerente de Programa y Datos en el MinTIC, aprendí una lección que sigue definiendo cómo trabajo hoy — *lo más difícil de cualquier transformación nunca es la tecnología. Es la alineación.*
+Antes de escribir una sola línea de Python o diseñar un data lakehouse, gestioné algo mucho más complejo: proyectos gubernamentales. Como Gerente de Procesos de Negocio en el DNP (Departamento Nacional de Planeación) y Gerente de PMO, Finanzas y Estrategia en el MinTIC, aprendí una lección que sigue definiendo cómo trabajo hoy — *lo más difícil de cualquier transformación nunca es la tecnología. Es la alineación.*
 
 Alinear un ministerio con más de 200 empleados hacia un solo objetivo estratégico, navegar ciclos políticos, gestionar presupuestos bajo escrutinio público y entregar resultados medibles con recursos finitos — ese fue mi campo de entrenamiento. Y honestamente, fue más difícil que cualquier reto que haya enfrentado después en el sector privado.
 
@@ -107,7 +107,7 @@ La diferencia es la velocidad. Lo que antes tomaba un ciclo de contratación pú
 
 ### Lo que He Aprendido
 
-Si tuviera que destilar 14 años de experiencia en algunos principios, serían:
+Si tuviera que destilar más de una década de experiencia en algunos principios, serían:
 
 1. **La tecnología es la parte fácil.** La alineación, la gobernanza y la gestión de stakeholders son lo que determina si una iniciativa de datos tiene éxito o se convierte en un ejercicio académico.
 
@@ -175,7 +175,7 @@ I traveled, discovered new markets, new cultures, new ways of seeing business. A
 In that context, I reconnected with statistics, but from a very different place. I was no longer the student facing formulas — I was someone who understood what they were for. That's where I built my first agents using GPT models to solve B2B client problems, increasing satisfaction, retention, and recurring revenue. We also lived through the transition from a monolithic architecture to microservices — an enormous challenge, achieved successfully — and put machine learning models into production to dynamically optimize pricing: demand, weather, traffic, competitor prices, gas prices, dollar fluctuations. All in real time. That moment — watching those models running in production and impacting the business — was one of the deepest satisfactions of my professional life.
 
 ### The Present: RippleNami and the New Ecosystem
-That chapter closed in 2024. And in 2025, a new one began: as Senior Data Strategy & Program Manager at RippleNami, with operations in the US and Africa, coordinating Data Science and Engineering teams, designing end-to-end data strategies, reducing KPI delivery latency by 40%, and taking machine learning models to production to predict property rental values.
+That chapter closed in 2024. And in 2025, a new one began: as Senior AI, Data & Business Intelligence Analyst at RippleNami, with operations in the US and Africa, coordinating Data Science and Engineering teams, designing end-to-end data strategies, reducing KPI delivery latency by 40%, and taking machine learning models to production to predict property rental values.
 
 Today, the tool ecosystem has also changed in ways that still surprise me. Tools like Claude Code or Google Antigravity have redefined what's possible in a single workday. Things that used to take weeks of development now take hours. Projects that required an entire team can now be started from a single terminal window with the right instruction. It's not magic — it's the combination of years of experience with tools that are finally up to the level of the problems we always wanted to solve. And that, far from diminishing the value of the path traveled, makes it even more valuable: because knowing *what to ask* of a powerful tool requires deeply understanding the problem, the data, the business.
 
@@ -224,7 +224,7 @@ Viajé, conocí nuevos mercados, nuevas culturas, nuevas formas de ver el negoci
 En ese contexto volví a reencontrarme con la estadística, pero desde un lugar muy distinto. Ya no era el estudiante frente a las fórmulas: era alguien que entendía para qué servían. Fue ahí donde construí mis primeros agentes con modelos GPT para resolver problemas de clientes B2B, aumentando satisfacción, fidelización e ingresos por recurrencia. Vivimos también la transición de una arquitectura monolítica a microservicios —enorme desafío, logrado con éxito— y pusimos en producción modelos de machine learning para optimizar precios dinámicamente: demanda, clima, tráfico, precios de competidores, precio de gasolina, fluctuación del dólar. Todo en tiempo real. Ese momento, ver esos modelos corriendo en producción e impactando el negocio, fue una de las satisfacciones más profundas de mi vida profesional.
 
 ### El Presente: RippleNami y el Nuevo Ecosistema
-Ese capítulo cerró en 2024. Y en 2025 empezó uno nuevo: como Senior Data Strategy & Program Manager en RippleNami, con operaciones en EE. UU. y África, coordinando equipos de Data Science e Ingeniería, diseñando estrategias de datos end-to-end, reduciendo en un 40% la latencia de entrega de KPIs y llevando modelos de machine learning a producción para predecir el valor de alquiler de propiedades.
+Ese capítulo cerró en 2024. Y en 2025 empezó uno nuevo: como Senior AI, Data & Business Intelligence Analyst en RippleNami, con operaciones en EE. UU. y África, coordinando equipos de Data Science e Ingeniería, diseñando estrategias de datos end-to-end, reduciendo en un 40% la latencia de entrega de KPIs y llevando modelos de machine learning a producción para predecir el valor de alquiler de propiedades.
 
 Hoy, además, el ecosistema de herramientas ha cambiado de una forma que todavía me sorprende. Herramientas como Claude Code o Google Antigravity han redefinido lo que es posible hacer en un día de trabajo. Cosas que antes tomaban semanas de desarrollo ahora toman horas. Proyectos que requerían un equipo entero hoy pueden iniciarse desde una sola ventana de terminal con la instrucción correcta. No es magia, es la combinación de años de experiencia con herramientas que finalmente están a la altura de los problemas que siempre quisimos resolver. Y eso, lejos de quitarle mérito al camino recorrido, lo hace aún más valioso: porque saber *qué pedirle* a una herramienta poderosa requiere entender a fondo el problema, el dato, el negocio.
 

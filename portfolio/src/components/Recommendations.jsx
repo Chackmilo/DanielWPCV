@@ -84,8 +84,8 @@ export default function Recommendations() {
                         </h3>
                         <p className="text-sm text-gray-600 dark:text-gray-400 mt-2">
                             {t(
-                                "Ask questions directly about Daniel's leadership, datalakehouse architectures, or business impact.",
-                                "Consulta directamente sobre el liderazgo de Daniel, arquitecturas datalakehouse o impacto de negocio."
+                                "Ask questions directly about Daniel's leadership, data lakehouse architectures, or business impact.",
+                                "Consulta directamente sobre el liderazgo de Daniel, arquitecturas de data lakehouse o impacto de negocio."
                             )}
                         </p>
                     </div>
