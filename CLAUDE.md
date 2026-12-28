@@ -15,6 +15,7 @@ All active application code lives in `portfolio/`. Run all commands below from `
 npm run build        # vite build → dist/, then runs generate-sitemap.js
 npm run lint         # eslint (0 errors/warnings)
 npm test             # vitest run (19 unit tests passing)
+python -m pytest tests -q  # the chat endpoint, with a stand-in for the model
 npm run test:e2e     # playwright e2e (8/8 tests passing, mocked /api/chat)
 npm run test:e2e:live# opt-in live smoke test against live backend
 npm run preview      # serve the production build locally
@@ -58,8 +59,9 @@ Routes: `/` (Home), `/blog/:id` (BlogPost), `*` (NotFound 404). Sticky `Navbar` 
 **Nabla Chatbot Architecture:**
 - Frontend: `src/components/ChatInterface.jsx` with interactive prompt chips and auto-scrolling message stream.
 - Backend: `api/chat.py` with singleton `httpx.AsyncClient` pool, 1 automatic retry on 502/503/504 errors, `slowapi` rate limiting (15 req/min/IP with `X-Forwarded-For` support), and sanitized JSON errors.
+- Answer rules: `with_rules` in `api/chat.py` adds them to the visitor's last message, in its language. The model obeys them there; at the top of the prompt it ignored them. After a change to them or to the context, ask the live assistant its suggested questions (`QuickChips.jsx`) and compare every answer with `api/system_prompt.py`. Leave some 12 seconds between questions: the provider limits the tokens per minute.
 - Persona & Bio: `api/system_prompt.py` is the single source of truth for Daniel's career facts, CV location (`/CV_Daniel_Pardo.pdf`), and metrics.
 
 ## Continuous Integration & Quality Checks
 
-GitHub Actions workflow at `.github/workflows/ci.yml` executes `npm run lint`, `npm test`, and `npm run test:e2e` automatically on pull requests and pushes to `main`.
+GitHub Actions workflow at `.github/workflows/ci.yml` executes `npm run lint`, `npm test`, the pytest suite of the chat endpoint, and `npm run test:e2e` automatically on pull requests and pushes to `main`.

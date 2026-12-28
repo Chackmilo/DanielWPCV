@@ -2,11 +2,13 @@ from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import StreamingResponse
 from pydantic import BaseModel, field_validator, Field
+from contextlib import asynccontextmanager
 from slowapi import Limiter, _rate_limit_exceeded_handler
 from slowapi.util import get_remote_address
 from slowapi.errors import RateLimitExceeded
 import httpx
 import os
+import re
 import sys
 import json
 import logging
@@ -135,18 +137,60 @@ def get_http_client() -> httpx.AsyncClient:
         )
     return _http_client
 
+@asynccontextmanager
+async def patient_stream(client: httpx.AsyncClient, *args: Any, **kwargs: Any):
+    """The provider's answer. Groq limits the tokens per minute: if it names a short wait, it is asked once more."""
+    async with client.stream(*args, **kwargs) as response:
+        wait = float(response.headers.get("retry-after", 60))
+        if response.status_code != 429 or wait > 10:
+            yield response
+            return
+    await asyncio.sleep(wait)
+    async with client.stream(*args, **kwargs) as response:
+        yield response
+
 # ── Models ───────────────────────────────────────────────────────────────────
 class ChatMessage(BaseModel):
     role: str = Field(..., pattern="^(user|assistant)$")
-    content: str = Field(..., min_length=1, max_length=1000)
+    content: str = Field(..., min_length=1)
 
-    @field_validator("content")
+    @field_validator("content", mode="before")
     @classmethod
-    def strip_content(cls, v: str) -> str:
-        return v.strip()
+    def clip_content(cls, v: Any) -> Any:
+        # The window sends each earlier answer whole: refusing a long one silenced the rest of the chat.
+        return v.strip()[:1000] if isinstance(v, str) else v
 
 class ChatRequest(BaseModel):
     messages: List[ChatMessage] = Field(..., min_length=1, max_length=10)
+
+# ── Rules of the Answer ──────────────────────────────────────────────────────
+# They go with the question because the model follows the last messages more than a rule at the top of a long
+# prompt. Without them it answered in the greeting's language, gave one employer the results of another and
+# made up causes and durations ("11 years working with generative AI").
+RULES = (
+    "(Answer in {language}, in at most three sentences that restate lines of the context almost word for word. "
+    "Put each fact under the employer or project whose line states it. Do not join facts of different lines, "
+    "do not say that one thing caused another unless the line does, and add no adjective, purpose, duration or "
+    "conclusion of your own. What no line states, say that Daniel's profile does not state.)"
+)
+RULES_IN_SPANISH = (
+    "(Responde en español, en un máximo de tres frases: traduce al español las líneas del contexto que contestan, "
+    "completas, sin cambiar lo que dicen y sin dejar partes en inglés. Pon cada dato bajo el empleador o proyecto "
+    "cuya línea lo dice. No unas datos de líneas distintas, no digas que una cosa causó otra si la línea no lo dice, "
+    "y no añadas adjetivos, propósitos, duraciones ni conclusiones tuyas. Si preguntan algo que ninguna línea dice, "
+    "nómbralo y di que el perfil de Daniel no lo indica.)"
+)
+ENGLISH = re.compile(
+    r"\b(?:the|of|is|are|was|has|have|did|does|do|what|which|who|where|when|how|why|his|with|and|at|for|in|to"
+    r"|about|list|tell|can)\b", re.I)
+SPANISH = re.compile(
+    r"[¿¡]|\b(?:el|los|las|una?|qu[eé]|cu[aá]l(?:es)?|cu[aá]nt[oa]s?|cu[aá]ndo|qui[eé]n|c[oó]mo|d[oó]nde|es|fue"
+    r"|tiene|hizo|con|en|por|para|sus?|del|sobre)\b", re.I)
+
+def with_rules(question: str) -> str:
+    english, spanish = len(ENGLISH.findall(question)), len(SPANISH.findall(question))
+    language = "English" if english > spanish else "the language of this message"
+    return f"{question}\n\n{RULES_IN_SPANISH if spanish > english else RULES.format(language=language)}"
 
 # ── Routes ───────────────────────────────────────────────────────────────────
 @app.post("/api/chat")
@@ -162,6 +206,7 @@ async def chat(request: Request, body: ChatRequest):
     formatted_messages = [{"role": "system", "content": SYSTEM_PROMPT}] + [
         {"role": m.role, "content": m.content} for m in context
     ]
+    formatted_messages[-1]["content"] = with_rules(formatted_messages[-1]["content"])
 
     client = get_http_client()
     accept_header = request.headers.get("accept", "")
@@ -175,7 +220,8 @@ async def chat(request: Request, body: ChatRequest):
             ) as stream_client:
                 for p_idx, provider in enumerate(providers):
                     try:
-                        async with stream_client.stream(
+                        async with patient_stream(
+                            stream_client,
                             "POST",
                             provider["api_url"],
                             headers={

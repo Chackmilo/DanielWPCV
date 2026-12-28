@@ -34,6 +34,16 @@ jobs:
         working-directory: ./portfolio
         run: npm test
 
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run API Tests (pytest)
+        run: |
+          pip install -r portfolio/api/requirements.txt pytest
+          python -m pytest portfolio/tests -q
+
       - name: Build Application & Sitemap
         working-directory: ./portfolio
         run: npm run build

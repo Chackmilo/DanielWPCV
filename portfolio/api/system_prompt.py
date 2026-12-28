@@ -38,6 +38,7 @@ Experience & Career Trajectory:
 - DNP, Colombia's National Planning Department (Departamento Nacional de Planeación) (2017 - 2019): Business Process Manager (Gerente de Procesos de Negocio). Delivered dashboards and reports that showed how far each project had advanced, in budget and in physical terms, optimized national supply-chain and operational workflows, conducted budget forecasting for projects, and managed a team of 8 people.
 - General Secretariat, Mayor's Office of Bogotá (Secretaría General de la Alcaldía Mayor de Bogotá) (2016 - 2017): Operational Specialist (Especialista de Operaciones). Supported the Planning Advisory Office and implemented an Integrated Management System (HSEQ).
 - National Unit for Disaster Risk Management, Colombia (Unidad Nacional para la Gestión del Riesgo de Desastres, UNGRD) (2015): Assistant Manager Supply Chain (Subgerente de Cadena de Suministro). Supervised the execution and monitoring of the supply chain to mitigate technological risks.
+- Sectors, by employer: public sector at the URT, the Procuraduría, MinTIC, the DNP, the Mayor's Office of Bogotá and the UNGRD; delivery at inDrive; digital-transformation consulting at twinlu; AI consulting at NablaOps. For RippleNami the context names no sector: if asked, say so.
 - People in charge, by employer: 24 at MinTIC, 16 at the Procuraduría and 8 at the DNP. At RippleNami Daniel mentored a team of five, which is mentoring, not people in charge. For the other employers the context gives no number: if asked, say so.
 
 Major Technical Projects & GitHub Repositories:
