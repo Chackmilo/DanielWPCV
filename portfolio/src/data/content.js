@@ -223,6 +223,14 @@ export const content = {
                     en: "Designed marketplace data architecture using OrientDB (NoSQL) and built Tableau reports on sales funnels.",
                     es: "Diseñó la arquitectura de datos de un marketplace con OrientDB (NoSQL) e implementó reportes en Tableau sobre los embudos de ventas.",
                 },
+                {
+                    en: "Managed supply chain optimization and crowdfunding initiatives to improve operational efficiency and project viability, achieving over 30% profitability.",
+                    es: "Gestionó iniciativas de optimización de la cadena de suministro y de crowdfunding para mejorar la eficiencia operativa y la viabilidad de los proyectos, con una rentabilidad de más del 30%.",
+                },
+                {
+                    en: "Developed revenue forecasts and led e-commerce growth initiatives to drive sales and market presence.",
+                    es: "Desarrolló proyecciones de ingresos y lideró iniciativas de crecimiento en e-commerce para impulsar las ventas y la presencia en el mercado.",
+                },
             ],
             tech: ["Business Strategy", "Digital Transformation", "E-commerce", "P&L Management", "Budget Management", "OrientDB", "Tableau", "Snowflake"],
         },
@@ -266,8 +274,8 @@ export const content = {
                     es: "Realizó análisis económico y financiero para definir los presupuestos, manteniendo los proyectos viables y alineados con las metas estratégicas.",
                 },
                 {
-                    en: "Oversaw risk management, team leadership and personnel coordination, ensuring effective resource allocation and team performance.",
-                    es: "Supervisó la gestión de riesgos, el liderazgo de equipos y la coordinación del personal, asegurando la asignación efectiva de recursos y el desempeño del equipo.",
+                    en: "Oversaw risk management and provided team leadership to 16 people, ensuring effective resource allocation and team performance.",
+                    es: "Supervisó la gestión de riesgos y ejerció el liderazgo de equipos, con 16 personas a cargo, asegurando la asignación efectiva de recursos y el desempeño del equipo.",
                 },
             ],
             tech: ["Project Management", "Financial Analysis", "Budget Management", "Risk Management", "Team Leadership"],
@@ -285,7 +293,7 @@ export const content = {
                     es: "Planeó e hizo seguimiento a un portafolio de proyectos de transformación digital con Lean, Kanban y Waterfall, para impulsar la industria de TI y el comercio digital.",
                 },
                 {
-                    en: "Achieved a portfolio recovery of over 40% through effective project management.",
+                    en: "Achieved a receivables recovery of over 40% through effective project management.",
                     es: "Logró una recuperación de cartera de más del 40% mediante una gestión de proyectos efectiva.",
                 },
                 {
@@ -295,6 +303,10 @@ export const content = {
                 {
                     en: "Delivered strategic government reports and Tableau control dashboards tracking the budget and physical progress of projects, directly supporting revenue-recovery efforts and budget optimization.",
                     es: "Entregó reportes estratégicos de gobierno y dashboards de control en Tableau del avance presupuestal y físico de los proyectos, que apoyaron directamente la recuperación de ingresos y la optimización presupuestal.",
+                },
+                {
+                    en: "Managed a team of 24 people and coordinated financial and planning analyses to support project execution and resource allocation.",
+                    es: "Gestionó un equipo de 24 personas y coordinó análisis financieros y de planeación para apoyar la ejecución de los proyectos y la asignación de recursos.",
                 },
             ],
             tech: ["PMO", "Program Management", "Stakeholder Management", "SQL", "Power BI", "Tableau"],
@@ -318,6 +330,10 @@ export const content = {
                 {
                     en: "Conducted budget forecasting to secure the financial viability and resource allocation of projects.",
                     es: "Realizó proyecciones de presupuesto para asegurar la viabilidad financiera y la asignación de recursos de los proyectos.",
+                },
+                {
+                    en: "Managed a team of 8 people, fostering a productive and collaborative work environment.",
+                    es: "Gestionó un equipo de 8 personas, fomentando un ambiente de trabajo productivo y colaborativo.",
                 },
             ],
             tech: ["Forecasting", "Process Improvement", "Supply Chain", "Data Integration", "Digital Transformation"],
