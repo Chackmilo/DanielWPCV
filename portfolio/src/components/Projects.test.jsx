@@ -15,6 +15,10 @@ describe('Projects component', () => {
         expect(screen.getByText('RippleNami')).toBeInTheDocument()
         expect(screen.getByText('NablaOps')).toBeInTheDocument()
 
+        // No source of the profile states a confidentiality agreement.
+        expect(screen.getAllByTitle('Private repository')).not.toHaveLength(0)
+        expect(screen.queryAllByTitle(/NDA/)).toHaveLength(0)
+
         // Filter by AI category
         const aiButton = screen.getByRole('button', { name: /AI Agents & GenAI|Agentes IA & GenAI/i })
         fireEvent.click(aiButton)

@@ -56,6 +56,12 @@ test.describe('Nabla chatbot (mocked /api/chat)', () => {
         await expect(page.getByText('List every certification')).toBeInViewport({ ratio: 1 })
     })
 
+    test('says what it does, and claims no version, check or model that nothing backs', async ({ page }) => {
+        await page.goto('/')
+        await expect(page.getByText("Online · Quotes Daniel's profile")).toBeVisible()
+        await expect(page.getByText(/4\.0 Pro|Verified Bio|DeepSeek \/ OpenAI/)).toHaveCount(0)
+    })
+
     test('shows the bilingual error bubble when the API fails', async ({ page }) => {
         await page.route('**/api/chat', (route) =>
             route.fulfill({
@@ -70,8 +76,9 @@ test.describe('Nabla chatbot (mocked /api/chat)', () => {
         await input.fill('trigger an error')
         await page.getByRole('button', { name: sendName }).click()
 
+        // The cause is most often the limit per minute of the free plan: say when to try again, and where to write.
         await expect(
-            page.getByText(/having trouble connecting|problemas para conectarme/i)
+            page.getByText(/(can't answer right now.* minute|No puedo responder ahora.* minuto).*@/)
         ).toBeVisible()
     })
 })

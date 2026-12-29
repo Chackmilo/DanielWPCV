@@ -1,7 +1,6 @@
 import { useState, useRef, useEffect } from 'react'
 import { useLanguage } from '../context/LanguageContext'
 import { content } from '../data/content'
-import { SparklesIcon } from './Icons'
 import QuickChips from './QuickChips'
 
 // Lightweight markdown formatter for Nabla AI assistant responses
@@ -16,9 +15,10 @@ function formatChatMarkdown(text) {
 
 export default function ChatInterface() {
     const { t } = useLanguage()
+    const { email } = content.about.contact
     const errorMessage = t(
-        "Sorry, I'm having trouble connecting to the network.",
-        "Lo siento, tengo problemas para conectarme a la red."
+        `I can't answer right now. Try again in a minute, or write to Daniel: ${email}`,
+        `No puedo responder ahora. Intenta en un minuto o escribe a Daniel: ${email}`
     )
     const idRef = useRef(0)
     const nextId = () => ++idRef.current
@@ -98,23 +98,14 @@ export default function ChatInterface() {
                         ∇
                     </div>
                     <div>
-                        <div className="flex items-center gap-2">
-                            <h4 className="font-heading font-bold text-base sm:text-lg m-0 leading-tight">
-                                Nabla Executive AI
-                            </h4>
-                            <span className="text-[10px] uppercase font-extrabold tracking-widest px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
-                                4.0 Pro
-                            </span>
-                        </div>
+                        <h4 className="font-heading font-bold text-base sm:text-lg m-0 leading-tight">
+                            Nabla Executive AI
+                        </h4>
                         <span className="text-xs text-emerald-400 flex items-center gap-1.5 mt-0.5 font-medium">
                             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                            {t("Online · Verified Bio Knowledge", "En línea · Biografía Verificada")}
+                            {t("Online · Quotes Daniel's profile", "En línea · Responde con líneas de su perfil")}
                         </span>
                     </div>
-                </div>
-                <div className="hidden sm:flex items-center gap-1 text-xs text-gray-400">
-                    <SparklesIcon size={14} className="text-accent" />
-                    <span>DeepSeek / OpenAI</span>
                 </div>
             </div>
 

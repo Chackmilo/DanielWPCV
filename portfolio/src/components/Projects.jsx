@@ -89,7 +89,7 @@ const ProjectCard = memo(function ProjectCard({ project }) {
                             )}
                             {project.isPrivate && (
                                 <span
-                                    title={t("Private Enterprise Repository (NDA)", "Repositorio Privado Empresarial (NDA)")}
+                                    title={t("Private repository", "Repositorio privado")}
                                     className="text-[11px] px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30 font-semibold inline-flex items-center gap-1"
                                 >
                                     🔒 {t("Private Repo", "Repo Privado")}

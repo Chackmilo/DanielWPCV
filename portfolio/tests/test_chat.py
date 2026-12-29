@@ -233,7 +233,7 @@ def test_the_model_reads_its_earlier_answers_as_names(ask):
         assert ask.sent[-1][2] == {"role": "assistant", "content": names(*given, language="es")}
 
 
-@pytest.mark.parametrize("text", ["Hello! I am Nabla, Daniel's AI assistant.", "Sorry, I'm having trouble connecting"])
+@pytest.mark.parametrize("text", ["Hello! I am Nabla, Daniel's AI assistant.", "I can't answer right now. Try again in a minute"])
 def test_what_the_window_says_is_no_answer_of_the_model(ask, text):
     ask(names("dnp.4"), text, IN_ENGLISH)
     assert [message["role"] for message in ask.sent[0]] == ["system", "user"]
