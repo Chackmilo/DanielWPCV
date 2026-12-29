@@ -32,7 +32,7 @@ describe("the lines that the assistant may show", () => {
 
     it('hold every certification, degree and language', () => {
         const items = content.certifications.flatMap((c) => c.items)
-        expect(group('certifications').lines).toEqual(items.map((item) => ({ en: item, es: item })))
+        expect(group('certifications').lines.map((line) => [line.en, line.es])).toEqual(items.map((item) => [item, item]))
         expect(group('education').lines).toHaveLength(content.education.length)
         expect(group('languages').lines).toEqual(content.footer.languages.items)
     })
@@ -64,6 +64,14 @@ describe("the lines that the assistant may show", () => {
             expect(asked[en]).toEqual({ language: 'en', lines })
             expect(asked[es]).toEqual({ language: 'es', lines })
         }
+    })
+
+    it('name each certification by its words: in a list of 28, the model once took the number of the one beside it', () => {
+        const ids = group('certifications').lines.map((line) => line.id)
+        expect(ids).toContain('project-management-professional-pmp')
+        expect(ids).toContain('certified-scrum-master')
+        expect(new Set(ids).size).toBe(ids.length)
+        ids.forEach((id) => expect(id).toMatch(/^[a-z]+(-[a-z]+)*$/))
     })
 
     it('have one short name for each group', () => {

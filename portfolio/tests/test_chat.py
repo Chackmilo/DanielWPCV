@@ -194,7 +194,7 @@ def test_the_model_reads_every_line_beside_its_name(ask):
     assert prompt["role"] == "system"
     for group in GROUPS.values():
         for number, text in enumerate(group["lines"], 1):
-            assert f"\n{group['id']}.{number}: {text['en']}\n" in prompt["content"] + "\n"
+            assert f"\n{group['id']}.{text.get('id', number)}: {text['en']}\n" in prompt["content"] + "\n"
 
 
 def test_the_model_reads_the_spanish_names_of_the_employers_too(ask):
@@ -219,7 +219,7 @@ def test_the_instructions_name_only_lines_that_exist():
 
 def test_the_model_reads_its_earlier_answers_as_names(ask):
     """Our text would teach it to write text."""
-    for given in (["indrive.1", "indrive.4"], ["certifications.1"], ["indrive.title"], ["none"], ["hello"],
+    for given in (["indrive.1", "indrive.4"], ["certifications.six-sigma-green-belt"], ["indrive.title"], ["none"], ["hello"],
                   ["dnp.4", "none"]):
         first = ask(names(*given), IN_SPANISH)
         ask(names("twinlu.1"), IN_SPANISH, first, "And at twinlu?")

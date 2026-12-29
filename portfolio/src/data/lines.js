@@ -9,6 +9,8 @@ const both = (write) => ({ en: write('en'), es: write('es') })
 const dates = (period, l) => (l === 'es' ? period.replace('Present', 'Actualidad') : period)
 const tools = (tech) => both((l) => `${{ en: 'Tools and methods', es: 'Herramientas y métodos' }[l]}: ${tech.join(', ')}.`)
 const slug = (name) => name.toLowerCase().replace(/[^a-z]+/g, '-')
+// In a list of 28 the model once took the number of the line beside the right one: these go by their first words.
+const firstWords = (item) => slug(item.split(' · ')[0]).split('-').filter(Boolean).slice(0, 4).join('-')
 
 // "Situation: ... Task: ..." as one line for each part, under its own label.
 const parts = (description) => {
@@ -78,6 +80,6 @@ export const groups = [
     {
         id: 'certifications',
         title: both((l) => `**${nav.certifications[l]}**`),
-        lines: certifications.flatMap((c) => c.items).map((item) => both(() => item)),
+        lines: certifications.flatMap((c) => c.items).map((item) => ({ id: firstWords(item), ...both(() => item) })),
     },
 ]
