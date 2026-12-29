@@ -39,7 +39,9 @@ describe("the lines that the assistant may show", () => {
 
     it('hold the four parts of each project, but not the projects that restate a job', () => {
         const alterego = group('alterego')
-        expect(alterego.title.en).toBe('**AlterEgo** · Dispute-Intake Agent & Policy-as-Code Co-Developer (Factored AI Hackathon 2026)')
+        // Beside the jobs, a project without its label reads as one: "Fortuna Migration · ... Agent (2026 - Present)".
+        expect(alterego.title.en).toBe('Project **AlterEgo** · Dispute-Intake Agent & Policy-as-Code Co-Developer (Factored AI Hackathon 2026)')
+        expect(group('fortuna-migration').title.es).toMatch(/^Proyecto \*\*Fortuna Migration\*\* · /)
         expect(alterego.lines.slice(0, 4).map((line) => line.es.split(':')[0])).toEqual(['Situación', 'Tarea', 'Acción', 'Resultado'])
         const description = content.projects.find((p) => p.company.startsWith('AlterEgo')).description
         expect(alterego.lines.slice(0, 4).map((line) => line.en).join(' ')).toBe(description.en)
@@ -68,8 +70,11 @@ describe("the lines that the assistant may show", () => {
 
     it('name each certification by its words: in a list of 28, the model once took the number of the one beside it', () => {
         const ids = group('certifications').lines.map((line) => line.id)
-        expect(ids).toContain('project-management-professional-pmp')
+        expect(ids).toContain('project-management-professional-pmp-pmi')
         expect(ids).toContain('certified-scrum-master')
+        expect(ids).toContain('six-sigma-green-belt')
+        // Asked for his Google certifications, the model left out the one whose name did not say Google.
+        expect(ids).toContain('data-analysis-with-r-google')
         expect(new Set(ids).size).toBe(ids.length)
         ids.forEach((id) => expect(id).toMatch(/^[a-z]+(-[a-z]+)*$/))
     })

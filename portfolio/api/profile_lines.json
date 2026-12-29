@@ -450,8 +450,8 @@
   {
    "id": "agente-core-framework",
    "title": {
-    "en": "**Agente Core Framework** · Production Multi-Tenant Agentic Architecture (2026 - Present)",
-    "es": "**Agente Core Framework** · Arquitectura Agéntica Multi-Inquilino en Producción (2026 - Actualidad)"
+    "en": "Project **Agente Core Framework** · Production Multi-Tenant Agentic Architecture (2026 - Present)",
+    "es": "Proyecto **Agente Core Framework** · Arquitectura Agéntica Multi-Inquilino en Producción (2026 - Actualidad)"
    },
    "lines": [
     {
@@ -479,8 +479,8 @@
   {
    "id": "alterego",
    "title": {
-    "en": "**AlterEgo** · Dispute-Intake Agent & Policy-as-Code Co-Developer (Factored AI Hackathon 2026)",
-    "es": "**AlterEgo** · Co-Desarrollador de Agente de Disputas & Policy-as-Code (Factored AI Hackathon 2026)"
+    "en": "Project **AlterEgo** · Dispute-Intake Agent & Policy-as-Code Co-Developer (Factored AI Hackathon 2026)",
+    "es": "Proyecto **AlterEgo** · Co-Desarrollador de Agente de Disputas & Policy-as-Code (Factored AI Hackathon 2026)"
    },
    "lines": [
     {
@@ -508,8 +508,8 @@
   {
    "id": "bla-bla-bla-restaurant",
    "title": {
-    "en": "**BLA BLA BLA Restaurant** · Gastronomic Automation & Cryptographic POS (2026)",
-    "es": "**BLA BLA BLA Restaurant** · Automatización Gastronómica y POS Criptográfico (2026)"
+    "en": "Project **BLA BLA BLA Restaurant** · Gastronomic Automation & Cryptographic POS (2026)",
+    "es": "Proyecto **BLA BLA BLA Restaurant** · Automatización Gastronómica y POS Criptográfico (2026)"
    },
    "lines": [
     {
@@ -537,8 +537,8 @@
   {
    "id": "ripplenami-gambia-revenue-authority",
    "title": {
-    "en": "**RippleNami · Gambia Revenue Authority** · Rental Valuation ML for Property Tax (2025)",
-    "es": "**RippleNami · Gambia Revenue Authority** · Valuación de Renta con ML para el Impuesto Predial (2025)"
+    "en": "Project **RippleNami · Gambia Revenue Authority** · Rental Valuation ML for Property Tax (2025)",
+    "es": "Proyecto **RippleNami · Gambia Revenue Authority** · Valuación de Renta con ML para el Impuesto Predial (2025)"
    },
    "lines": [
     {
@@ -566,8 +566,8 @@
   {
    "id": "fortuna-migration",
    "title": {
-    "en": "**Fortuna Migration** · Legal Intake & Lead Qualification Agent (2026 - Present)",
-    "es": "**Fortuna Migration** · Agente de Intake Legal y Calificación de Leads (2026 - Actualidad)"
+    "en": "Project **Fortuna Migration** · Legal Intake & Lead Qualification Agent (2026 - Present)",
+    "es": "Proyecto **Fortuna Migration** · Agente de Intake Legal y Calificación de Leads (2026 - Actualidad)"
    },
    "lines": [
     {
@@ -680,7 +680,7 @@
      "es": "Microsoft AI & ML Engineering · Microsoft (2026)"
     },
     {
-     "id": "machine-learning-in-production",
+     "id": "machine-learning-in-production-deeplearning",
      "en": "Machine Learning in Production · DeepLearning.AI (2026)",
      "es": "Machine Learning in Production · DeepLearning.AI (2026)"
     },
@@ -690,32 +690,32 @@
      "es": "Google AI Professional Certificate · Google (2026)"
     },
     {
-     "id": "agentic-ai-and-ai",
+     "id": "agentic-ai-and-vanderbilt",
      "en": "Agentic AI and AI Agents for Leaders · Vanderbilt University (2025)",
      "es": "Agentic AI and AI Agents for Leaders · Vanderbilt University (2025)"
     },
     {
-     "id": "claude-code-software-engineering",
+     "id": "claude-code-software-engineering-vanderbilt",
      "en": "Claude Code: Software Engineering with Generative AI Agents · Vanderbilt University (2025)",
      "es": "Claude Code: Software Engineering with Generative AI Agents · Vanderbilt University (2025)"
     },
     {
-     "id": "introduction-to-deep-learning",
+     "id": "introduction-to-deep-learning-ibm",
      "en": "Introduction to Deep Learning & Neural Networks with Keras · IBM (2025)",
      "es": "Introduction to Deep Learning & Neural Networks with Keras · IBM (2025)"
     },
     {
-     "id": "ai-agents-fundamentals",
+     "id": "ai-agents-fundamentals-hugging",
      "en": "AI Agents Fundamentals · Hugging Face (2025)",
      "es": "AI Agents Fundamentals · Hugging Face (2025)"
     },
     {
-     "id": "generative-ai-for-executives",
+     "id": "generative-ai-for-executives-ibm",
      "en": "Generative AI for Executives and Business Leaders · IBM (2025)",
      "es": "Generative AI for Executives and Business Leaders · IBM (2025)"
     },
     {
-     "id": "ai-for-everyone",
+     "id": "ai-for-everyone-deeplearning",
      "en": "AI For Everyone · DeepLearning.AI (2024)",
      "es": "AI For Everyone · DeepLearning.AI (2024)"
     },
@@ -735,37 +735,37 @@
      "es": "Google Data Analytics · Google (2025)"
     },
     {
-     "id": "data-analysis-with-r",
+     "id": "data-analysis-with-r-google",
      "en": "Data Analysis with R Programming · Google (2025)",
      "es": "Data Analysis with R Programming · Google (2025)"
     },
     {
-     "id": "create-interactive-dashboards-with",
+     "id": "create-interactive-dashboards-with-coursera",
      "en": "Create Interactive Dashboards with Streamlit and Python · Coursera Project Network (2025)",
      "es": "Create Interactive Dashboards with Streamlit and Python · Coursera Project Network (2025)"
     },
     {
-     "id": "generative-ai-for-business",
+     "id": "generative-ai-for-business-ibm",
      "en": "Generative AI for Business Intelligence (BI) Analysts · IBM & SkillUp EdTech (2024)",
      "es": "Generative AI for Business Intelligence (BI) Analysts · IBM & SkillUp EdTech (2024)"
     },
     {
-     "id": "business-analytics",
+     "id": "business-analytics-campus",
      "en": "Business Analytics · Campus BBVA (2024)",
      "es": "Business Analytics · Campus BBVA (2024)"
     },
     {
-     "id": "introduction-to-software-engineering",
+     "id": "introduction-to-software-engineering-ibm",
      "en": "Introduction to Software Engineering · IBM (2025)",
      "es": "Introduction to Software Engineering · IBM (2025)"
     },
     {
-     "id": "key-technologies-for-business",
+     "id": "key-technologies-for-business-ibm",
      "en": "Key Technologies for Business · IBM (2025)",
      "es": "Key Technologies for Business · IBM (2025)"
     },
     {
-     "id": "project-management-professional-pmp",
+     "id": "project-management-professional-pmp-pmi",
      "en": "Project Management Professional (PMP) · PMI (2024)",
      "es": "Project Management Professional (PMP) · PMI (2024)"
     },
@@ -790,22 +790,22 @@
      "es": "IBM AI Product Manager · IBM & SkillUp EdTech (2025)"
     },
     {
-     "id": "ai-product-management",
+     "id": "ai-product-management-duke",
      "en": "AI Product Management · Duke University (2025)",
      "es": "AI Product Management · Duke University (2025)"
     },
     {
-     "id": "generative-ai-for-project",
+     "id": "generative-ai-for-project-ibm",
      "en": "Generative AI for Project Managers · IBM & SkillUp EdTech (2025)",
      "es": "Generative AI for Project Managers · IBM & SkillUp EdTech (2025)"
     },
     {
-     "id": "project-management-and-user",
+     "id": "project-management-and-user-coursera",
      "en": "Project Management and User Stories with Jira · Coursera Project Network (2025)",
      "es": "Project Management and User Stories with Jira · Coursera Project Network (2025)"
     },
     {
-     "id": "applied-scrum-for-agile",
+     "id": "applied-scrum-for-agile-university",
      "en": "Applied Scrum for Agile Project Management · University of Maryland (2024)",
      "es": "Applied Scrum for Agile Project Management · University of Maryland (2024)"
     },

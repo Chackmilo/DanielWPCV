@@ -48,8 +48,13 @@ SYSTEM_PROMPT = INSTRUCTIONS + "".join(
     + "".join(f"{name}: {line['en']}\n" for name, line in LINES.items() if name.split(".")[0] == group)
     for group, title in TITLES.items()
 )
-# The model follows the last message more than the top of a long prompt.
-REMINDER = "\n\n(Reply with the JSON of line names alone.)"
+# The model follows the last message more than the top of a long prompt: with the rule for a complete list only there, it
+# named one of his two employers of 2019, and one of his two roles.
+REMINDER = """
+
+(When lines of several employers answer alike, such as the people he managed or the jobs of one year, or the question asks for all his results or certifications, name them all: read the list to its end. A project is not a job.)
+
+(Reply with the JSON of line names alone.)"""
 
 ENGLISH = re.compile(
     r"\b(?:the|of|is|are|was|has|have|had|did|does|do|what|which|who|where|when|how|why|he|his|him|you|your|me|with"

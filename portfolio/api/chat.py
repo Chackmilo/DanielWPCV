@@ -186,7 +186,7 @@ class ChatRequest(BaseModel):
 @app.post("/api/chat")
 @limiter.limit("15/minute")
 async def chat(request: Request, body: ChatRequest):
-    # The two exchanges before a question are enough to follow it, and Groq refuses a request above 8,000 tokens.
+    # The two exchanges before a question are enough to follow it.
     *earlier, question = body.messages[-5:]
     suggested = ASKED.get(question.content)
     if suggested:
@@ -197,12 +197,18 @@ async def chat(request: Request, body: ChatRequest):
         logger.error("Rejecting chat request: No LLM API key configured (GROQ_API_KEY or DEEPSEEK_API_KEY).")
         raise HTTPException(status_code=503, detail="Chat service is temporarily unavailable.")
 
-    messages = [{"role": "system", "content": SYSTEM_PROMPT}]
-    for m in earlier:
+    # Groq refuses a request above 8,000 tokens, its longest answer included, and a token takes four characters or
+    # more. The oldest messages stay out when they do not fit.
+    history, room = [], (8000 - MAX_TOKENS) * 4 - len(SYSTEM_PROMPT + question.content + REMINDER)
+    for m in reversed(earlier):
         text = m.content if m.role == "user" else recalled(m.content)
+        room -= len(text or "")
+        if room < 0:
+            break
         if text:
-            messages.append({"role": m.role, "content": text})
-    messages.append({"role": "user", "content": question.content + REMINDER})
+            history.insert(0, {"role": m.role, "content": text})
+    messages = [{"role": "system", "content": SYSTEM_PROMPT}, *history,
+                {"role": "user", "content": question.content + REMINDER}]
 
     for provider in providers:
         lines, taken_for = await ask_model(provider, messages)

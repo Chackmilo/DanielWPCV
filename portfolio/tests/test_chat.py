@@ -212,6 +212,12 @@ def test_the_question_ends_with_a_reminder_of_the_format(ask):
     assert ask.sent[0][-1] == {"role": "user", "content": IN_ENGLISH + chat.REMINDER}
 
 
+def test_the_rule_for_a_complete_list_goes_beside_the_question(ask):
+    """At the top of the prompt alone, the model named one of his two employers of 2019, and one of his two roles."""
+    ask(names("dnp.4"), IN_ENGLISH)
+    assert "name them all" in ask.sent[0][-1]["content"]
+
+
 def test_the_instructions_name_only_lines_that_exist():
     quoted = re.findall(r'"([\w-]+(?:\.\w+)?)"', profile_lines.INSTRUCTIONS)
     assert "twinlu" in quoted and set(quoted) - {"language", "lines", "en", "es"} <= profile_lines.NAMES
@@ -251,9 +257,12 @@ def test_a_question_goes_with_the_two_exchanges_before_it(ask):
 def test_the_longest_request_fits_the_tokens_of_a_minute(ask):
     """The provider refuses a request above 8,000 tokens, its longest answer included, so a profile that outgrows
     this silences the chat: shorten its lines, or raise the plan. A token takes four characters or more."""
-    longest = ["x" * 1000, ask(names(*GROUPS), "x")] * 2 + ["x" * 1000]
-    ask(names("dnp.4"), *longest)
-    assert sum(len(message["content"]) for message in ask.sent[-1]) / 4 + chat.MAX_TOKENS <= 8000
+    every = ask(names("certifications"), "x")
+    ask(names("dnp.4"), "a" * 1000, every, "b" * 1000, every, "c" * 1000)
+    sent = ask.sent[-1]
+    assert sum(len(message["content"]) for message in sent) / 4 + chat.MAX_TOKENS <= 8000
+    # What does not fit is the oldest: the question follows the exchange before it.
+    assert [message["content"][:1] for message in sent[1:]] == ["b", "{", "c"]
 
 
 def test_a_smaller_model_with_limits_of_its_own_answers_when_the_first_is_busy(monkeypatch):
