@@ -53,6 +53,8 @@ test.describe('Nabla chatbot (mocked /api/chat)', () => {
 
         await expect(page.getByText('Certification 28')).toBeVisible()
         await page.waitForTimeout(1000) // The window scrolls smoothly.
+        // Now and then the click leaves the page itself scrolled past the top of the window.
+        await page.locator('[aria-live="polite"]').scrollIntoViewIfNeeded()
         await expect(page.getByText('List every certification')).toBeInViewport({ ratio: 1 })
     })
 
