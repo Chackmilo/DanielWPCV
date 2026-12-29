@@ -14,9 +14,10 @@ All active application code lives in `portfolio/`. Run all commands below from `
 .\start-backend.ps1  # Recommended: runs Python FastAPI chatbot on :8000
 npm run build        # vite build → dist/, then runs generate-sitemap.js
 npm run lint         # eslint (0 errors/warnings)
-npm test             # vitest run (19 unit tests passing)
+npm test             # vitest run
+npm run lines        # after a change in content.js: rewrites the lines that the assistant shows
 python -m pytest tests -q  # the chat endpoint, with a stand-in for the model
-npm run test:e2e     # playwright e2e (8/8 tests passing, mocked /api/chat)
+npm run test:e2e     # playwright e2e (mocked /api/chat)
 npm run test:e2e:live# opt-in live smoke test against live backend
 npm run preview      # serve the production build locally
 ```
@@ -44,7 +45,7 @@ Routes: `/` (Home), `/blog/:id` (BlogPost), `*` (NotFound 404). Sticky `Navbar` 
 
 **Bilingual Data Structure & Persistence:**
 - All user-facing content is structured in `{ en, es }` dictionaries in `src/data/content.js` and `src/data/blog.js`.
-- `LanguageProvider` persists preferences in `localStorage` and falls back to `navigator.language`.
+- `LanguageProvider` persists preferences in `localStorage` and starts in English.
 - Components retrieve text via `const { t } = useLanguage()` -> `t(obj.en, obj.es)`. Do not hardcode strings inside component JSX.
 
 **Blog System:**
@@ -57,10 +58,12 @@ Routes: `/` (Home), `/blog/:id` (BlogPost), `*` (NotFound 404). Sticky `Navbar` 
 - Below-the-fold sections (`Projects`, `Education`, `Recommendations`, `Blog`, `Certifications`) are loaded lazily via `React.lazy` and wrapped in their own `<ErrorBoundary>` with `<Suspense>` fallbacks.
 
 **Nabla Chatbot Architecture:**
-- Frontend: `src/components/ChatInterface.jsx` with interactive prompt chips and auto-scrolling message stream.
-- Backend: `api/chat.py` with singleton `httpx.AsyncClient` pool, 1 automatic retry on 502/503/504 errors, `slowapi` rate limiting (15 req/min/IP with `X-Forwarded-For` support), and sanitized JSON errors.
-- Answer rules: `with_rules` in `api/chat.py` adds them to the visitor's last message, in its language. The model obeys them there; at the top of the prompt it ignored them. After a change to them or to the context, ask the live assistant its suggested questions (`QuickChips.jsx`) and compare every answer with `api/system_prompt.py`. Leave some 12 seconds between questions: the provider limits the tokens per minute.
-- Persona & Bio: `api/system_prompt.py` is the single source of truth for Daniel's career facts, CV location (`/CV_Daniel_Pardo.pdf`), and metrics.
+- **The assistant writes nothing.** The model reads the lines of the profile, each beside its name, and returns names. `api/profile_lines.py` prints those lines, word for word, in the language of the question, and drops whatever else the model returned: it can choose a wrong line, never invent one. Keep it so: the model's own text must not reach a visitor.
+- **The lines are the page's own text.** `src/data/lines.js` gathers them from `src/data/content.js`, where `chat.lines` adds the few that the page does not show. `npm run lines` writes them to `api/profile_lines.json`, which the API reads; a test fails while that file is out of date.
+- **An answer that names no line is a failure** (502), not "that is not in the profile", which only the model may decide, with `none`.
+- **Groq's free plan allows, for each model, 8,000 tokens and 10 requests per minute, and 100 requests per day.** Hence the order of `get_llm_providers` (`gpt-oss-120b`, then `gpt-oss-20b`, then DeepSeek), the short history, and the lines at the top of the prompt, alike for every visitor: tokens that the provider has in its cache do not count. A test fails when a longer profile no longer fits in one request.
+- **The tests replace the model,** so they say nothing about how well it chooses. To see that, put `GROQ_API_KEY` in `portfolio/.env` and run `python api/test_agent.py`, after any change to `INSTRUCTIONS` or to the lines.
+- `api/chat.py` admits 15 requests per minute from one IP address (`slowapi`, with `X-Forwarded-For` support).
 
 ## Continuous Integration & Quality Checks
 

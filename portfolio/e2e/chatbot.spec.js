@@ -22,6 +22,40 @@ test.describe('Nabla chatbot (mocked /api/chat)', () => {
         await expect(page.getByText('Mocked Nabla answer.')).toBeVisible()
     })
 
+    test('shows each line of an answer on a line of its own', async ({ page }) => {
+        await page.route('**/api/chat', (route) =>
+            route.fulfill({
+                status: 200,
+                contentType: 'application/json',
+                body: JSON.stringify({ reply: 'What the profile says:\n\n**inDrive** · Manager\n• First line.\n• Second line.' }),
+            })
+        )
+
+        await page.goto('/')
+        await page.getByRole('textbox', { name: inputName }).fill('What did Daniel do at inDrive?')
+        await page.getByRole('button', { name: sendName }).click()
+
+        const answer = page.getByText('What the profile says:')
+        await expect(answer).toBeVisible()
+        expect(await answer.innerText()).toBe('What the profile says:\n\ninDrive · Manager\n• First line.\n• Second line.')
+        await expect(answer.locator('strong')).toHaveText('inDrive')
+    })
+
+    test('shows an answer taller than the window from its question down', async ({ page }) => {
+        const lines = Array.from({ length: 28 }, (_, i) => `• Certification ${i + 1}`).join('\n')
+        await page.route('**/api/chat', (route) =>
+            route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ reply: lines }) })
+        )
+
+        await page.goto('/')
+        await page.getByRole('textbox', { name: inputName }).fill('List every certification')
+        await page.getByRole('button', { name: sendName }).click()
+
+        await expect(page.getByText('Certification 28')).toBeVisible()
+        await page.waitForTimeout(1000) // The window scrolls smoothly.
+        await expect(page.getByText('List every certification')).toBeInViewport({ ratio: 1 })
+    })
+
     test('shows the bilingual error bubble when the API fails', async ({ page }) => {
         await page.route('**/api/chat', (route) =>
             route.fulfill({

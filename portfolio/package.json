@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build && node generate-sitemap.js",
+    "lines": "node generate-lines.js",
     "lint": "eslint .",
     "preview": "vite preview",
     "test": "vitest run",

@@ -765,6 +765,73 @@ export const content = {
             en: "Ask Nabla anything about Daniel's experience...",
             es: "Pregúntale a Nabla sobre la experiencia de Daniel...",
         },
+        // The only sentences of the assistant's own: the rest of its answer are lines of the profile (src/data/lines.js).
+        replies: {
+            intro: { en: "This is what Daniel's profile says:", es: "Esto dice el perfil de Daniel:" },
+            none: {
+                en: "That is not in Daniel's profile. You can ask by email:",
+                es: "Eso no está en el perfil de Daniel. Puedes preguntarlo por correo:",
+            },
+            rest: {
+                en: "The rest of your question is not in the profile. You can ask by email:",
+                es: "El resto de tu pregunta no está en el perfil. Puedes preguntarlo por correo:",
+            },
+            hello: {
+                en: "Hello! I am Nabla. I answer with the lines of Daniel's profile, word for word. Ask me about experience, projects, skills, education, certifications, languages or contact details.",
+                es: "¡Hola! Soy Nabla. Respondo con las líneas del perfil de Daniel, tal como están escritas. Pregúntame por su experiencia, proyectos, habilidades, estudios, certificaciones, idiomas o datos de contacto.",
+            },
+        },
+        // What the assistant shows beside the lines of the page, by group.
+        lines: {
+            profile: [
+                {
+                    en: "Industrial and Chemical Engineer (Master in Business Engineering & Supply Chain) with 11+ years in data, analytics and digital transformation across LATAM, the US, Europe and Africa.",
+                    es: "Ingeniero Industrial y Químico (Máster en Ingeniería de Negocios y Cadena de Suministro) con más de 11 años en datos, analítica y transformación digital en LATAM, EE. UU., Europa y África.",
+                },
+                {
+                    en: "Sectors: public sector at MinTIC, the DNP, the Procuraduría, the URT, the Mayor's Office of Bogotá and the UNGRD; delivery at inDrive; digital-transformation consulting at twinlu; AI consulting at NablaOps, for clients such as Monomiel (honey sales) and Fortuna Migration (immigration law).",
+                    es: "Sectores: sector público en el MinTIC, el DNP, la Procuraduría, la URT, la Alcaldía Mayor de Bogotá y la UNGRD; delivery en inDrive; consultoría de transformación digital en twinlu; consultoría de IA en NablaOps, para clientes como Monomiel (venta de miel) y Fortuna Migration (derecho migratorio).",
+                },
+            ],
+            contact: [
+                {
+                    en: "Based in Bogotá, Colombia. Open to global remote work and to relocating to another country.",
+                    es: "Vive en Bogotá, Colombia. Con disponibilidad para trabajo remoto global y para reubicarse en otro país.",
+                },
+                {
+                    en: "Full CV: the PDF behind the 'Download Executive CV' button of this page.",
+                    es: "CV completo: el PDF del botón 'Descargar CV Ejecutivo' de esta página.",
+                },
+            ],
+            ripplenami: [
+                {
+                    en: "Governed the MLOps lifecycle in Azure DevOps, from CI/CD checkpoints to model promotion from staging to production.",
+                    es: "Gobernó el ciclo de vida MLOps en Azure DevOps, desde los puntos de control de CI/CD hasta la promoción de modelos de staging a producción.",
+                },
+            ],
+            nablaops: [
+                {
+                    en: "Titles at NablaOps: Founder & Consulting Lead, and AI Engineer.",
+                    es: "Cargos en NablaOps: Fundador y Líder de Consultoría, e Ingeniero de IA.",
+                },
+            ],
+            indrive: [
+                {
+                    en: "Primary liaison between Data Science teams in Mexico, India and Europe and Engineering.",
+                    es: "Enlace principal entre los equipos de Data Science en México, India y Europa e Ingeniería.",
+                },
+            ],
+            repositories: [
+                {
+                    en: "DanielWPCV: this portfolio, bilingual from a single content source, built with React 19, Vite 7 and Tailwind CSS 4, with a serverless FastAPI assistant and automated CI/CD on Vercel.",
+                    es: "DanielWPCV: este portafolio, bilingüe desde una sola fuente de contenido, hecho con React 19, Vite 7 y Tailwind CSS 4, con un asistente serverless en FastAPI y CI/CD automatizado en Vercel.",
+                },
+                {
+                    en: "VPS infrastructure (2026 - Present): Docker hosting on Ubuntu, each project on its own network behind Traefik with automatic HTTPS, monitored with Prometheus and Grafana, with daily security checks and weekly backups that alert on failure.",
+                    es: "Infraestructura VPS (2026 - Actualidad): hosting con Docker en Ubuntu, cada proyecto en su propia red detrás de Traefik con HTTPS automático, monitoreado con Prometheus y Grafana, con chequeos de seguridad diarios y copias de seguridad semanales que alertan si fallan.",
+                },
+            ],
+        },
     },
 
     blog: {

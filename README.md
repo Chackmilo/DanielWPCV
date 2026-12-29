@@ -61,9 +61,9 @@ Vite automatically proxies `/api` requests to the Python server on port 8000.
   1. *From Government PMO to Leading Global AI Strategies* (`from-pmo-to-ai-leadership`)
   2. *My Story with Artificial Intelligence* (`my-path-to-ai`)
   3. *The UI/UX Maze: From Window Sales and Levantine Kitchens to the Lifesaver of AI* (`the-ui-ux-dilemma-and-ai`)
-- **AI Agent (Nabla):** FastAPI serverless backend powered by DeepSeek with persistent connection pooling (`httpx`), rate limiting (`slowapi`), automatic retries, and interactive prompt suggestions.
+- **AI Agent (Nabla):** The model only chooses which lines of the profile answer a question, and the site prints them word for word in the visitor's language, so the assistant cannot invent a claim. FastAPI serverless backend powered by Groq, with DeepSeek as fallback, persistent connection pooling (`httpx`), rate limiting (`slowapi`), automatic retries, and interactive prompt suggestions.
 - **Integrated CV:** Direct download button and PDF asset hosted at `/CV_Daniel_Pardo.pdf`.
-- **Bilingual Context with Persistence:** Reactive English/Spanish switching with `localStorage` persistence and automatic browser language detection (`useLanguage`).
+- **Bilingual Context with Persistence:** Reactive English/Spanish switching with `localStorage` persistence (`useLanguage`).
 - **High-Performance Assets:** Modern `<picture>` element with WebP compression (35 KB, ~97% size reduction), eager priority loading, and self-hosted fonts.
 - **SEO & Web Standards:** Semantic HTML (single `<h1>` per view, normalized `h1` → `h2` → `h3` hierarchy), dynamic route-specific canonical links via `react-helmet-async`, automated `sitemap.xml` with 4 indexed URLs, and JSON-LD schema markup.
 - **Accessibility (WCAG 2.1 AA):** High contrast ratios, descriptive ARIA attributes, and visible focus rings.
@@ -78,7 +78,7 @@ npm run lint           # ESLint (0 errors / warnings)
 npm test               # Unit tests (Vitest + Testing Library)
 npm run build          # Production build + sitemap generator
 npm run test:e2e       # E2E tests (Playwright with mocked /api/chat)
-npm run test:e2e:live  # Live smoke test (hits active backend + DeepSeek)
+npm run test:e2e:live  # Live smoke test (hits active backend + model)
 ```
 
 Playwright browser installation (first run only): `npx playwright install chromium`.
@@ -106,10 +106,11 @@ Playwright browser installation (first run only): `npx playwright install chromi
 DanielWPCV/
 ├── .github/workflows/      # GitHub Actions CI workflow (lint + test + e2e)
 ├── portfolio/              # Main application directory
-│   ├── api/                # FastAPI backend & system prompts
+│   ├── api/                # FastAPI backend
 │   │   ├── chat.py         # Chat endpoint (httpx pool, retries, rate limits)
-│   │   ├── system_prompt.py# Single source of truth for Nabla AI facts
-│   │   └── test_agent.py   # AI security and prompt injection test script
+│   │   ├── profile_lines.py  # What the model reads, and how its choice becomes an answer
+│   │   ├── profile_lines.json# The lines it may show, written from src/data by `npm run lines`
+│   │   └── test_agent.py   # Asks the real model from the command line
 │   ├── src/                # React source code
 │   │   ├── components/     # UI sections (Navbar, AboutMe, Skills, Projects, etc.)
 │   │   ├── context/        # Language and Theme state providers

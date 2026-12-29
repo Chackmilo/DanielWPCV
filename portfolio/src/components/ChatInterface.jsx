@@ -1,4 +1,4 @@
-import { useState, useRef, useEffect, useCallback } from 'react'
+import { useState, useRef, useEffect } from 'react'
 import { useLanguage } from '../context/LanguageContext'
 import { content } from '../data/content'
 import { SparklesIcon } from './Icons'
@@ -28,21 +28,18 @@ export default function ChatInterface() {
     const [input, setInput] = useState('')
     const [isLoading, setIsLoading] = useState(false)
     const scrollContainerRef = useRef(null)
+    const questionRef = useRef(null)
     const abortRef = useRef(null)
+    const lastQuestionId = messages.findLast((m) => m.role === 'user')?.id
 
-    const scrollToBottom = useCallback(() => {
-        if (scrollContainerRef.current) {
-            const { scrollHeight, clientHeight } = scrollContainerRef.current
-            scrollContainerRef.current.scrollTo({
-                top: scrollHeight - clientHeight,
-                behavior: 'smooth'
-            })
-        }
-    }, [])
-
+    // An answer can be taller than the window: show it from its question down.
     useEffect(() => {
-        scrollToBottom()
-    }, [messages, scrollToBottom])
+        const area = scrollContainerRef.current
+        if (area && questionRef.current) {
+            // offsetTop, not the place on the screen: the question may still be sliding in.
+            area.scrollTo({ top: questionRef.current.offsetTop - area.offsetTop - 16, behavior: 'smooth' })
+        }
+    }, [messages])
 
     useEffect(() => () => abortRef.current?.abort(), [])
 
@@ -67,10 +64,7 @@ export default function ChatInterface() {
             }))
             const response = await fetch('/api/chat', {
                 method: 'POST',
-                headers: {
-                    'Content-Type': 'application/json',
-                    'Accept': 'text/event-stream, application/json'
-                },
+                headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({ messages: contextMessages }),
                 signal: controller.signal
             })
@@ -78,49 +72,9 @@ export default function ChatInterface() {
                 throw new Error('Network response was not ok')
             }
 
-            const contentType = response.headers.get('content-type') || ''
-
-            // 1. Real-time SSE Streaming (Production FastAPI)
-            if (contentType.includes('text/event-stream') && response.body) {
-                const assistantId = nextId()
-                setMessages((prev) => [...prev, { id: assistantId, role: 'assistant', content: '' }])
-                const reader = response.body.getReader()
-                const decoder = new TextDecoder()
-                let buffer = ''
-                while (true) {
-                    const { value, done } = await reader.read()
-                    if (done) break
-                    buffer += decoder.decode(value, { stream: true })
-                    const lines = buffer.split('\n\n')
-                    buffer = lines.pop() || ''
-                    for (const line of lines) {
-                        const trimmed = line.trim()
-                        if (!trimmed.startsWith('data: ')) continue
-                        const dataStr = trimmed.slice(6).trim()
-                        if (dataStr === '[DONE]') break
-                        try {
-                            const parsed = JSON.parse(dataStr)
-                            if (parsed.error) throw new Error(parsed.error)
-                            if (parsed.content) {
-                                setMessages((prev) =>
-                                    prev.map((m) =>
-                                        m.id === assistantId ? { ...m, content: m.content + parsed.content } : m
-                                    )
-                                )
-                            }
-                        } catch (err) {
-                            if (err.message === 'AI service error' || err.message === 'Stream error') {
-                                throw err
-                            }
-                        }
-                    }
-                }
-            } else {
-                // 2. JSON Fallback (Playwright E2E Mocks & Standard JSON)
-                const data = await response.json()
-                const replyContent = data.reply || errorMessage
-                setMessages([...newMessages, { id: nextId(), role: 'assistant', content: replyContent }])
-            }
+            const data = await response.json()
+            const replyContent = data.reply || errorMessage
+            setMessages([...newMessages, { id: nextId(), role: 'assistant', content: replyContent }])
         } catch (error) {
             if (controller.signal.aborted) return
             console.error('Error in chat:', error)
@@ -175,7 +129,7 @@ export default function ChatInterface() {
                     const displayContent = msg.isGreeting ? t(content.chat.greeting.en, content.chat.greeting.es) : msg.content
                     if (!displayContent && msg.role === 'assistant') return null
                     return (
-                        <div key={msg.id} className={`flex gap-3 ${msg.role === 'user' ? 'justify-end' : ''} animate-fade-in-up`}>
+                        <div key={msg.id} ref={msg.id === lastQuestionId ? questionRef : null} className={`flex gap-3 ${msg.role === 'user' ? 'justify-end' : ''} animate-fade-in-up`}>
                             {msg.role === 'assistant' && (
                                 <div className="w-8 h-8 rounded-lg bg-accent text-white flex items-center justify-center font-bold text-sm shrink-0 mt-0.5 shadow-sm">
                                     ∇
@@ -184,13 +138,10 @@ export default function ChatInterface() {
                             <div
                                 className={`p-3.5 sm:p-4 text-sm sm:text-base shadow-sm leading-relaxed ${msg.role === 'user'
                                     ? 'bg-secondary text-white rounded-2xl rounded-tr-none max-w-[85%] font-medium'
-                                    : 'bg-white dark:bg-slate-800 rounded-2xl rounded-tl-none border border-border dark:border-slate-700 dark:text-gray-100 max-w-[90%]'
+                                    : 'bg-white dark:bg-slate-800 rounded-2xl rounded-tl-none border border-border dark:border-slate-700 dark:text-gray-100 max-w-[90%] whitespace-pre-line'
                                 }`}
                             >
                                 {msg.role === 'assistant' ? formatChatMarkdown(displayContent) : displayContent}
-                                {isLoading && msg.role === 'assistant' && msg.id === messages[messages.length - 1]?.id && !msg.isGreeting && (
-                                    <span className="inline-block w-1.5 h-4 ml-1 align-middle bg-accent animate-pulse" aria-hidden="true" />
-                                )}
                             </div>
                         </div>
                     )

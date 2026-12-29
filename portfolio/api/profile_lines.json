@@ -1,0 +1,728 @@
+{
+ "replies": {
+  "intro": {
+   "en": "This is what Daniel's profile says:",
+   "es": "Esto dice el perfil de Daniel:"
+  },
+  "none": {
+   "en": "That is not in Daniel's profile. You can ask by email: chackmilo@gmail.com",
+   "es": "Eso no está en el perfil de Daniel. Puedes preguntarlo por correo: chackmilo@gmail.com"
+  },
+  "rest": {
+   "en": "The rest of your question is not in the profile. You can ask by email: chackmilo@gmail.com",
+   "es": "El resto de tu pregunta no está en el perfil. Puedes preguntarlo por correo: chackmilo@gmail.com"
+  },
+  "hello": {
+   "en": "Hello! I am Nabla. I answer with the lines of Daniel's profile, word for word. Ask me about experience, projects, skills, education, certifications, languages or contact details.",
+   "es": "¡Hola! Soy Nabla. Respondo con las líneas del perfil de Daniel, tal como están escritas. Pregúntame por su experiencia, proyectos, habilidades, estudios, certificaciones, idiomas o datos de contacto."
+  }
+ },
+ "groups": [
+  {
+   "id": "profile",
+   "title": {
+    "en": "**Daniel Camilo Pardo Figueroa**",
+    "es": "**Daniel Camilo Pardo Figueroa**"
+   },
+   "lines": [
+    {
+     "en": "Senior AI, Data & Business Intelligence Analyst | Data & AI Strategy · Digital Products · BI · ML · GenAI",
+     "es": "Senior AI, Data & Business Intelligence Analyst | Estrategia de Datos e IA · Productos Digitales · BI · ML · GenAI"
+    },
+    {
+     "en": "Industrial and Chemical Engineer (Master in Business Engineering & Supply Chain) with 11+ years in data, analytics and digital transformation across LATAM, the US, Europe and Africa.",
+     "es": "Ingeniero Industrial y Químico (Máster en Ingeniería de Negocios y Cadena de Suministro) con más de 11 años en datos, analítica y transformación digital en LATAM, EE. UU., Europa y África."
+    },
+    {
+     "en": "Sectors: public sector at MinTIC, the DNP, the Procuraduría, the URT, the Mayor's Office of Bogotá and the UNGRD; delivery at inDrive; digital-transformation consulting at twinlu; AI consulting at NablaOps, for clients such as Monomiel (honey sales) and Fortuna Migration (immigration law).",
+     "es": "Sectores: sector público en el MinTIC, el DNP, la Procuraduría, la URT, la Alcaldía Mayor de Bogotá y la UNGRD; delivery en inDrive; consultoría de transformación digital en twinlu; consultoría de IA en NablaOps, para clientes como Monomiel (venta de miel) y Fortuna Migration (derecho migratorio)."
+    },
+    {
+     "en": "Target roles: Director / Head of Data · AI Strategy & Engineering · Lead Data Architect · Digital Product Leadership · Senior Consulting Advisor",
+     "es": "Roles objetivo: Director / Head of Data · Estrategia de IA & Ingeniería · Lead Data Architect · Liderazgo de Producto Digital · Asesor Senior de Consultoría"
+    }
+   ]
+  },
+  {
+   "id": "contact",
+   "title": {
+    "en": "**Contact**",
+    "es": "**Contacto**"
+   },
+   "lines": [
+    {
+     "en": "Based in Bogotá, Colombia. Open to global remote work and to relocating to another country.",
+     "es": "Vive en Bogotá, Colombia. Con disponibilidad para trabajo remoto global y para reubicarse en otro país."
+    },
+    {
+     "en": "Full CV: the PDF behind the 'Download Executive CV' button of this page.",
+     "es": "CV completo: el PDF del botón 'Descargar CV Ejecutivo' de esta página."
+    },
+    {
+     "en": "Email: chackmilo@gmail.com · WhatsApp: +57 3103235141",
+     "es": "Email: chackmilo@gmail.com · WhatsApp: +57 3103235141"
+    },
+    {
+     "en": "LinkedIn: https://www.linkedin.com/in/daniel-camilo-pardo-figueroa-656544153/",
+     "es": "LinkedIn: https://www.linkedin.com/in/daniel-camilo-pardo-figueroa-656544153/"
+    },
+    {
+     "en": "GitHub: https://github.com/Chackmilo",
+     "es": "GitHub: https://github.com/Chackmilo"
+    }
+   ]
+  },
+  {
+   "id": "languages",
+   "title": {
+    "en": "**Languages**",
+    "es": "**Idiomas**"
+   },
+   "lines": [
+    {
+     "en": "Spanish - Native",
+     "es": "Español - Nativo"
+    },
+    {
+     "en": "English - Advanced (C1, EF SET)",
+     "es": "Inglés - Avanzado (C1, EF SET)"
+    },
+    {
+     "en": "German - Basic",
+     "es": "Alemán - Básico"
+    }
+   ]
+  },
+  {
+   "id": "ripplenami",
+   "title": {
+    "en": "**RippleNami** · Senior AI, Data & Business Intelligence Analyst (2025 - Present)",
+    "es": "**RippleNami** · Senior AI, Data & Business Intelligence Analyst (2025 - Actualidad)"
+   },
+   "lines": [
+    {
+     "en": "Architected and deployed a scalable enterprise data lakehouse (BigQuery, dbt, Airflow, Great Expectations): 50+ queries cut from 15 minutes to 30 seconds (30x faster) and 99.9% data accuracy across 5M+ records.",
+     "es": "Diseñó y desplegó un data lakehouse corporativo escalable (BigQuery, dbt, Airflow, Great Expectations): 50+ consultas reducidas de 15 minutos a 30 segundos (30x más rápido) y 99.9% de precisión de datos en 5M+ registros."
+    },
+    {
+     "en": "Designed automated KPI/OKR frameworks with Python and Airflow, reducing executive reporting latency by ~40% and enabling real-time analytics for C-level executives.",
+     "es": "Diseñó frameworks automatizados de KPI/OKR con Python y Airflow, reduciendo ~40% la latencia de los reportes ejecutivos y habilitando analítica en tiempo real para el C-level."
+    },
+    {
+     "en": "Oversaw the development of Superset and Power BI dashboards on advanced SQL models, standardizing KPI reporting and delivering executive-ready insights for weekly C-level reviews.",
+     "es": "Supervisó el desarrollo de dashboards en Superset y Power BI sobre modelos SQL avanzados, estandarizando el reporte de KPI y entregando hallazgos listos para las revisiones semanales de la alta dirección."
+    },
+    {
+     "en": "Led the development of ML prediction models reaching 95%+ accuracy, prioritizing the model roadmap and governing readiness gates with Data Science leads.",
+     "es": "Lideró el desarrollo de modelos de predicción ML con 95%+ de precisión, priorizando el roadmap de modelos y gobernando los gates de readiness con los líderes de Data Science."
+    },
+    {
+     "en": "Designed and automated SQL and NoSQL data pipelines (ETL) in Python and Airflow that unify 10+ data sources in the lakehouse, scaling ingestion from 50M to 500M+ records per day.",
+     "es": "Diseñó y automatizó pipelines de datos SQL y NoSQL (ETL) en Python y Airflow que unifican 10+ fuentes en el lakehouse, escalando la ingesta de 50M a 500M+ registros por día."
+    },
+    {
+     "en": "Orchestrated five concurrent Data Science and Engineering workstreams, and mentored a team of five Data Engineers and ML specialists.",
+     "es": "Orquestó cinco workstreams simultáneos de Data Science e Ingeniería, y dio mentoría a un equipo de cinco ingenieros de datos y especialistas en ML."
+    },
+    {
+     "en": "Governed the MLOps lifecycle in Azure DevOps, from CI/CD checkpoints to model promotion from staging to production.",
+     "es": "Gobernó el ciclo de vida MLOps en Azure DevOps, desde los puntos de control de CI/CD hasta la promoción de modelos de staging a producción."
+    },
+    {
+     "en": "Tools and methods: BigQuery, dbt, Airflow, Python, SQL, Power BI, Apache Superset, Great Expectations, Azure DevOps, Snowflake, AWS.",
+     "es": "Herramientas y métodos: BigQuery, dbt, Airflow, Python, SQL, Power BI, Apache Superset, Great Expectations, Azure DevOps, Snowflake, AWS."
+    }
+   ]
+  },
+  {
+   "id": "nablaops",
+   "title": {
+    "en": "**NablaOps** · Founder & Consulting Lead (2024 - Present)",
+    "es": "**NablaOps** · Fundador y Líder de Consultoría (2024 - Actualidad)"
+   },
+   "lines": [
+    {
+     "en": "Engineered and deployed multi-channel AI agents using Python, LangChain, LangGraph, RAG, and n8n, containerized on Docker.",
+     "es": "Construyó y desplegó agentes de IA multicanal usando Python, LangChain, LangGraph, RAG y n8n, containerizados en Docker."
+    },
+    {
+     "en": "Built digital ecosystems for clients such as Monomiel and Fortuna Migration, automating marketing and customer service and handing the conversation over to a person when the case calls for it.",
+     "es": "Creó ecosistemas digitales para clientes como Monomiel y Fortuna Migration, automatizando marketing y atención al cliente y pasando la conversación a una persona cuando el caso lo requiere."
+    },
+    {
+     "en": "Iterated ROI-driven marketing campaigns, tracked through executive dashboards.",
+     "es": "Iteró campañas de marketing orientadas a ROI, medidas con dashboards ejecutivos."
+    },
+    {
+     "en": "Titles at NablaOps: Founder & Consulting Lead, and AI Engineer.",
+     "es": "Cargos en NablaOps: Fundador y Líder de Consultoría, e Ingeniero de IA."
+    },
+    {
+     "en": "Tools and methods: Python, LangChain, LangGraph, RAG, n8n, Docker, FastAPI, PostgreSQL, Snowflake, AWS.",
+     "es": "Herramientas y métodos: Python, LangChain, LangGraph, RAG, n8n, Docker, FastAPI, PostgreSQL, Snowflake, AWS."
+    }
+   ]
+  },
+  {
+   "id": "indrive",
+   "title": {
+    "en": "**inDrive LATAM Delivery** · Senior Product & Growth Manager (2022 - 2024)",
+    "es": "**inDrive LATAM Delivery** · Senior Product & Growth Manager (2022 - 2024)"
+   },
+   "lines": [
+    {
+     "en": "Led product-led growth across LATAM delivery operations: 1.5x GMV, 40% MAU growth, 60% operations growth and a 20% increase in operational efficiency.",
+     "es": "Dirigió el crecimiento liderado por producto en las operaciones de delivery en LATAM: 1.5x en GMV, 40% de crecimiento en MAU, 60% de crecimiento operativo y 20% más de eficiencia operativa."
+    },
+    {
+     "en": "Standardized KPI/OKR reporting and delivered 50+ executive dashboards with BI tools and Salesforce, giving real-time visibility into model performance and commercial health across LATAM.",
+     "es": "Estandarizó el reporte KPI/OKR y entregó 50+ dashboards ejecutivos con herramientas BI y Salesforce, dando visibilidad en tiempo real del desempeño de los modelos y la salud comercial en LATAM."
+    },
+    {
+     "en": "Designed 'do X, get Y' campaigns that increased customer retention by 20%, and drove digital-transformation initiatives that improved operational efficiency by 30% for delivery users and 20% for couriers.",
+     "es": "Diseñó campañas tipo 'haz X y recibe Y' que aumentaron la retención de clientes 20%, e impulsó iniciativas de transformación digital que mejoraron la eficiencia operativa 30% para usuarios de delivery y 20% para couriers."
+    },
+    {
+     "en": "Deployed dynamic-pricing ML algorithms and GPT agents for customer support, and ran A/B tests.",
+     "es": "Desplegó algoritmos de ML para precios dinámicos y agentes GPT para soporte al cliente, e hizo pruebas A/B."
+    },
+    {
+     "en": "Collaborated with engineering teams on the data warehouse design for B2B and P2P users, developed Python ETL scripts for operational and financial data, and turned that data into insights that shaped strategic decisions.",
+     "es": "Trabajó con los equipos de ingeniería en el diseño del data warehouse para usuarios B2B y P2P, desarrolló scripts ETL en Python para datos operativos y financieros, y convirtió esos datos en hallazgos que influyeron en decisiones estratégicas."
+    },
+    {
+     "en": "Primary liaison between Data Science teams in Mexico, India and Europe and Engineering.",
+     "es": "Enlace principal entre los equipos de Data Science en México, India y Europa e Ingeniería."
+    },
+    {
+     "en": "Tools and methods: SQL, Python, dbt, Power BI, Apache Superset, Salesforce, Azure DevOps, Snowflake, A/B Testing.",
+     "es": "Herramientas y métodos: SQL, Python, dbt, Power BI, Apache Superset, Salesforce, Azure DevOps, Snowflake, A/B Testing."
+    }
+   ]
+  },
+  {
+   "id": "twinlu",
+   "title": {
+    "en": "**twinlu** · CEO & Co-Founder (2020 - 2022)",
+    "es": "**twinlu** · CEO y Cofundador (2020 - 2022)"
+   },
+   "lines": [
+    {
+     "en": "Co-founded and led a digital-transformation consultancy, defining its corporate strategy, managing the operating budget forecast and risk, and owning the P&L.",
+     "es": "Cofundó y lideró una consultoría de transformación digital, definiendo la estrategia corporativa, gestionando la previsión del presupuesto operativo y los riesgos, y respondiendo por el P&L."
+    },
+    {
+     "en": "Modernized digital and e-commerce strategies for 50+ regional B2B clients across multiple industries, with targeted automation, end-to-end process optimization and 3x average revenue growth for top clients.",
+     "es": "Modernizó las estrategias digitales y de e-commerce de 50+ clientes B2B regionales de múltiples industrias, con automatización dirigida, optimización integral de procesos y un crecimiento promedio de 3x en los ingresos de los clientes principales."
+    },
+    {
+     "en": "Designed marketplace data architecture using OrientDB (NoSQL) and built Tableau reports on sales funnels.",
+     "es": "Diseñó la arquitectura de datos de un marketplace con OrientDB (NoSQL) e implementó reportes en Tableau sobre los embudos de ventas."
+    },
+    {
+     "en": "Managed supply chain optimization and crowdfunding initiatives to improve operational efficiency and project viability, achieving over 30% profitability.",
+     "es": "Gestionó iniciativas de optimización de la cadena de suministro y de crowdfunding para mejorar la eficiencia operativa y la viabilidad de los proyectos, con una rentabilidad de más del 30%."
+    },
+    {
+     "en": "Developed revenue forecasts and led e-commerce growth initiatives to drive sales and market presence.",
+     "es": "Desarrolló proyecciones de ingresos y lideró iniciativas de crecimiento en e-commerce para impulsar las ventas y la presencia en el mercado."
+    },
+    {
+     "en": "Tools and methods: Business Strategy, Digital Transformation, E-commerce, P&L Management, Budget Management, OrientDB, Tableau, Snowflake.",
+     "es": "Herramientas y métodos: Business Strategy, Digital Transformation, E-commerce, P&L Management, Budget Management, OrientDB, Tableau, Snowflake."
+    }
+   ]
+  },
+  {
+   "id": "urt",
+   "title": {
+    "en": "**Land Restitution Unit (URT), Colombia** · BI & Project Manager (2021 - 2022)",
+    "es": "**Unidad de Restitución de Tierras (URT)** · Gerente de BI y Proyectos (2021 - 2022)"
+   },
+   "lines": [
+    {
+     "en": "Led Agile (Scrum) software development teams through the SDLC, driving digital transformation.",
+     "es": "Lideró equipos ágiles (Scrum) de desarrollo de software a lo largo del SDLC, impulsando la transformación digital."
+    },
+    {
+     "en": "Spearheaded strategy with business intelligence, fostering a data-driven culture to support informed decisions aligned with the digital product goals.",
+     "es": "Lideró la estrategia con inteligencia de negocios, fomentando una cultura basada en datos para apoyar decisiones informadas y alineadas con las metas de los productos digitales."
+    },
+    {
+     "en": "Conducted strategic planning and operational budget forecasting to ensure project viability and growth.",
+     "es": "Realizó la planeación estratégica y la proyección del presupuesto operativo para asegurar la viabilidad y el crecimiento de los proyectos."
+    },
+    {
+     "en": "Tools and methods: Scrum, SDLC, Business Intelligence, Strategic Planning, Budget Forecasting.",
+     "es": "Herramientas y métodos: Scrum, SDLC, Business Intelligence, Strategic Planning, Budget Forecasting."
+    }
+   ]
+  },
+  {
+   "id": "procuraduria",
+   "title": {
+    "en": "**Office of the Inspector General of Colombia (Procuraduría)** · Product and Project Manager (2020 - 2021)",
+    "es": "**Procuraduría General de la Nación** · Gerente de Producto y Proyectos (2020 - 2021)"
+   },
+   "lines": [
+    {
+     "en": "Directed a project portfolio, building strong client relationships to align expectations and deliver results.",
+     "es": "Dirigió un portafolio de proyectos, construyendo relaciones sólidas con los clientes para alinear expectativas y dar resultados."
+    },
+    {
+     "en": "Conducted economic and financial analysis to define budgets, keeping projects financially viable and aligned with strategic goals.",
+     "es": "Realizó análisis económico y financiero para definir los presupuestos, manteniendo los proyectos viables y alineados con las metas estratégicas."
+    },
+    {
+     "en": "Oversaw risk management and provided team leadership to 16 people, ensuring effective resource allocation and team performance.",
+     "es": "Supervisó la gestión de riesgos y ejerció el liderazgo de equipos, con 16 personas a cargo, asegurando la asignación efectiva de recursos y el desempeño del equipo."
+    },
+    {
+     "en": "Tools and methods: Project Management, Financial Analysis, Budget Management, Risk Management, Team Leadership.",
+     "es": "Herramientas y métodos: Project Management, Financial Analysis, Budget Management, Risk Management, Team Leadership."
+    }
+   ]
+  },
+  {
+   "id": "mintic",
+   "title": {
+    "en": "**Ministry of Information and Communication Technologies (MinTIC), Colombia** · PMO, Finance and Strategic Manager (2019 - 2020)",
+    "es": "**Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC)** · Gerente de PMO, Finanzas y Estrategia (2019 - 2020)"
+   },
+   "lines": [
+    {
+     "en": "Planned and monitored a portfolio of digital-transformation projects with Lean, Kanban and Waterfall, to advance the IT industry and digital commerce.",
+     "es": "Planeó e hizo seguimiento a un portafolio de proyectos de transformación digital con Lean, Kanban y Waterfall, para impulsar la industria de TI y el comercio digital."
+    },
+    {
+     "en": "Achieved a receivables recovery of over 40% through effective project management.",
+     "es": "Logró una recuperación de cartera de más del 40% mediante una gestión de proyectos efectiva."
+    },
+    {
+     "en": "Coordinated large-scale cross-agency data initiatives, managing timelines, milestone deliverables and multi-stakeholder communications within strict public-sector constraints.",
+     "es": "Coordinó iniciativas de datos entre agencias a gran escala, gestionando cronogramas, entregables y comunicaciones con múltiples stakeholders dentro de las restricciones estrictas del sector público."
+    },
+    {
+     "en": "Delivered strategic government reports and Tableau control dashboards tracking the budget and physical progress of projects, directly supporting revenue-recovery efforts and budget optimization.",
+     "es": "Entregó reportes estratégicos de gobierno y dashboards de control en Tableau del avance presupuestal y físico de los proyectos, que apoyaron directamente la recuperación de ingresos y la optimización presupuestal."
+    },
+    {
+     "en": "Managed a team of 24 people and coordinated financial and planning analyses to support project execution and resource allocation.",
+     "es": "Gestionó un equipo de 24 personas y coordinó análisis financieros y de planeación para apoyar la ejecución de los proyectos y la asignación de recursos."
+    },
+    {
+     "en": "Tools and methods: PMO, Program Management, Stakeholder Management, SQL, Power BI, Tableau.",
+     "es": "Herramientas y métodos: PMO, Program Management, Stakeholder Management, SQL, Power BI, Tableau."
+    }
+   ]
+  },
+  {
+   "id": "dnp",
+   "title": {
+    "en": "**National Planning Department (DNP), Colombia** · Business Process Manager (2017 - 2019)",
+    "es": "**Departamento Nacional de Planeación (DNP)** · Gerente de Procesos de Negocio (2017 - 2019)"
+   },
+   "lines": [
+    {
+     "en": "Delivered strategic dashboards and reports that showed how far each project had advanced, in budget and in physical terms.",
+     "es": "Entregó dashboards y reportes estratégicos para controlar cuánto avanzaba cada proyecto, tanto en lo presupuestal como en lo físico."
+    },
+    {
+     "en": "Optimized national supply-chain and operational workflows using forecasting, process improvement and data-driven decision frameworks.",
+     "es": "Optimizó la cadena de suministro nacional y los flujos operativos con forecasting, mejora de procesos y marcos de decisión basados en datos."
+    },
+    {
+     "en": "Conducted budget forecasting to secure the financial viability and resource allocation of projects.",
+     "es": "Realizó proyecciones de presupuesto para asegurar la viabilidad financiera y la asignación de recursos de los proyectos."
+    },
+    {
+     "en": "Managed a team of 8 people, fostering a productive and collaborative work environment.",
+     "es": "Gestionó un equipo de 8 personas, fomentando un ambiente de trabajo productivo y colaborativo."
+    },
+    {
+     "en": "Tools and methods: Forecasting, Process Improvement, Supply Chain, Data Integration, Digital Transformation.",
+     "es": "Herramientas y métodos: Forecasting, Process Improvement, Supply Chain, Data Integration, Digital Transformation."
+    }
+   ]
+  },
+  {
+   "id": "alcaldia",
+   "title": {
+    "en": "**General Secretariat, Mayor's Office of Bogotá** · Operational Specialist (2016 - 2017)",
+    "es": "**Secretaría General de la Alcaldía Mayor de Bogotá** · Especialista de Operaciones (2016 - 2017)"
+   },
+   "lines": [
+    {
+     "en": "Supported the Planning Advisory Office to improve the effectiveness and strategic alignment of its projects.",
+     "es": "Apoyó a la Oficina Asesora de Planeación para mejorar la efectividad y la alineación estratégica de sus proyectos."
+    },
+    {
+     "en": "Implemented an Integrated Management System (HSEQ) for health, safety, environmental and quality standards.",
+     "es": "Implementó un Sistema Integrado de Gestión (HSEQ) para los estándares de salud, seguridad, medio ambiente y calidad."
+    },
+    {
+     "en": "Tools and methods: Strategic Planning, HSEQ.",
+     "es": "Herramientas y métodos: Strategic Planning, HSEQ."
+    }
+   ]
+  },
+  {
+   "id": "ungrd",
+   "title": {
+    "en": "**National Unit for Disaster Risk Management (UNGRD), Colombia** · Assistant Manager Supply Chain (2015)",
+    "es": "**Unidad Nacional para la Gestión del Riesgo de Desastres (UNGRD)** · Subgerente de Cadena de Suministro (2015)"
+   },
+   "lines": [
+    {
+     "en": "Supervised the execution and monitoring of the supply chain to mitigate technological risks, ensuring operational continuity and efficiency.",
+     "es": "Supervisó la ejecución y el seguimiento de la cadena de suministro para mitigar riesgos tecnológicos, asegurando la continuidad y la eficiencia de la operación."
+    },
+    {
+     "en": "Tools and methods: Supply Chain, Risk Management.",
+     "es": "Herramientas y métodos: Supply Chain, Risk Management."
+    }
+   ]
+  },
+  {
+   "id": "agente-core-framework",
+   "title": {
+    "en": "**Agente Core Framework** · Production Multi-Tenant Agentic Architecture (2026 - Present)",
+    "es": "**Agente Core Framework** · Arquitectura Agéntica Multi-Inquilino en Producción (2026 - Actualidad)"
+   },
+   "lines": [
+    {
+     "en": "Situation: Businesses need production-ready AI agents with a person in the loop and strict security.",
+     "es": "Situación: Los negocios necesitan agentes de IA listos para producción, con supervisión humana y seguridad estricta."
+    },
+    {
+     "en": "Task: Design and deploy a scalable, fully asynchronous multi-tenant agent framework integrated with a CRM.",
+     "es": "Tarea: Diseñar y desplegar un framework de agentes multi-tenant escalable, completamente asíncrono e integrado con un CRM."
+    },
+    {
+     "en": "Action: Built the core on LangGraph 1.x, FastAPI and PostgreSQL, with tenant isolation enforced in middleware, restricted checkpoint deserialization, Telegram and WhatsApp Business channels (HMAC authentication, signed URLs, burst debounce), Kommo CRM in sync, Sentry and Prometheus for observability, and a React / TypeScript Kanban dashboard.",
+     "es": "Acción: Construcción del núcleo sobre LangGraph 1.x, FastAPI y PostgreSQL, con aislamiento por tenant forzado en middleware, deserialización restringida de checkpoints, canales de Telegram y WhatsApp Business (autenticación HMAC, URLs firmadas, debounce de ráfagas), CRM Kommo sincronizado, observabilidad con Sentry y Prometheus, y un dashboard Kanban en React / TypeScript."
+    },
+    {
+     "en": "Result: The agent qualifies each WhatsApp lead and hands it over to a person, backed by 1,333+ unit tests, 256 Playwright E2E tests and a CI that runs lint, type checks, a security scan and a Docker build.",
+     "es": "Resultado: El agente califica cada lead de WhatsApp y lo pasa a una persona, respaldado por 1.333+ pruebas unitarias, 256 pruebas E2E en Playwright y un CI que corre lint, chequeo de tipos, escaneo de seguridad y build de Docker."
+    },
+    {
+     "en": "Tools and methods: Python, LangGraph 1.x, FastAPI, PostgreSQL, Docker, TypeScript, React, Playwright.",
+     "es": "Herramientas y métodos: Python, LangGraph 1.x, FastAPI, PostgreSQL, Docker, TypeScript, React, Playwright."
+    }
+   ]
+  },
+  {
+   "id": "alterego",
+   "title": {
+    "en": "**AlterEgo** · Dispute-Intake Agent & Policy-as-Code Co-Developer (Factored AI Hackathon 2026)",
+    "es": "**AlterEgo** · Co-Desarrollador de Agente de Disputas & Policy-as-Code (Factored AI Hackathon 2026)"
+   },
+   "lines": [
+    {
+     "en": "Situation: The Factored AI & Data Hackathon 2026 asked for an AI-first customer-service system for a synthetic LATAM bank.",
+     "es": "Situación: El Factored AI & Data Hackathon 2026 requirió un sistema de atención al cliente AI-first para un banco sintético en LATAM."
+    },
+    {
+     "en": "Task: Automate transaction-dispute intake in Spanish and Portuguese without ever moving money.",
+     "es": "Tarea: Automatizar la recepción de disputas por transacciones en español y portugués sin mover fondos jamás."
+    },
+    {
+     "en": "Action: Built an Understand-Decide-Act-Verify-Escalate pipeline where deterministic policy-as-code makes every decision. Implemented the dispute policy as code with cited clause ids, act-and-verify tool gateway that reads back writes, S3-to-DuckDB data pipeline, clause explainer, React frontend, and CI with PII masking and human review console.",
+     "es": "Acción: Construcción de pipeline Understand-Decide-Act-Verify-Escalate donde policy-as-code toma cada decisión. Implementación de política de disputas como código con cláusulas citadas, gateway de herramientas con verificación de relectura, pipeline S3 a DuckDB, explicador de cláusulas, frontend React y CI con enmascaramiento PII y consola de revisión humana."
+    },
+    {
+     "en": "Result: In its rules-only configuration on a blind held-out suite of 250 conversations, unsafe outcomes fell from 48.8% to 15.6% vs. baseline.",
+     "es": "Resultado: En corrida ciega sobre suite held-out de 250 conversaciones (solo reglas), los resultados inseguros cayeron de 48.8% a 15.6% frente a la línea base."
+    },
+    {
+     "en": "Tools and methods: Python, FastAPI, React, TypeScript, DuckDB, PostgreSQL, Supabase, Scikit-Learn, MLflow, Amazon S3, Human-in-the-Loop.",
+     "es": "Herramientas y métodos: Python, FastAPI, React, TypeScript, DuckDB, PostgreSQL, Supabase, Scikit-Learn, MLflow, Amazon S3, Human-in-the-Loop."
+    }
+   ]
+  },
+  {
+   "id": "bla-bla-bla-restaurant",
+   "title": {
+    "en": "**BLA BLA BLA Restaurant** · Gastronomic Automation & Cryptographic POS (2026)",
+    "es": "**BLA BLA BLA Restaurant** · Automatización Gastronómica y POS Criptográfico (2026)"
+   },
+   "lines": [
+    {
+     "en": "Situation: A Mediterranean restaurant in Bogotá needed to digitize its operation end to end.",
+     "es": "Situación: Un restaurante mediterráneo en Bogotá necesitaba digitalizar su operación de punta a punta."
+    },
+    {
+     "en": "Task: Build an integrated waiter app, Kitchen Display System (KDS) and point of sale with immutable financial records.",
+     "es": "Tarea: Construir una plataforma integrada de app para meseros, KDS de cocina y punto de venta con registro financiero inmutable."
+    },
+    {
+     "en": "Action: Developed a real-time platform with React, Vite, Socket.io, Node.js and Docker: an order queue that works offline and resyncs on its own, a live kitchen display, automated pre-bill calculation, recipe decomposition for purchasing, and daily closes chained with SHA-256.",
+     "es": "Acción: Desarrollo de una plataforma en tiempo real con React, Vite, Socket.io, Node.js y Docker: una cola de comandas que funciona sin conexión y se resincroniza sola, pantalla de cocina en vivo, precálculo automático de la cuenta, descomposición de recetas para compras y cierres diarios encadenados con SHA-256."
+    },
+    {
+     "en": "Result: Dining room, terrace, takeaway and kitchen run on one platform across 11 tables, and every daily close can be verified block by block.",
+     "es": "Resultado: Salón, terraza, para llevar y cocina operan en una sola plataforma sobre 11 mesas, y cada cierre diario se puede verificar bloque a bloque."
+    },
+    {
+     "en": "Tools and methods: Node.js, Socket.io, React, Vite, TailwindCSS, BigQuery, Docker Compose, Nginx.",
+     "es": "Herramientas y métodos: Node.js, Socket.io, React, Vite, TailwindCSS, BigQuery, Docker Compose, Nginx."
+    }
+   ]
+  },
+  {
+   "id": "ripplenami-gambia-revenue-authority",
+   "title": {
+    "en": "**RippleNami · Gambia Revenue Authority** · Rental Valuation ML for Property Tax (2025)",
+    "es": "**RippleNami · Gambia Revenue Authority** · Valuación de Renta con ML para el Impuesto Predial (2025)"
+   },
+   "lines": [
+    {
+     "en": "Situation: The Gambia Revenue Authority needed an objective, data-driven system to predict property rental values for fair municipal tax assessment.",
+     "es": "Situación: La autoridad tributaria de Gambia (Gambia Revenue Authority) necesitaba un sistema objetivo y basado en datos para predecir el valor de renta de las propiedades y tasar impuestos municipales de forma justa."
+    },
+    {
+     "en": "Task: For RippleNami, develop and deploy a machine learning regression system across urban settlements.",
+     "es": "Tarea: Para RippleNami, desarrollar y desplegar un sistema de regresión con machine learning en asentamientos urbanos."
+    },
+    {
+     "en": "Action: Engineered spatial, structural and socioeconomic features in Python (DAI and poverty score among them), compared six regression models with cross-validation on labelled rental data, and mapped rents and scores as geographic heatmaps.",
+     "es": "Acción: Ingeniería de características espaciales, estructurales y socioeconómicas en Python (DAI y puntaje de pobreza entre ellas), comparación de seis modelos de regresión con validación cruzada sobre datos de renta etiquetados, y mapas de calor geográficos de rentas y puntajes."
+    },
+    {
+     "en": "Result: LightGBM scored best, explaining 42% of the variance (R² 0.4177) on complex emerging-market data. The system values 79,379 properties across 50+ settlements in KMC and Banjul, and its predictions inform municipal tax assessment.",
+     "es": "Resultado: LightGBM obtuvo el mejor resultado y explica el 42% de la varianza (R² 0.4177) en datos complejos de un mercado emergente. El sistema valora 79.379 propiedades en más de 50 asentamientos de KMC y Banjul, y sus predicciones informan la tasación municipal."
+    },
+    {
+     "en": "Tools and methods: Python, LightGBM, XGBoost, Scikit-Learn, Pandas, Geo-analytics, Docker, Pytest.",
+     "es": "Herramientas y métodos: Python, LightGBM, XGBoost, Scikit-Learn, Pandas, Geo-analytics, Docker, Pytest."
+    }
+   ]
+  },
+  {
+   "id": "fortuna-migration",
+   "title": {
+    "en": "**Fortuna Migration** · Legal Intake & Lead Qualification Agent (2026 - Present)",
+    "es": "**Fortuna Migration** · Agente de Intake Legal y Calificación de Leads (2026 - Actualidad)"
+   },
+   "lines": [
+    {
+     "en": "Situation: An immigration law firm needed a client-facing agent in a regulated field, where a wrong answer about eligibility carries legal exposure.",
+     "es": "Situación: Una firma de derecho migratorio necesitaba un agente de cara al cliente en un campo regulado, donde una respuesta equivocada sobre elegibilidad implica exposición legal."
+    },
+    {
+     "en": "Task: Build the agent and, above all, the evidence that it is safe to run.",
+     "es": "Tarea: Construir el agente y, sobre todo, la evidencia de que es seguro operarlo."
+    },
+    {
+     "en": "Action: Designed a LangGraph and FastAPI agent whose drafts a person approves, two versioned evaluation suites (40 escalation cases and 35 whole-graph behaviour cases), and deterministic invariants that gate each release.",
+     "es": "Acción: Diseño de un agente en LangGraph y FastAPI cuyos borradores aprueba una persona, dos suites de evaluación versionadas (40 casos de escalamiento y 35 de conducta del grafo completo) e invariantes deterministas que condicionan cada despliegue."
+    },
+    {
+     "en": "Result: Releases with no invariant violations, personal-data redaction rules tested in CI, and 1,918 backend, 99 integration and 226 end-to-end tests.",
+     "es": "Resultado: Despliegues sin violaciones de invariantes, reglas de enmascaramiento de datos personales probadas en CI, y 1.918 pruebas de backend, 99 de integración y 226 de punta a punta."
+    },
+    {
+     "en": "Tools and methods: Python, LangGraph, FastAPI, PostgreSQL, LangSmith, LLM Evaluation, pytest, Docker.",
+     "es": "Herramientas y métodos: Python, LangGraph, FastAPI, PostgreSQL, LangSmith, LLM Evaluation, pytest, Docker."
+    }
+   ]
+  },
+  {
+   "id": "repositories",
+   "title": {
+    "en": "**Other repositories**",
+    "es": "**Otros repositorios**"
+   },
+   "lines": [
+    {
+     "en": "DanielWPCV: this portfolio, bilingual from a single content source, built with React 19, Vite 7 and Tailwind CSS 4, with a serverless FastAPI assistant and automated CI/CD on Vercel.",
+     "es": "DanielWPCV: este portafolio, bilingüe desde una sola fuente de contenido, hecho con React 19, Vite 7 y Tailwind CSS 4, con un asistente serverless en FastAPI y CI/CD automatizado en Vercel."
+    },
+    {
+     "en": "VPS infrastructure (2026 - Present): Docker hosting on Ubuntu, each project on its own network behind Traefik with automatic HTTPS, monitored with Prometheus and Grafana, with daily security checks and weekly backups that alert on failure.",
+     "es": "Infraestructura VPS (2026 - Actualidad): hosting con Docker en Ubuntu, cada proyecto en su propia red detrás de Traefik con HTTPS automático, monitoreado con Prometheus y Grafana, con chequeos de seguridad diarios y copias de seguridad semanales que alertan si fallan."
+    }
+   ]
+  },
+  {
+   "id": "skills",
+   "title": {
+    "en": "**Skills**",
+    "es": "**Habilidades**"
+   },
+   "lines": [
+    {
+     "en": "Data Strategy & Modern Lakehouse: BigQuery, dbt, Airflow, Snowflake, AWS, Great Expectations, Data Governance. Enterprise lakehouse architecture, query optimization, data quality frameworks and data governance.",
+     "es": "Estrategia de Datos y Lakehouse: BigQuery, dbt, Airflow, Snowflake, AWS, Great Expectations, Data Governance. Arquitectura lakehouse corporativa, optimización de consultas, frameworks de calidad y gobierno de datos."
+    },
+    {
+     "en": "GenAI, LLMs & Agentic Systems: LangGraph, LangChain, RAG, Claude Code, OpenAI / DeepSeek, n8n, Hugging Face. AI agents with a person in the loop, RAG pipelines, prompt engineering, LLM evaluation and model governance.",
+     "es": "IA Generativa, LLMs y Agentes IA: LangGraph, LangChain, RAG, Claude Code, OpenAI / DeepSeek, n8n, Hugging Face. Agentes de IA con supervisión humana, pipelines RAG, ingeniería de prompts, evaluación de LLMs y gobierno de modelos."
+    },
+    {
+     "en": "Data Engineering & Python Ecosystem: Python, Advanced SQL, FastAPI, PostgreSQL, OrientDB, Docker, Git / CI-CD, Bash. ETL pipelines, API development, automated testing, CI/CD and containerized deployment.",
+     "es": "Ingeniería de Datos y Ecosistema Python: Python, Advanced SQL, FastAPI, PostgreSQL, OrientDB, Docker, Git / CI-CD, Bash. Pipelines ETL, desarrollo de APIs, pruebas automatizadas, CI/CD y despliegue en contenedores."
+    },
+    {
+     "en": "Business Intelligence & Executive Analytics: Power BI, Apache Superset, Tableau, Streamlit, KPI/OKR. Executive dashboards, KPI/OKR frameworks, automated reporting and real-time analytics for C-level decisions.",
+     "es": "Inteligencia de Negocios y Analítica Ejecutiva: Power BI, Apache Superset, Tableau, Streamlit, KPI/OKR. Dashboards ejecutivos, frameworks KPI/OKR, reportería automatizada y analítica en tiempo real para decisiones C-level."
+    },
+    {
+     "en": "Digital Product Strategy & Growth: Product Management, A/B Testing, Dynamic Pricing, PMP, Scrum, Jira, Salesforce. Product-led growth, retention campaigns, A/B tests, dynamic pricing, KPI/OKR tracking and agile delivery.",
+     "es": "Estrategia de Producto Digital y Growth: Product Management, A/B Testing, Dynamic Pricing, PMP, Scrum, Jira, Salesforce. Crecimiento liderado por producto, campañas de retención, pruebas A/B, precios dinámicos, seguimiento de KPI/OKR y entrega ágil."
+    },
+    {
+     "en": "Program & Executive Leadership: Program Management, Stakeholder Mgmt, P&L Management, Mentoring, Cross-functional Delivery. Coordinating Data Science, MLOps and engineering workstreams across countries, mentoring, clear executive updates, and P&L ownership as a CEO.",
+     "es": "Liderazgo de Programas y Ejecutivo: Program Management, Stakeholder Mgmt, P&L Management, Mentoring, Cross-functional Delivery. Coordinación de frentes de Data Science, MLOps e ingeniería en varios países, mentoría, informes ejecutivos claros y responsabilidad de P&L como CEO."
+    }
+   ]
+  },
+  {
+   "id": "education",
+   "title": {
+    "en": "**Education**",
+    "es": "**Educación**"
+   },
+   "lines": [
+    {
+     "en": "Microsoft AI & Machine Learning Engineer · Microsoft (2026)",
+     "es": "Microsoft AI & Machine Learning Engineer · Microsoft (2026)"
+    },
+    {
+     "en": "Master in Business Engineering & Supply Chain (MBE) · Universitat de Barcelona (2020 - 2021)",
+     "es": "Máster en Ingeniería de Negocios y Cadena de Suministro (MBE) · Universitat de Barcelona (2020 - 2021)"
+    },
+    {
+     "en": "Industrial Engineering · Universidad de los Andes (2010 - 2014)",
+     "es": "Ingeniería Industrial · Universidad de los Andes (2010 - 2014)"
+    },
+    {
+     "en": "Chemical Engineering · Universidad de los Andes (2008 - 2012)",
+     "es": "Ingeniería Química · Universidad de los Andes (2008 - 2012)"
+    }
+   ]
+  },
+  {
+   "id": "certifications",
+   "title": {
+    "en": "**Certifications**",
+    "es": "**Certificaciones**"
+   },
+   "lines": [
+    {
+     "en": "Microsoft AI & ML Engineering · Microsoft (2026)",
+     "es": "Microsoft AI & ML Engineering · Microsoft (2026)"
+    },
+    {
+     "en": "Machine Learning in Production · DeepLearning.AI (2026)",
+     "es": "Machine Learning in Production · DeepLearning.AI (2026)"
+    },
+    {
+     "en": "Google AI Professional Certificate · Google (2026)",
+     "es": "Google AI Professional Certificate · Google (2026)"
+    },
+    {
+     "en": "Agentic AI and AI Agents for Leaders · Vanderbilt University (2025)",
+     "es": "Agentic AI and AI Agents for Leaders · Vanderbilt University (2025)"
+    },
+    {
+     "en": "Claude Code: Software Engineering with Generative AI Agents · Vanderbilt University (2025)",
+     "es": "Claude Code: Software Engineering with Generative AI Agents · Vanderbilt University (2025)"
+    },
+    {
+     "en": "Introduction to Deep Learning & Neural Networks with Keras · IBM (2025)",
+     "es": "Introduction to Deep Learning & Neural Networks with Keras · IBM (2025)"
+    },
+    {
+     "en": "AI Agents Fundamentals · Hugging Face (2025)",
+     "es": "AI Agents Fundamentals · Hugging Face (2025)"
+    },
+    {
+     "en": "Generative AI for Executives and Business Leaders · IBM (2025)",
+     "es": "Generative AI for Executives and Business Leaders · IBM (2025)"
+    },
+    {
+     "en": "AI For Everyone · DeepLearning.AI (2024)",
+     "es": "AI For Everyone · DeepLearning.AI (2024)"
+    },
+    {
+     "en": "Google Cloud Platform (GCP) Certified · Google (2025)",
+     "es": "Google Cloud Platform (GCP) Certified · Google (2025)"
+    },
+    {
+     "en": "Google Advanced Data Analytics · Google (2026)",
+     "es": "Google Advanced Data Analytics · Google (2026)"
+    },
+    {
+     "en": "Google Data Analytics · Google (2025)",
+     "es": "Google Data Analytics · Google (2025)"
+    },
+    {
+     "en": "Data Analysis with R Programming · Google (2025)",
+     "es": "Data Analysis with R Programming · Google (2025)"
+    },
+    {
+     "en": "Create Interactive Dashboards with Streamlit and Python · Coursera Project Network (2025)",
+     "es": "Create Interactive Dashboards with Streamlit and Python · Coursera Project Network (2025)"
+    },
+    {
+     "en": "Generative AI for Business Intelligence (BI) Analysts · IBM & SkillUp EdTech (2024)",
+     "es": "Generative AI for Business Intelligence (BI) Analysts · IBM & SkillUp EdTech (2024)"
+    },
+    {
+     "en": "Business Analytics · Campus BBVA (2024)",
+     "es": "Business Analytics · Campus BBVA (2024)"
+    },
+    {
+     "en": "Introduction to Software Engineering · IBM (2025)",
+     "es": "Introduction to Software Engineering · IBM (2025)"
+    },
+    {
+     "en": "Key Technologies for Business · IBM (2025)",
+     "es": "Key Technologies for Business · IBM (2025)"
+    },
+    {
+     "en": "Project Management Professional (PMP) · PMI (2024)",
+     "es": "Project Management Professional (PMP) · PMI (2024)"
+    },
+    {
+     "en": "Certified Scrum Master · Scrum (2024)",
+     "es": "Certified Scrum Master · Scrum (2024)"
+    },
+    {
+     "en": "Six Sigma Green Belt",
+     "es": "Six Sigma Green Belt"
+    },
+    {
+     "en": "IBM Product Manager · IBM (2026)",
+     "es": "IBM Product Manager · IBM (2026)"
+    },
+    {
+     "en": "IBM AI Product Manager · IBM & SkillUp EdTech (2025)",
+     "es": "IBM AI Product Manager · IBM & SkillUp EdTech (2025)"
+    },
+    {
+     "en": "AI Product Management · Duke University (2025)",
+     "es": "AI Product Management · Duke University (2025)"
+    },
+    {
+     "en": "Generative AI for Project Managers · IBM & SkillUp EdTech (2025)",
+     "es": "Generative AI for Project Managers · IBM & SkillUp EdTech (2025)"
+    },
+    {
+     "en": "Project Management and User Stories with Jira · Coursera Project Network (2025)",
+     "es": "Project Management and User Stories with Jira · Coursera Project Network (2025)"
+    },
+    {
+     "en": "Applied Scrum for Agile Project Management · University of Maryland (2024)",
+     "es": "Applied Scrum for Agile Project Management · University of Maryland (2024)"
+    },
+    {
+     "en": "Google Project Management · Google (2024)",
+     "es": "Google Project Management · Google (2024)"
+    }
+   ]
+  }
+ ]
+}
