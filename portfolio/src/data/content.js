@@ -765,6 +765,37 @@ export const content = {
             en: "Ask Nabla anything about Daniel's experience...",
             es: "Pregúntale a Nabla sobre la experiencia de Daniel...",
         },
+        // The questions that the window suggests, with the lines that answer them, chosen by hand (src/data/lines.js).
+        suggestions: [
+            {
+                id: 'ai',
+                icon: '🚀',
+                en: "What is Daniel's experience in GenAI & AI Agents?",
+                es: "¿Cuál es la experiencia de Daniel en GenAI y Agentes de IA?",
+                lines: ['nablaops.1', 'nablaops.2', 'indrive.4', 'agente-core-framework.4'],
+            },
+            {
+                id: 'datalakehouse',
+                icon: '📊',
+                en: "Tell me about the data lakehouse at RippleNami.",
+                es: "Cuéntame sobre el data lakehouse en RippleNami.",
+                lines: ['ripplenami.1', 'ripplenami.5'],
+            },
+            {
+                id: 'growth',
+                icon: '📈',
+                en: "How did Daniel drive 1.5x GMV growth at inDrive?",
+                es: "¿Cómo impulsó el crecimiento de 1.5x en GMV en inDrive?",
+                lines: ['indrive.1', 'indrive.3', 'indrive.4'],
+            },
+            {
+                id: 'roles',
+                icon: '💼',
+                en: "What leadership roles is Daniel open to?",
+                es: "¿A qué roles de liderazgo está abierto Daniel?",
+                lines: ['profile.4', 'contact.1'],
+            },
+        ],
         // The only sentences of the assistant's own: the rest of its answer are lines of the profile (src/data/lines.js).
         replies: {
             intro: { en: "This is what Daniel's profile says:", es: "Esto dice el perfil de Daniel:" },

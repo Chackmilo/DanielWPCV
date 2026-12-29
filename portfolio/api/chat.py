@@ -27,7 +27,7 @@ current_dir = Path(__file__).resolve().parent
 if str(current_dir) not in sys.path:
     sys.path.insert(0, str(current_dir))
 
-from profile_lines import REMINDER, SYSTEM_PROMPT, answer, chosen, language_of, recalled
+from profile_lines import ASKED, REMINDER, SYSTEM_PROMPT, answer, chosen, language_of, recalled
 
 # Load env vars (support both .env and .env.local, in current, portfolio, and parent dirs)
 candidates = [
@@ -186,13 +186,17 @@ class ChatRequest(BaseModel):
 @app.post("/api/chat")
 @limiter.limit("15/minute")
 async def chat(request: Request, body: ChatRequest):
+    # The two exchanges before a question are enough to follow it, and Groq refuses a request above 8,000 tokens.
+    *earlier, question = body.messages[-5:]
+    suggested = ASKED.get(question.content)
+    if suggested:
+        return {"reply": answer(suggested["lines"], suggested["language"])}
+
     providers = get_llm_providers()
     if not providers:
         logger.error("Rejecting chat request: No LLM API key configured (GROQ_API_KEY or DEEPSEEK_API_KEY).")
         raise HTTPException(status_code=503, detail="Chat service is temporarily unavailable.")
 
-    # The two exchanges before a question are enough to follow it, and Groq refuses a request above 8,000 tokens.
-    *earlier, question = body.messages[-5:]
     messages = [{"role": "system", "content": SYSTEM_PROMPT}]
     for m in earlier:
         text = m.content if m.role == "user" else recalled(m.content)

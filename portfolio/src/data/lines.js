@@ -37,6 +37,10 @@ const { intro, none, rest, hello } = chat.replies
 const withEmail = (reply) => both((l) => `${reply[l]} ${about.contact.email}`)
 export const replies = { intro, none: withEmail(none), rest: withEmail(rest), hello }
 
+// Visitors use the suggested questions most: they get the lines chosen by hand, without a model or its limits.
+export const asked = Object.fromEntries(
+    chat.suggestions.flatMap(({ lines, ...text }) => ['en', 'es'].map((language) => [text[language], { language, lines }])))
+
 export const groups = [
     {
         id: 'profile',

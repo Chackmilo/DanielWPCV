@@ -1,38 +1,12 @@
 import { useLanguage } from '../context/LanguageContext'
-
-const CHIPS = [
-    {
-        id: 'ai',
-        icon: '🚀',
-        en: "What is Daniel's experience in GenAI & AI Agents?",
-        es: "¿Cuál es la experiencia de Daniel en GenAI y Agentes de IA?"
-    },
-    {
-        id: 'datalakehouse',
-        icon: '📊',
-        en: 'Tell me about the data lakehouse at RippleNami.',
-        es: 'Cuéntame sobre el data lakehouse en RippleNami.'
-    },
-    {
-        id: 'growth',
-        icon: '📈',
-        en: 'How did Daniel drive 1.5x GMV growth at inDrive?',
-        es: '¿Cómo impulsó el crecimiento de 1.5x en GMV en inDrive?'
-    },
-    {
-        id: 'roles',
-        icon: '💼',
-        en: 'What leadership roles is Daniel open to?',
-        es: '¿A qué roles de liderazgo está abierto Daniel?'
-    }
-]
+import { content } from '../data/content'
 
 export default function QuickChips({ onSelect, disabled }) {
     const { lang } = useLanguage()
 
     return (
         <div className="flex gap-2 overflow-x-auto pb-2 px-4 scrollbar-thin scrollbar-thumb-slate-300 dark:scrollbar-thumb-slate-600 no-scrollbar">
-            {CHIPS.map((chip) => {
+            {content.chat.suggestions.map((chip) => {
                 const text = lang === 'es' ? chip.es : chip.en
                 return (
                     <button

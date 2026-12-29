@@ -11,6 +11,8 @@ from typing import List, Optional, Tuple
 # Written by `npm run lines` from src/data/content.js: never edit it by hand.
 _FILE = json.loads((Path(__file__).parent / "profile_lines.json").read_text(encoding="utf-8"))
 REPLIES = _FILE["replies"]
+# The questions that the window suggests, with the lines chosen by hand for each.
+ASKED = _FILE["asked"]
 TITLES = {group["id"]: group["title"] for group in _FILE["groups"]}
 LINES = {f"{group['id']}.{n}": line for group in _FILE["groups"] for n, line in enumerate(group["lines"], 1)}
 NAMES = {"none", "hello", *TITLES, *(f"{group}.title" for group in TITLES), *LINES}
@@ -21,7 +23,8 @@ INSTRUCTIONS = """You run the chat of Daniel Camilo Pardo Figueroa's portfolio. 
 
 Reply with JSON alone, as in {"language": "en", "lines": ["indrive.1", "indrive.3"]}: the language of the visitor's last message ("en", "es", or "none" when it shows no language, such as "Python?") and the names of the lines, the most direct first.
 
-- Choose the fewest lines that answer: three are usually enough. A question about all his jobs, results or certifications takes as many as it needs.
+- Choose the fewest lines that answer: three are usually enough. A question about all his jobs, results or certifications takes every line that fits: read the list to its end.
+- When the question names a figure or a result, start with the line that states it.
 - Each line prints below its title. Choose a title alone, such as "indrive.title", when the employer, the position or the years are the answer.
 - A name without number, such as "twinlu", stands for all its lines.
 - Choose "none" when no line answers. A line about something similar does not answer: when the question names a tool, an employer, a sector, a country or a fact that no line states, the answer is "none". When the lines answer only a part of the question, add "none" to them.
@@ -70,10 +73,13 @@ def chosen(text: Optional[str]) -> Tuple[List[str], Optional[str]]:
     that must not read as "it is not in the profile"."""
     spoken = re.search(r'"language"\s*:\s*"(en|es)"', text or "")
     listed = re.search(r'"lines"\s*:\s*\[([^\]]*)\]', text or "")
-    names = re.findall(r'"([^"]*)"', listed[1]) if listed else []
+    names = re.findall(r'"([^"]*)"', listed[1].lower()) if listed else []
     if listed and not listed[1].strip():
         names = ["none"]
-    return [name for name in names if name in NAMES], spoken and spoken[1]
+    known = [name for name in names if name in NAMES]
+    if set(known) == {"none"} and len(known) < len(names):
+        known = []  # It found a line and misspelled it.
+    return known, spoken and spoken[1]
 
 
 def answer(names: List[str], language: str) -> str:

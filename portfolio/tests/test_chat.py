@@ -108,6 +108,18 @@ def test_a_question_answered_in_part_says_what_is_missing(ask):
     assert reply.endswith(f"• {line('dnp.4')}\n\n{SAYS['rest']['en']}")
 
 
+def test_a_name_in_the_spelling_of_the_brand_counts(ask):
+    """The real model wrote "rippleNami.3"."""
+    question = "Does Daniel know Power BI and SAP?"
+    assert ask(names("rippleNami.3", "none"), question) == ask(names("ripplenami.3", "none"), question)
+
+
+def test_a_misspelled_line_beside_none_denies_nothing(ask):
+    """The model found a line: "that is not in the profile" would be false."""
+    assert ask([names("ripple-nami.3", "none"), names("ripplenami.3", "none")], IN_ENGLISH) != SAYS["none"]["en"]
+    assert ask(names("ripple-nami.3", "none"), IN_ENGLISH) == 502
+
+
 def test_a_greeting_gets_a_fixed_sentence(ask):
     assert ask(names("hello"), "¡Hola!") == SAYS["hello"]["es"]
 
@@ -134,6 +146,15 @@ def test_an_answer_holds_no_more_lines_than_the_longest_list(ask):
     reply = ask(names(*GROUPS), "Tell me everything")
     assert reply.count("• ") == len(GROUPS["certifications"]["lines"])
     assert reply.split("\n")[-1].startswith("• ")
+
+
+@pytest.mark.parametrize("question", FILE["asked"])
+def test_a_suggested_question_needs_no_model(ask, question):
+    """Visitors use these most. Their lines are chosen by hand, so they work without a key and spend no limit."""
+    language, chosen_by_hand = FILE["asked"][question]["language"], FILE["asked"][question]["lines"]
+    reply = ask(httpx.Response(500), IN_ENGLISH, "Hello!", question, providers=0)
+    assert reply.startswith(SAYS["intro"][language])
+    assert set(re.findall("^• (.+)$", reply, re.M)) == {line(name, language) for name in chosen_by_hand}
 
 
 # ── The language of the answer ───────────────────────────────────────────────

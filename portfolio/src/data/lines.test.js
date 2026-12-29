@@ -2,14 +2,14 @@
 import { readFileSync } from 'node:fs'
 import { describe, it, expect } from 'vitest'
 import { content } from './content'
-import { groups, replies } from './lines'
+import { asked, groups, replies } from './lines'
 
 const group = (id) => groups.find((g) => g.id === id)
 const printed = [...Object.values(replies), ...groups.flatMap((g) => [g.title, ...g.lines])]
 
 describe("the lines that the assistant may show", () => {
     it('are the ones in the file that the API reads (after a change in content.js: npm run lines)', () => {
-        expect(JSON.parse(readFileSync('api/profile_lines.json', 'utf-8'))).toEqual({ replies, groups })
+        expect(JSON.parse(readFileSync('api/profile_lines.json', 'utf-8'))).toEqual({ replies, asked, groups })
     })
 
     it('are written in both languages', () => {
@@ -50,6 +50,20 @@ describe("the lines that the assistant may show", () => {
         const years = group('profile').lines.find((line) => line.en.includes('11+ years'))
         expect(content.about.whoIAm.text.en).toContain(years.en)
         expect(content.about.whoIAm.text.es).toContain(years.es)
+    })
+
+    it('answer each suggested question with the lines that state what it asks for', () => {
+        const states = { ai: 'AI agents', datalakehouse: 'data lakehouse', growth: '1.5x GMV', roles: 'Target roles' }
+        expect(content.chat.suggestions.map((s) => s.id)).toEqual(Object.keys(states))
+        for (const { id, en, es, lines } of content.chat.suggestions) {
+            const text = lines.map((name) => {
+                const [of, number] = name.split('.')
+                return group(of).lines[number - 1].en
+            })
+            expect(text[0]).toContain(states[id])
+            expect(asked[en]).toEqual({ language: 'en', lines })
+            expect(asked[es]).toEqual({ language: 'es', lines })
+        }
     })
 
     it('have one short name for each group', () => {
