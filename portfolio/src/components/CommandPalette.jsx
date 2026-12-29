@@ -197,9 +197,9 @@ export default function CommandPalette() {
             id: 'act-chat',
             group: t('Actions', 'Acciones Rápidas'),
             title: t('Ask Nabla AI (Chatbot)', 'Preguntar a Nabla AI (Chatbot)'),
-            subtitle: 'DeepSeek / Groq AI Assistant',
+            subtitle: t("Quotes Daniel's profile", 'Responde con líneas de su perfil'),
             icon: SparklesIcon,
-            keywords: 'chat nabla ai deepseek prompt ask preguntar asistente',
+            keywords: 'chat nabla ai prompt ask preguntar asistente',
             run: focusChat,
         },
         {

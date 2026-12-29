@@ -60,6 +60,9 @@ test.describe('Nabla chatbot (mocked /api/chat)', () => {
         await page.goto('/')
         await expect(page.getByText("Online · Quotes Daniel's profile")).toBeVisible()
         await expect(page.getByText(/4\.0 Pro|Verified Bio|DeepSeek \/ OpenAI/)).toHaveCount(0)
+
+        await page.keyboard.press('Control+k')
+        await expect(page.getByRole('dialog').getByText("Quotes Daniel's profile")).toBeVisible()
     })
 
     test('shows the bilingual error bubble when the API fails', async ({ page }) => {
