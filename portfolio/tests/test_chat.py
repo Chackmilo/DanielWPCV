@@ -135,6 +135,48 @@ def test_a_name_without_number_stands_for_all_its_lines(ask):
     assert re.findall("^• (.+)$", reply, re.M) == [item["en"] for item in GROUPS["certifications"]["lines"]]
 
 
+def certifications_by(issuer):
+    """"Data Analysis with R Programming · Google (2025)" names its issuer after the title."""
+    return [item["en"] for item in GROUPS["certifications"]["lines"] if issuer in item["en"].partition(" · ")[2]]
+
+
+@pytest.mark.parametrize("issuer, question, picked", [
+    ("Google", "List all his Google certifications", "certifications.google-project-management"),
+    ("Google", "¿Qué certificados de google tiene?", "certifications.google-project-management"),
+    ("IBM", "Which courses has he taken with IBM?", "certifications.ibm-product-manager"),
+    ("IBM", "¿Tiene certificaciones de IBM?", "certifications.ibm-product-manager"),
+])
+def test_the_certifications_of_an_issuer_come_complete(ask, issuer, question, picked):
+    """The model leaves out those whose title does not name it: one of Google's six, and IBM has six like that."""
+    shown = re.findall("^• (.+)$", ask(names(picked), question), re.M)
+    assert shown[0] == profile_lines.LINES[picked]["en"]
+    assert sorted(shown) == sorted(certifications_by(issuer))
+    assert any(issuer not in item.partition(" · ")[0] for item in shown)
+
+
+def test_a_question_that_names_two_issuers_gets_both_lists(ask):
+    shown = re.findall("^• (.+)$", ask(names("none"), "Does he have certifications from Google or IBM?"), re.M)
+    assert sorted(shown) == sorted(certifications_by("Google") + certifications_by("IBM"))
+
+
+def test_a_follow_up_need_not_say_certifications(ask):
+    """Two lines of the issuer among the chosen say what "¿Y las de IBM?" asks for."""
+    first = ask(names("certifications.google-data-analytics"), "¿Qué certificaciones de Google tiene?")
+    picked = names("certifications.ibm-product-manager", "certifications.ibm-ai-product-manager")
+    shown = re.findall("^• (.+)$", ask(picked, "¿Qué certificaciones de Google tiene?", first, "¿Y las de IBM?"), re.M)
+    assert sorted(shown) == sorted(certifications_by("IBM"))
+
+
+@pytest.mark.parametrize("question, picked", [
+    ("Does he have a Google Cloud certification?", ["certifications.google-cloud-platform-gcp"]),
+    ("Does he have Google Cloud experience?", ["ripplenami.1", "certifications.google-cloud-platform-gcp"]),
+    ("I googled him. Which AI certifications does he have?", ["certifications.ai-for-everyone"]),
+    ("Did he work at Google?", ["none"]),
+])
+def test_no_other_question_gets_more_lines_than_the_model_chose(ask, question, picked):
+    assert ask(names(*picked), question) == profile_lines.answer(picked, "en")
+
+
 def test_the_lines_of_one_employer_stay_together(ask):
     reply = ask(names("indrive.4", "ripplenami.1", "indrive.1"), "What are his results?")
     assert [text for text in reply.split("\n") if text][1:] == [

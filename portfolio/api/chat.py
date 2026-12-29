@@ -27,7 +27,7 @@ current_dir = Path(__file__).resolve().parent
 if str(current_dir) not in sys.path:
     sys.path.insert(0, str(current_dir))
 
-from profile_lines import ASKED, REMINDER, SYSTEM_PROMPT, answer, chosen, language_of, recalled
+from profile_lines import ASKED, REMINDER, SYSTEM_PROMPT, answer, chosen, completed, language_of, recalled
 
 # Load env vars (support both .env and .env.local, in current, portfolio, and parent dirs)
 candidates = [
@@ -215,6 +215,6 @@ async def chat(request: Request, body: ChatRequest):
         if lines:
             shown = [language_of(m.content) for m in reversed(body.messages)]
             language = shown[0] or taken_for or next(filter(None, shown), "en")
-            return {"reply": answer(lines, language)}
+            return {"reply": answer(completed(lines, question.content), language)}
 
     raise HTTPException(status_code=502, detail="AI service returned an error. Please try again later.")

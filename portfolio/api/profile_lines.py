@@ -18,6 +18,13 @@ LINES = {
     f"{group['id']}.{line.get('id', n)}": line for group in _FILE["groups"] for n, line in enumerate(group["lines"], 1)
 }
 NAMES = {"none", "hello", *TITLES, *(f"{group}.title" for group in TITLES), *LINES}
+# Who issued each certification: its line reads "title · issuer (year)", and "IBM & SkillUp EdTech" are two.
+ISSUERS = {
+    name: re.sub(r" \(\d+\)$", "", line["en"].split(" · ")[1]).split(" & ")
+    for name, line in LINES.items() if name.startswith("certifications.") and " · " in line["en"]
+}
+CERTIFICATIONS = re.compile(
+    r"\b(?:certifications|certificates|certs|courses|certificaciones|certificados|cursos)\b", re.I)
 # The longest list that a visitor may ask for in full: the certifications.
 MAX_LINES = max(len(group["lines"]) for group in _FILE["groups"])
 
@@ -87,6 +94,16 @@ def chosen(text: Optional[str]) -> Tuple[List[str], Optional[str]]:
     if set(known) == {"none"} and len(known) < len(names):
         known = []  # It found a line and misspelled it.
     return known, spoken and spoken[1]
+
+
+def completed(names: List[str], question: str) -> List[str]:
+    """The chosen lines and, when the question asks for the certifications of an issuer, the rest of them: the model
+    leaves out those whose title does not name it, such as "Data Analysis with R Programming", of Google. A question
+    asks for them when it says so in the plural, or when two are among the chosen, as after "¿Y las de IBM?"."""
+    issued = [name for name, issuers in ISSUERS.items()
+              if any(re.search(rf"\b{re.escape(issuer)}\b", question, re.I) for issuer in issuers)]
+    asked = CERTIFICATIONS.search(question) or len({*names} & {*issued}) > 1
+    return [*names, *issued] if asked else names
 
 
 def answer(names: List[str], language: str) -> str:
